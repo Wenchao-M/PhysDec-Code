@@ -1,0 +1,2190 @@
+{
+  "seed": 0,
+  "source_list": "ONet train.lst",
+  "encoder": "facebook/dinov2-small@ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "cloud_points": 32768,
+  "thresholds": {
+    "bench": 1.0,
+    "cabinet": 1.0,
+    "car": 1.0,
+    "chair": 1.0,
+    "display": 1.0,
+    "lamp": 1.0,
+    "sofa": 1.0,
+    "table": 1.0,
+    "watercraft": 1.0
+  },
+  "spec_thresholds": {
+    "bench": 2.2869,
+    "cabinet": 1.7302,
+    "car": 1.4788,
+    "chair": 3.4097,
+    "display": 2.3726,
+    "lamp": 3.5499,
+    "sofa": 1.9219,
+    "table": 2.5313,
+    "watercraft": 2.9413
+  },
+  "objects": [
+    {
+      "obj_id": "360d4f846b37b7fb5b9049c85f69b9b4",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/360d4f846b37b7fb5b9049c85f69b9b4/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/360d4f846b37b7fb5b9049c85f69b9b4/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/360d4f846b37b7fb5b9049c85f69b9b4/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/360d4f846b37b7fb5b9049c85f69b9b4/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/360d4f846b37b7fb5b9049c85f69b9b4/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/360d4f846b37b7fb5b9049c85f69b9b4/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/360d4f846b37b7fb5b9049c85f69b9b4/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.4725,
+        "max_test_cosine": 0.5111,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "96d87da2fecf81ddd2b12aa6a0f050b3",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/96d87da2fecf81ddd2b12aa6a0f050b3/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/96d87da2fecf81ddd2b12aa6a0f050b3/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/96d87da2fecf81ddd2b12aa6a0f050b3/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/96d87da2fecf81ddd2b12aa6a0f050b3/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/96d87da2fecf81ddd2b12aa6a0f050b3/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/96d87da2fecf81ddd2b12aa6a0f050b3/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/96d87da2fecf81ddd2b12aa6a0f050b3/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.8358,
+        "max_test_cosine": 0.5115,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "ab131feec69007a42250bf58700b4d8f",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/ab131feec69007a42250bf58700b4d8f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/ab131feec69007a42250bf58700b4d8f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/ab131feec69007a42250bf58700b4d8f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/ab131feec69007a42250bf58700b4d8f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/ab131feec69007a42250bf58700b4d8f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/ab131feec69007a42250bf58700b4d8f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/ab131feec69007a42250bf58700b4d8f/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.5853,
+        "max_test_cosine": 0.5552,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "a7588e794de38fd055a60d8737d1c0e9",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/a7588e794de38fd055a60d8737d1c0e9/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/a7588e794de38fd055a60d8737d1c0e9/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/a7588e794de38fd055a60d8737d1c0e9/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/a7588e794de38fd055a60d8737d1c0e9/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/a7588e794de38fd055a60d8737d1c0e9/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/a7588e794de38fd055a60d8737d1c0e9/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/a7588e794de38fd055a60d8737d1c0e9/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.0374,
+        "max_test_cosine": 0.4631,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "60757e398b7d51c5c143e86eb74c3988",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/60757e398b7d51c5c143e86eb74c3988/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/60757e398b7d51c5c143e86eb74c3988/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/60757e398b7d51c5c143e86eb74c3988/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/60757e398b7d51c5c143e86eb74c3988/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/60757e398b7d51c5c143e86eb74c3988/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/60757e398b7d51c5c143e86eb74c3988/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/60757e398b7d51c5c143e86eb74c3988/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.2318,
+        "max_test_cosine": 0.5263,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "961d59d3ba6c7e1bf174129a51bed83",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/961d59d3ba6c7e1bf174129a51bed83/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/961d59d3ba6c7e1bf174129a51bed83/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/961d59d3ba6c7e1bf174129a51bed83/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/961d59d3ba6c7e1bf174129a51bed83/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/961d59d3ba6c7e1bf174129a51bed83/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/961d59d3ba6c7e1bf174129a51bed83/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/961d59d3ba6c7e1bf174129a51bed83/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.2055,
+        "max_test_cosine": 0.5373,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "6512b58401c7ea51ad5067eac75a07f7",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/6512b58401c7ea51ad5067eac75a07f7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/6512b58401c7ea51ad5067eac75a07f7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/6512b58401c7ea51ad5067eac75a07f7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/6512b58401c7ea51ad5067eac75a07f7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/6512b58401c7ea51ad5067eac75a07f7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/6512b58401c7ea51ad5067eac75a07f7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/6512b58401c7ea51ad5067eac75a07f7/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.1328,
+        "max_test_cosine": 0.6394,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "9aafd6c69c331aef535e3a87e2212e35",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/9aafd6c69c331aef535e3a87e2212e35/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/9aafd6c69c331aef535e3a87e2212e35/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/9aafd6c69c331aef535e3a87e2212e35/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/9aafd6c69c331aef535e3a87e2212e35/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/9aafd6c69c331aef535e3a87e2212e35/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/9aafd6c69c331aef535e3a87e2212e35/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/9aafd6c69c331aef535e3a87e2212e35/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.4562,
+        "max_test_cosine": 0.4762,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "481885f3ffe14c40665f42dc26fed092",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/481885f3ffe14c40665f42dc26fed092/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/481885f3ffe14c40665f42dc26fed092/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/481885f3ffe14c40665f42dc26fed092/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/481885f3ffe14c40665f42dc26fed092/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/481885f3ffe14c40665f42dc26fed092/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/481885f3ffe14c40665f42dc26fed092/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/481885f3ffe14c40665f42dc26fed092/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.9539,
+        "max_test_cosine": 0.7061,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "7540e6df58bf00ff13eaf3e3f6d466d9",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "train",
+      "image": "data/evolve/shapenet/02828884/7540e6df58bf00ff13eaf3e3f6d466d9/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/7540e6df58bf00ff13eaf3e3f6d466d9/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/7540e6df58bf00ff13eaf3e3f6d466d9/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/7540e6df58bf00ff13eaf3e3f6d466d9/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/7540e6df58bf00ff13eaf3e3f6d466d9/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/7540e6df58bf00ff13eaf3e3f6d466d9/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/7540e6df58bf00ff13eaf3e3f6d466d9/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.7657,
+        "max_test_cosine": 0.562,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "781eb96c0a6ef0b48a51001eb8d95d32",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "val",
+      "image": "data/evolve/shapenet/02828884/781eb96c0a6ef0b48a51001eb8d95d32/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/781eb96c0a6ef0b48a51001eb8d95d32/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/781eb96c0a6ef0b48a51001eb8d95d32/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/781eb96c0a6ef0b48a51001eb8d95d32/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/781eb96c0a6ef0b48a51001eb8d95d32/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/781eb96c0a6ef0b48a51001eb8d95d32/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/781eb96c0a6ef0b48a51001eb8d95d32/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.1402,
+        "max_test_cosine": 0.6904,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "8596664f3d7925cdfdeb515ad63cf4b0",
+      "category": "bench",
+      "synset": "02828884",
+      "split": "val",
+      "image": "data/evolve/shapenet/02828884/8596664f3d7925cdfdeb515ad63cf4b0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/8596664f3d7925cdfdeb515ad63cf4b0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/8596664f3d7925cdfdeb515ad63cf4b0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/8596664f3d7925cdfdeb515ad63cf4b0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/8596664f3d7925cdfdeb515ad63cf4b0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/8596664f3d7925cdfdeb515ad63cf4b0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/8596664f3d7925cdfdeb515ad63cf4b0/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.527,
+        "max_test_cosine": 0.5105,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "25c3964cf7a607b1f51fa0238791f5dc",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/25c3964cf7a607b1f51fa0238791f5dc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/25c3964cf7a607b1f51fa0238791f5dc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/25c3964cf7a607b1f51fa0238791f5dc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/25c3964cf7a607b1f51fa0238791f5dc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/25c3964cf7a607b1f51fa0238791f5dc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/25c3964cf7a607b1f51fa0238791f5dc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/25c3964cf7a607b1f51fa0238791f5dc/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.9005,
+        "max_test_cosine": 0.6797,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "39db396f57ec698cc59350d819542ec7",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/39db396f57ec698cc59350d819542ec7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/39db396f57ec698cc59350d819542ec7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/39db396f57ec698cc59350d819542ec7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/39db396f57ec698cc59350d819542ec7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/39db396f57ec698cc59350d819542ec7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/39db396f57ec698cc59350d819542ec7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/39db396f57ec698cc59350d819542ec7/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 7.2728,
+        "max_test_cosine": 0.5185,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "3167991b1c87967ac59350d819542ec7",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/3167991b1c87967ac59350d819542ec7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/3167991b1c87967ac59350d819542ec7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/3167991b1c87967ac59350d819542ec7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/3167991b1c87967ac59350d819542ec7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/3167991b1c87967ac59350d819542ec7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/3167991b1c87967ac59350d819542ec7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/3167991b1c87967ac59350d819542ec7/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 7.1644,
+        "max_test_cosine": 0.6316,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "4539b185db32eb4a533276a8c0b1c862",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/4539b185db32eb4a533276a8c0b1c862/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/4539b185db32eb4a533276a8c0b1c862/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/4539b185db32eb4a533276a8c0b1c862/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/4539b185db32eb4a533276a8c0b1c862/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/4539b185db32eb4a533276a8c0b1c862/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/4539b185db32eb4a533276a8c0b1c862/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/4539b185db32eb4a533276a8c0b1c862/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.494,
+        "max_test_cosine": 0.658,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "6adbd040ec2f9fb53f07ca1042ba5dfc",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/6adbd040ec2f9fb53f07ca1042ba5dfc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/6adbd040ec2f9fb53f07ca1042ba5dfc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/6adbd040ec2f9fb53f07ca1042ba5dfc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/6adbd040ec2f9fb53f07ca1042ba5dfc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/6adbd040ec2f9fb53f07ca1042ba5dfc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/6adbd040ec2f9fb53f07ca1042ba5dfc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/6adbd040ec2f9fb53f07ca1042ba5dfc/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.6871,
+        "max_test_cosine": 0.6815,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "47f477a8b67d28028f1735145fdf5c5c",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/47f477a8b67d28028f1735145fdf5c5c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/47f477a8b67d28028f1735145fdf5c5c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/47f477a8b67d28028f1735145fdf5c5c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/47f477a8b67d28028f1735145fdf5c5c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/47f477a8b67d28028f1735145fdf5c5c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/47f477a8b67d28028f1735145fdf5c5c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/47f477a8b67d28028f1735145fdf5c5c/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 8.3935,
+        "max_test_cosine": 0.643,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "28bd3151d50a4d78c59350d819542ec7",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/28bd3151d50a4d78c59350d819542ec7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/28bd3151d50a4d78c59350d819542ec7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/28bd3151d50a4d78c59350d819542ec7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/28bd3151d50a4d78c59350d819542ec7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/28bd3151d50a4d78c59350d819542ec7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/28bd3151d50a4d78c59350d819542ec7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/28bd3151d50a4d78c59350d819542ec7/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.8894,
+        "max_test_cosine": 0.6599,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "5ff47fe4724d0c9320768660cf080d12",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/5ff47fe4724d0c9320768660cf080d12/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/5ff47fe4724d0c9320768660cf080d12/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/5ff47fe4724d0c9320768660cf080d12/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/5ff47fe4724d0c9320768660cf080d12/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/5ff47fe4724d0c9320768660cf080d12/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/5ff47fe4724d0c9320768660cf080d12/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/5ff47fe4724d0c9320768660cf080d12/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.9618,
+        "max_test_cosine": 0.657,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "346419b6e2131dda5785f58f071c8c43",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/346419b6e2131dda5785f58f071c8c43/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/346419b6e2131dda5785f58f071c8c43/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/346419b6e2131dda5785f58f071c8c43/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/346419b6e2131dda5785f58f071c8c43/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/346419b6e2131dda5785f58f071c8c43/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/346419b6e2131dda5785f58f071c8c43/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/346419b6e2131dda5785f58f071c8c43/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.3362,
+        "max_test_cosine": 0.5431,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "1566915c8a69d58812de5317fe5b354f",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "train",
+      "image": "data/evolve/shapenet/02933112/1566915c8a69d58812de5317fe5b354f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/1566915c8a69d58812de5317fe5b354f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/1566915c8a69d58812de5317fe5b354f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/1566915c8a69d58812de5317fe5b354f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/1566915c8a69d58812de5317fe5b354f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/1566915c8a69d58812de5317fe5b354f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/1566915c8a69d58812de5317fe5b354f/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 9.5545,
+        "max_test_cosine": 0.5681,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "84ef04bae77ca17d532e8683617554c4",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "val",
+      "image": "data/evolve/shapenet/02933112/84ef04bae77ca17d532e8683617554c4/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/84ef04bae77ca17d532e8683617554c4/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/84ef04bae77ca17d532e8683617554c4/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/84ef04bae77ca17d532e8683617554c4/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/84ef04bae77ca17d532e8683617554c4/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/84ef04bae77ca17d532e8683617554c4/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/84ef04bae77ca17d532e8683617554c4/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.2784,
+        "max_test_cosine": 0.5686,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "7328b4c001a249ca39d3717288022c20",
+      "category": "cabinet",
+      "synset": "02933112",
+      "split": "val",
+      "image": "data/evolve/shapenet/02933112/7328b4c001a249ca39d3717288022c20/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/7328b4c001a249ca39d3717288022c20/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/7328b4c001a249ca39d3717288022c20/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/7328b4c001a249ca39d3717288022c20/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/7328b4c001a249ca39d3717288022c20/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/7328b4c001a249ca39d3717288022c20/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/7328b4c001a249ca39d3717288022c20/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 10.9479,
+        "max_test_cosine": 0.6715,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "188621bbfc7d9477ce27281f3b76d1f5",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/188621bbfc7d9477ce27281f3b76d1f5/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/188621bbfc7d9477ce27281f3b76d1f5/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/188621bbfc7d9477ce27281f3b76d1f5/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/188621bbfc7d9477ce27281f3b76d1f5/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/188621bbfc7d9477ce27281f3b76d1f5/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/188621bbfc7d9477ce27281f3b76d1f5/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/188621bbfc7d9477ce27281f3b76d1f5/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.1516,
+        "max_test_cosine": 0.6486,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "60066a5369f1354e631a23fef2ba638b",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/60066a5369f1354e631a23fef2ba638b/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/60066a5369f1354e631a23fef2ba638b/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/60066a5369f1354e631a23fef2ba638b/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/60066a5369f1354e631a23fef2ba638b/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/60066a5369f1354e631a23fef2ba638b/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/60066a5369f1354e631a23fef2ba638b/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/60066a5369f1354e631a23fef2ba638b/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.7758,
+        "max_test_cosine": 0.6451,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "4822076e48b366371f0d59cde6139796",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/4822076e48b366371f0d59cde6139796/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/4822076e48b366371f0d59cde6139796/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/4822076e48b366371f0d59cde6139796/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/4822076e48b366371f0d59cde6139796/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/4822076e48b366371f0d59cde6139796/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/4822076e48b366371f0d59cde6139796/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/4822076e48b366371f0d59cde6139796/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.9945,
+        "max_test_cosine": 0.7644,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "9698be0fd3516f01fbeda5389ab05f5f",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/9698be0fd3516f01fbeda5389ab05f5f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/9698be0fd3516f01fbeda5389ab05f5f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/9698be0fd3516f01fbeda5389ab05f5f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/9698be0fd3516f01fbeda5389ab05f5f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/9698be0fd3516f01fbeda5389ab05f5f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/9698be0fd3516f01fbeda5389ab05f5f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/9698be0fd3516f01fbeda5389ab05f5f/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.4698,
+        "max_test_cosine": 0.5874,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "56388e6da162d2b67c3b854f77474018",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/56388e6da162d2b67c3b854f77474018/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/56388e6da162d2b67c3b854f77474018/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/56388e6da162d2b67c3b854f77474018/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/56388e6da162d2b67c3b854f77474018/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/56388e6da162d2b67c3b854f77474018/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/56388e6da162d2b67c3b854f77474018/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/56388e6da162d2b67c3b854f77474018/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.6274,
+        "max_test_cosine": 0.5867,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "7b2dcc7c4c879e9116f7ad0d1093bd39",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/7b2dcc7c4c879e9116f7ad0d1093bd39/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/7b2dcc7c4c879e9116f7ad0d1093bd39/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/7b2dcc7c4c879e9116f7ad0d1093bd39/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/7b2dcc7c4c879e9116f7ad0d1093bd39/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/7b2dcc7c4c879e9116f7ad0d1093bd39/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/7b2dcc7c4c879e9116f7ad0d1093bd39/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/7b2dcc7c4c879e9116f7ad0d1093bd39/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.5996,
+        "max_test_cosine": 0.4984,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "791885fd798b1981c1006ed55bc1a3fc",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/791885fd798b1981c1006ed55bc1a3fc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/791885fd798b1981c1006ed55bc1a3fc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/791885fd798b1981c1006ed55bc1a3fc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/791885fd798b1981c1006ed55bc1a3fc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/791885fd798b1981c1006ed55bc1a3fc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/791885fd798b1981c1006ed55bc1a3fc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/791885fd798b1981c1006ed55bc1a3fc/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.1168,
+        "max_test_cosine": 0.4853,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "7611c8605cb47d74b11647ffa4306609",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/7611c8605cb47d74b11647ffa4306609/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/7611c8605cb47d74b11647ffa4306609/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/7611c8605cb47d74b11647ffa4306609/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/7611c8605cb47d74b11647ffa4306609/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/7611c8605cb47d74b11647ffa4306609/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/7611c8605cb47d74b11647ffa4306609/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/7611c8605cb47d74b11647ffa4306609/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.6821,
+        "max_test_cosine": 0.6884,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "2fcec17ab09a42782a9eb0f146e94477",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/2fcec17ab09a42782a9eb0f146e94477/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/2fcec17ab09a42782a9eb0f146e94477/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/2fcec17ab09a42782a9eb0f146e94477/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/2fcec17ab09a42782a9eb0f146e94477/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/2fcec17ab09a42782a9eb0f146e94477/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/2fcec17ab09a42782a9eb0f146e94477/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/2fcec17ab09a42782a9eb0f146e94477/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.4073,
+        "max_test_cosine": 0.5621,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "1a15dff06b073d7282a2d03a8c21b1d6",
+      "category": "car",
+      "synset": "02958343",
+      "split": "train",
+      "image": "data/evolve/shapenet/02958343/1a15dff06b073d7282a2d03a8c21b1d6/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/1a15dff06b073d7282a2d03a8c21b1d6/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/1a15dff06b073d7282a2d03a8c21b1d6/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/1a15dff06b073d7282a2d03a8c21b1d6/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/1a15dff06b073d7282a2d03a8c21b1d6/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/1a15dff06b073d7282a2d03a8c21b1d6/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/1a15dff06b073d7282a2d03a8c21b1d6/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.7428,
+        "max_test_cosine": 0.6426,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "8f4e1c212f6631baa72c94415b7f58",
+      "category": "car",
+      "synset": "02958343",
+      "split": "val",
+      "image": "data/evolve/shapenet/02958343/8f4e1c212f6631baa72c94415b7f58/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/8f4e1c212f6631baa72c94415b7f58/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/8f4e1c212f6631baa72c94415b7f58/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/8f4e1c212f6631baa72c94415b7f58/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/8f4e1c212f6631baa72c94415b7f58/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/8f4e1c212f6631baa72c94415b7f58/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/8f4e1c212f6631baa72c94415b7f58/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.9408,
+        "max_test_cosine": 0.776,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "8cfa9f11baad72e2ebb98dd2e3409b7c",
+      "category": "car",
+      "synset": "02958343",
+      "split": "val",
+      "image": "data/evolve/shapenet/02958343/8cfa9f11baad72e2ebb98dd2e3409b7c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/8cfa9f11baad72e2ebb98dd2e3409b7c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/8cfa9f11baad72e2ebb98dd2e3409b7c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/8cfa9f11baad72e2ebb98dd2e3409b7c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/8cfa9f11baad72e2ebb98dd2e3409b7c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/8cfa9f11baad72e2ebb98dd2e3409b7c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/8cfa9f11baad72e2ebb98dd2e3409b7c/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.1551,
+        "max_test_cosine": 0.5971,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "1e7c8833d231178fdcddd0cba5e9fbec",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/1e7c8833d231178fdcddd0cba5e9fbec/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/1e7c8833d231178fdcddd0cba5e9fbec/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/1e7c8833d231178fdcddd0cba5e9fbec/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/1e7c8833d231178fdcddd0cba5e9fbec/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/1e7c8833d231178fdcddd0cba5e9fbec/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/1e7c8833d231178fdcddd0cba5e9fbec/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/1e7c8833d231178fdcddd0cba5e9fbec/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 13.4739,
+        "max_test_cosine": 0.5227,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "6acb045fe11f7a81f771b7c5ceefa9be",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/6acb045fe11f7a81f771b7c5ceefa9be/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/6acb045fe11f7a81f771b7c5ceefa9be/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/6acb045fe11f7a81f771b7c5ceefa9be/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/6acb045fe11f7a81f771b7c5ceefa9be/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/6acb045fe11f7a81f771b7c5ceefa9be/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/6acb045fe11f7a81f771b7c5ceefa9be/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/6acb045fe11f7a81f771b7c5ceefa9be/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.5062,
+        "max_test_cosine": 0.4783,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "56c8c9cfb9e6b1b9fdef1c01cbd4ae0c",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 9.6658,
+        "max_test_cosine": 0.5525,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "700b11e2ea3e941faffa8ecba9b9d6f4",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/700b11e2ea3e941faffa8ecba9b9d6f4/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/700b11e2ea3e941faffa8ecba9b9d6f4/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/700b11e2ea3e941faffa8ecba9b9d6f4/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/700b11e2ea3e941faffa8ecba9b9d6f4/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/700b11e2ea3e941faffa8ecba9b9d6f4/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/700b11e2ea3e941faffa8ecba9b9d6f4/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/700b11e2ea3e941faffa8ecba9b9d6f4/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.8468,
+        "max_test_cosine": 0.6561,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "568050037ad958625ea33df4b8846880",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/568050037ad958625ea33df4b8846880/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/568050037ad958625ea33df4b8846880/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/568050037ad958625ea33df4b8846880/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/568050037ad958625ea33df4b8846880/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/568050037ad958625ea33df4b8846880/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/568050037ad958625ea33df4b8846880/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/568050037ad958625ea33df4b8846880/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.8669,
+        "max_test_cosine": 0.5901,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "697cb70c54a483f1f80ff10f4838c137",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/697cb70c54a483f1f80ff10f4838c137/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/697cb70c54a483f1f80ff10f4838c137/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/697cb70c54a483f1f80ff10f4838c137/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/697cb70c54a483f1f80ff10f4838c137/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/697cb70c54a483f1f80ff10f4838c137/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/697cb70c54a483f1f80ff10f4838c137/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/697cb70c54a483f1f80ff10f4838c137/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.0609,
+        "max_test_cosine": 0.494,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "67017c046fee2900d09b414c3d8c49bc",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/67017c046fee2900d09b414c3d8c49bc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/67017c046fee2900d09b414c3d8c49bc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/67017c046fee2900d09b414c3d8c49bc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/67017c046fee2900d09b414c3d8c49bc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/67017c046fee2900d09b414c3d8c49bc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/67017c046fee2900d09b414c3d8c49bc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/67017c046fee2900d09b414c3d8c49bc/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 7.9316,
+        "max_test_cosine": 0.5672,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "3e2375ff9e7af8002861ed753d5b88a1",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/3e2375ff9e7af8002861ed753d5b88a1/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/3e2375ff9e7af8002861ed753d5b88a1/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/3e2375ff9e7af8002861ed753d5b88a1/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/3e2375ff9e7af8002861ed753d5b88a1/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/3e2375ff9e7af8002861ed753d5b88a1/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/3e2375ff9e7af8002861ed753d5b88a1/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/3e2375ff9e7af8002861ed753d5b88a1/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.5007,
+        "max_test_cosine": 0.5464,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "5f06664b4eb0af4c352fc7e973ba7787",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/5f06664b4eb0af4c352fc7e973ba7787/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/5f06664b4eb0af4c352fc7e973ba7787/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/5f06664b4eb0af4c352fc7e973ba7787/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/5f06664b4eb0af4c352fc7e973ba7787/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/5f06664b4eb0af4c352fc7e973ba7787/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/5f06664b4eb0af4c352fc7e973ba7787/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/5f06664b4eb0af4c352fc7e973ba7787/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.1877,
+        "max_test_cosine": 0.5359,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "71539c627eda703490ad276cd2af3a4",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "train",
+      "image": "data/evolve/shapenet/03001627/71539c627eda703490ad276cd2af3a4/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/71539c627eda703490ad276cd2af3a4/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/71539c627eda703490ad276cd2af3a4/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/71539c627eda703490ad276cd2af3a4/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/71539c627eda703490ad276cd2af3a4/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/71539c627eda703490ad276cd2af3a4/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/71539c627eda703490ad276cd2af3a4/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.8006,
+        "max_test_cosine": 0.4675,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "98ac0106ad244505e04fc3fcc1c852e0",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "val",
+      "image": "data/evolve/shapenet/03001627/98ac0106ad244505e04fc3fcc1c852e0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/98ac0106ad244505e04fc3fcc1c852e0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/98ac0106ad244505e04fc3fcc1c852e0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/98ac0106ad244505e04fc3fcc1c852e0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/98ac0106ad244505e04fc3fcc1c852e0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/98ac0106ad244505e04fc3fcc1c852e0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/98ac0106ad244505e04fc3fcc1c852e0/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.0968,
+        "max_test_cosine": 0.4576,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "791c488a167bd73f91663a74ccd2338",
+      "category": "chair",
+      "synset": "03001627",
+      "split": "val",
+      "image": "data/evolve/shapenet/03001627/791c488a167bd73f91663a74ccd2338/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/791c488a167bd73f91663a74ccd2338/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/791c488a167bd73f91663a74ccd2338/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/791c488a167bd73f91663a74ccd2338/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/791c488a167bd73f91663a74ccd2338/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/791c488a167bd73f91663a74ccd2338/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/791c488a167bd73f91663a74ccd2338/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 9.7114,
+        "max_test_cosine": 0.5926,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "722df1da5778d45b1e43523279c7f09f",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/722df1da5778d45b1e43523279c7f09f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/722df1da5778d45b1e43523279c7f09f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/722df1da5778d45b1e43523279c7f09f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/722df1da5778d45b1e43523279c7f09f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/722df1da5778d45b1e43523279c7f09f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/722df1da5778d45b1e43523279c7f09f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/722df1da5778d45b1e43523279c7f09f/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.5064,
+        "max_test_cosine": 0.5386,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "a9432163d01a99f1d38b9064784c4b38",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/a9432163d01a99f1d38b9064784c4b38/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/a9432163d01a99f1d38b9064784c4b38/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/a9432163d01a99f1d38b9064784c4b38/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/a9432163d01a99f1d38b9064784c4b38/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/a9432163d01a99f1d38b9064784c4b38/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/a9432163d01a99f1d38b9064784c4b38/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/a9432163d01a99f1d38b9064784c4b38/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 7.9112,
+        "max_test_cosine": 0.6256,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "4476577ff4776f5fa3ca88ef9e9610f4",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/4476577ff4776f5fa3ca88ef9e9610f4/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/4476577ff4776f5fa3ca88ef9e9610f4/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/4476577ff4776f5fa3ca88ef9e9610f4/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/4476577ff4776f5fa3ca88ef9e9610f4/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/4476577ff4776f5fa3ca88ef9e9610f4/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/4476577ff4776f5fa3ca88ef9e9610f4/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/4476577ff4776f5fa3ca88ef9e9610f4/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.5411,
+        "max_test_cosine": 0.7989,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "9e087d56d1264f0bae8d825afe55a6fb",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/9e087d56d1264f0bae8d825afe55a6fb/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/9e087d56d1264f0bae8d825afe55a6fb/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/9e087d56d1264f0bae8d825afe55a6fb/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/9e087d56d1264f0bae8d825afe55a6fb/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/9e087d56d1264f0bae8d825afe55a6fb/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/9e087d56d1264f0bae8d825afe55a6fb/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/9e087d56d1264f0bae8d825afe55a6fb/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.3144,
+        "max_test_cosine": 0.763,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "3aee103b0bde9cd7c16bf14ed6ef2f6",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/3aee103b0bde9cd7c16bf14ed6ef2f6/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/3aee103b0bde9cd7c16bf14ed6ef2f6/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/3aee103b0bde9cd7c16bf14ed6ef2f6/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/3aee103b0bde9cd7c16bf14ed6ef2f6/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/3aee103b0bde9cd7c16bf14ed6ef2f6/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/3aee103b0bde9cd7c16bf14ed6ef2f6/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/3aee103b0bde9cd7c16bf14ed6ef2f6/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.4437,
+        "max_test_cosine": 0.5921,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "5bf10196a11a166466ebaa8e9b491151",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/5bf10196a11a166466ebaa8e9b491151/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/5bf10196a11a166466ebaa8e9b491151/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/5bf10196a11a166466ebaa8e9b491151/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/5bf10196a11a166466ebaa8e9b491151/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/5bf10196a11a166466ebaa8e9b491151/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/5bf10196a11a166466ebaa8e9b491151/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/5bf10196a11a166466ebaa8e9b491151/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.5915,
+        "max_test_cosine": 0.6346,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "18371c836b01c024b41d52ced3f83dc3",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/18371c836b01c024b41d52ced3f83dc3/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/18371c836b01c024b41d52ced3f83dc3/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/18371c836b01c024b41d52ced3f83dc3/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/18371c836b01c024b41d52ced3f83dc3/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/18371c836b01c024b41d52ced3f83dc3/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/18371c836b01c024b41d52ced3f83dc3/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/18371c836b01c024b41d52ced3f83dc3/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.3355,
+        "max_test_cosine": 0.7356,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "7fbb5bb76b0058be972398ea2df8e7c2",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/7fbb5bb76b0058be972398ea2df8e7c2/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/7fbb5bb76b0058be972398ea2df8e7c2/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/7fbb5bb76b0058be972398ea2df8e7c2/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/7fbb5bb76b0058be972398ea2df8e7c2/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/7fbb5bb76b0058be972398ea2df8e7c2/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/7fbb5bb76b0058be972398ea2df8e7c2/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/7fbb5bb76b0058be972398ea2df8e7c2/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.7329,
+        "max_test_cosine": 0.7755,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "813b3e438a8fcb189d9f3b4d1ec94c69",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/813b3e438a8fcb189d9f3b4d1ec94c69/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/813b3e438a8fcb189d9f3b4d1ec94c69/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/813b3e438a8fcb189d9f3b4d1ec94c69/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/813b3e438a8fcb189d9f3b4d1ec94c69/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/813b3e438a8fcb189d9f3b4d1ec94c69/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/813b3e438a8fcb189d9f3b4d1ec94c69/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/813b3e438a8fcb189d9f3b4d1ec94c69/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.5784,
+        "max_test_cosine": 0.5291,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "10953ef61c72aacccd14781dae25affc",
+      "category": "display",
+      "synset": "03211117",
+      "split": "train",
+      "image": "data/evolve/shapenet/03211117/10953ef61c72aacccd14781dae25affc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/10953ef61c72aacccd14781dae25affc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/10953ef61c72aacccd14781dae25affc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/10953ef61c72aacccd14781dae25affc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/10953ef61c72aacccd14781dae25affc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/10953ef61c72aacccd14781dae25affc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/10953ef61c72aacccd14781dae25affc/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.2102,
+        "max_test_cosine": 0.7166,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "95df08344f4737e078785e24320d5ee9",
+      "category": "display",
+      "synset": "03211117",
+      "split": "val",
+      "image": "data/evolve/shapenet/03211117/95df08344f4737e078785e24320d5ee9/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/95df08344f4737e078785e24320d5ee9/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/95df08344f4737e078785e24320d5ee9/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/95df08344f4737e078785e24320d5ee9/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/95df08344f4737e078785e24320d5ee9/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/95df08344f4737e078785e24320d5ee9/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/95df08344f4737e078785e24320d5ee9/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.0992,
+        "max_test_cosine": 0.5083,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "a6fe1a137c076e51d404da78b2c36d5d",
+      "category": "display",
+      "synset": "03211117",
+      "split": "val",
+      "image": "data/evolve/shapenet/03211117/a6fe1a137c076e51d404da78b2c36d5d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/a6fe1a137c076e51d404da78b2c36d5d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/a6fe1a137c076e51d404da78b2c36d5d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/a6fe1a137c076e51d404da78b2c36d5d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/a6fe1a137c076e51d404da78b2c36d5d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/a6fe1a137c076e51d404da78b2c36d5d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/a6fe1a137c076e51d404da78b2c36d5d/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.5299,
+        "max_test_cosine": 0.4702,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "308bd35d5f52de4e57b8f616df7adf9a",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/308bd35d5f52de4e57b8f616df7adf9a/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/308bd35d5f52de4e57b8f616df7adf9a/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/308bd35d5f52de4e57b8f616df7adf9a/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/308bd35d5f52de4e57b8f616df7adf9a/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/308bd35d5f52de4e57b8f616df7adf9a/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/308bd35d5f52de4e57b8f616df7adf9a/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/308bd35d5f52de4e57b8f616df7adf9a/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 5.011,
+        "max_test_cosine": 0.5574,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "3b15a4be5e248d114cc30865d6337b9c",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/3b15a4be5e248d114cc30865d6337b9c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/3b15a4be5e248d114cc30865d6337b9c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/3b15a4be5e248d114cc30865d6337b9c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/3b15a4be5e248d114cc30865d6337b9c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/3b15a4be5e248d114cc30865d6337b9c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/3b15a4be5e248d114cc30865d6337b9c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/3b15a4be5e248d114cc30865d6337b9c/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.7405,
+        "max_test_cosine": 0.7545,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "4242398ccded25abd3ba76930e17ffc8",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/4242398ccded25abd3ba76930e17ffc8/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/4242398ccded25abd3ba76930e17ffc8/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/4242398ccded25abd3ba76930e17ffc8/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/4242398ccded25abd3ba76930e17ffc8/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/4242398ccded25abd3ba76930e17ffc8/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/4242398ccded25abd3ba76930e17ffc8/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/4242398ccded25abd3ba76930e17ffc8/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 16.9805,
+        "max_test_cosine": 0.4475,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "441726d957d718a137b2bb75885cfc44",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/441726d957d718a137b2bb75885cfc44/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/441726d957d718a137b2bb75885cfc44/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/441726d957d718a137b2bb75885cfc44/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/441726d957d718a137b2bb75885cfc44/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/441726d957d718a137b2bb75885cfc44/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/441726d957d718a137b2bb75885cfc44/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/441726d957d718a137b2bb75885cfc44/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.8932,
+        "max_test_cosine": 0.5567,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "9f4b472b57e4eb76376135b28de9dd8b",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/9f4b472b57e4eb76376135b28de9dd8b/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/9f4b472b57e4eb76376135b28de9dd8b/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/9f4b472b57e4eb76376135b28de9dd8b/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/9f4b472b57e4eb76376135b28de9dd8b/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/9f4b472b57e4eb76376135b28de9dd8b/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/9f4b472b57e4eb76376135b28de9dd8b/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/9f4b472b57e4eb76376135b28de9dd8b/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.9394,
+        "max_test_cosine": 0.4689,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "555152a8e9cdbbe41afedc87fe387fe",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/555152a8e9cdbbe41afedc87fe387fe/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/555152a8e9cdbbe41afedc87fe387fe/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/555152a8e9cdbbe41afedc87fe387fe/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/555152a8e9cdbbe41afedc87fe387fe/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/555152a8e9cdbbe41afedc87fe387fe/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/555152a8e9cdbbe41afedc87fe387fe/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/555152a8e9cdbbe41afedc87fe387fe/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.5448,
+        "max_test_cosine": 0.5271,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "522bc10920249e67141c66e2b49d221",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/522bc10920249e67141c66e2b49d221/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/522bc10920249e67141c66e2b49d221/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/522bc10920249e67141c66e2b49d221/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/522bc10920249e67141c66e2b49d221/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/522bc10920249e67141c66e2b49d221/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/522bc10920249e67141c66e2b49d221/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/522bc10920249e67141c66e2b49d221/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.5324,
+        "max_test_cosine": 0.4695,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "8261f96cc33ddb264a7f20ad39e7a642",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/8261f96cc33ddb264a7f20ad39e7a642/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/8261f96cc33ddb264a7f20ad39e7a642/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/8261f96cc33ddb264a7f20ad39e7a642/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/8261f96cc33ddb264a7f20ad39e7a642/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/8261f96cc33ddb264a7f20ad39e7a642/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/8261f96cc33ddb264a7f20ad39e7a642/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/8261f96cc33ddb264a7f20ad39e7a642/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.1574,
+        "max_test_cosine": 0.6076,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "8b7ee8229a579ee135836c728d324152",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/8b7ee8229a579ee135836c728d324152/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/8b7ee8229a579ee135836c728d324152/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/8b7ee8229a579ee135836c728d324152/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/8b7ee8229a579ee135836c728d324152/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/8b7ee8229a579ee135836c728d324152/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/8b7ee8229a579ee135836c728d324152/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/8b7ee8229a579ee135836c728d324152/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 10.3983,
+        "max_test_cosine": 0.3252,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "89ed63af13b79f3ef42a90fe4baf4591",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "train",
+      "image": "data/evolve/shapenet/03636649/89ed63af13b79f3ef42a90fe4baf4591/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/89ed63af13b79f3ef42a90fe4baf4591/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/89ed63af13b79f3ef42a90fe4baf4591/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/89ed63af13b79f3ef42a90fe4baf4591/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/89ed63af13b79f3ef42a90fe4baf4591/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/89ed63af13b79f3ef42a90fe4baf4591/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/89ed63af13b79f3ef42a90fe4baf4591/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.982,
+        "max_test_cosine": 0.4272,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "77883e18cc08859ddb1afe6c464e7652",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "val",
+      "image": "data/evolve/shapenet/03636649/77883e18cc08859ddb1afe6c464e7652/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/77883e18cc08859ddb1afe6c464e7652/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/77883e18cc08859ddb1afe6c464e7652/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/77883e18cc08859ddb1afe6c464e7652/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/77883e18cc08859ddb1afe6c464e7652/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/77883e18cc08859ddb1afe6c464e7652/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/77883e18cc08859ddb1afe6c464e7652/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 7.0308,
+        "max_test_cosine": 0.4412,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "6d14f1e95641dbb329a42a0444436860",
+      "category": "lamp",
+      "synset": "03636649",
+      "split": "val",
+      "image": "data/evolve/shapenet/03636649/6d14f1e95641dbb329a42a0444436860/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/6d14f1e95641dbb329a42a0444436860/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/6d14f1e95641dbb329a42a0444436860/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/6d14f1e95641dbb329a42a0444436860/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/6d14f1e95641dbb329a42a0444436860/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/6d14f1e95641dbb329a42a0444436860/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/6d14f1e95641dbb329a42a0444436860/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 8.9929,
+        "max_test_cosine": 0.3999,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "698a0a47dd9bba797ddb7abd4c043364",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/698a0a47dd9bba797ddb7abd4c043364/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/698a0a47dd9bba797ddb7abd4c043364/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/698a0a47dd9bba797ddb7abd4c043364/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/698a0a47dd9bba797ddb7abd4c043364/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/698a0a47dd9bba797ddb7abd4c043364/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/698a0a47dd9bba797ddb7abd4c043364/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/698a0a47dd9bba797ddb7abd4c043364/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.9654,
+        "max_test_cosine": 0.6377,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "660cad84e71a5f67a74931688d634d2",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/660cad84e71a5f67a74931688d634d2/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/660cad84e71a5f67a74931688d634d2/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/660cad84e71a5f67a74931688d634d2/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/660cad84e71a5f67a74931688d634d2/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/660cad84e71a5f67a74931688d634d2/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/660cad84e71a5f67a74931688d634d2/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/660cad84e71a5f67a74931688d634d2/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.1354,
+        "max_test_cosine": 0.4566,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "35c611ddda81b9941206ff076758ec85",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/35c611ddda81b9941206ff076758ec85/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/35c611ddda81b9941206ff076758ec85/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/35c611ddda81b9941206ff076758ec85/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/35c611ddda81b9941206ff076758ec85/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/35c611ddda81b9941206ff076758ec85/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/35c611ddda81b9941206ff076758ec85/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/35c611ddda81b9941206ff076758ec85/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.4693,
+        "max_test_cosine": 0.7245,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "79bea3f7c72e0aae490ad276cd2af3a4",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/79bea3f7c72e0aae490ad276cd2af3a4/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/79bea3f7c72e0aae490ad276cd2af3a4/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/79bea3f7c72e0aae490ad276cd2af3a4/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/79bea3f7c72e0aae490ad276cd2af3a4/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/79bea3f7c72e0aae490ad276cd2af3a4/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/79bea3f7c72e0aae490ad276cd2af3a4/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/79bea3f7c72e0aae490ad276cd2af3a4/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.5231,
+        "max_test_cosine": 0.5438,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "75d76c87ee1066ae7ca0c2077c3e38e0",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/75d76c87ee1066ae7ca0c2077c3e38e0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/75d76c87ee1066ae7ca0c2077c3e38e0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/75d76c87ee1066ae7ca0c2077c3e38e0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/75d76c87ee1066ae7ca0c2077c3e38e0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/75d76c87ee1066ae7ca0c2077c3e38e0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/75d76c87ee1066ae7ca0c2077c3e38e0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/75d76c87ee1066ae7ca0c2077c3e38e0/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.5313,
+        "max_test_cosine": 0.6551,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "6f0f6571f173bd90f9883d2fd957d60f",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/6f0f6571f173bd90f9883d2fd957d60f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/6f0f6571f173bd90f9883d2fd957d60f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/6f0f6571f173bd90f9883d2fd957d60f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/6f0f6571f173bd90f9883d2fd957d60f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/6f0f6571f173bd90f9883d2fd957d60f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/6f0f6571f173bd90f9883d2fd957d60f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/6f0f6571f173bd90f9883d2fd957d60f/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.135,
+        "max_test_cosine": 0.5089,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "24223e3bbba442ffd19c4e0cc3eb15dd",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/24223e3bbba442ffd19c4e0cc3eb15dd/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/24223e3bbba442ffd19c4e0cc3eb15dd/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/24223e3bbba442ffd19c4e0cc3eb15dd/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/24223e3bbba442ffd19c4e0cc3eb15dd/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/24223e3bbba442ffd19c4e0cc3eb15dd/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/24223e3bbba442ffd19c4e0cc3eb15dd/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/24223e3bbba442ffd19c4e0cc3eb15dd/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.0472,
+        "max_test_cosine": 0.5354,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "12ae9aa6900536aaf24f0645d0949356",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/12ae9aa6900536aaf24f0645d0949356/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/12ae9aa6900536aaf24f0645d0949356/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/12ae9aa6900536aaf24f0645d0949356/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/12ae9aa6900536aaf24f0645d0949356/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/12ae9aa6900536aaf24f0645d0949356/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/12ae9aa6900536aaf24f0645d0949356/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/12ae9aa6900536aaf24f0645d0949356/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.8212,
+        "max_test_cosine": 0.497,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "3946ab8df54210ef1789afaa92d90146",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/3946ab8df54210ef1789afaa92d90146/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/3946ab8df54210ef1789afaa92d90146/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/3946ab8df54210ef1789afaa92d90146/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/3946ab8df54210ef1789afaa92d90146/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/3946ab8df54210ef1789afaa92d90146/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/3946ab8df54210ef1789afaa92d90146/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/3946ab8df54210ef1789afaa92d90146/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.3278,
+        "max_test_cosine": 0.73,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "47c45ac7187a9674421b433358248213",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "train",
+      "image": "data/evolve/shapenet/04256520/47c45ac7187a9674421b433358248213/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/47c45ac7187a9674421b433358248213/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/47c45ac7187a9674421b433358248213/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/47c45ac7187a9674421b433358248213/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/47c45ac7187a9674421b433358248213/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/47c45ac7187a9674421b433358248213/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/47c45ac7187a9674421b433358248213/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.7561,
+        "max_test_cosine": 0.626,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "4fbadccbdd689b18b8708912bd92e115",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "val",
+      "image": "data/evolve/shapenet/04256520/4fbadccbdd689b18b8708912bd92e115/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/4fbadccbdd689b18b8708912bd92e115/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/4fbadccbdd689b18b8708912bd92e115/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/4fbadccbdd689b18b8708912bd92e115/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/4fbadccbdd689b18b8708912bd92e115/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/4fbadccbdd689b18b8708912bd92e115/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/4fbadccbdd689b18b8708912bd92e115/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.5063,
+        "max_test_cosine": 0.6379,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "a1a4f5670251b8314b35a7d7cea7130",
+      "category": "sofa",
+      "synset": "04256520",
+      "split": "val",
+      "image": "data/evolve/shapenet/04256520/a1a4f5670251b8314b35a7d7cea7130/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/a1a4f5670251b8314b35a7d7cea7130/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/a1a4f5670251b8314b35a7d7cea7130/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/a1a4f5670251b8314b35a7d7cea7130/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/a1a4f5670251b8314b35a7d7cea7130/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/a1a4f5670251b8314b35a7d7cea7130/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/a1a4f5670251b8314b35a7d7cea7130/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.5793,
+        "max_test_cosine": 0.5721,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "8d35df98a26e8317a193550461f84122",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/8d35df98a26e8317a193550461f84122/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/8d35df98a26e8317a193550461f84122/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/8d35df98a26e8317a193550461f84122/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/8d35df98a26e8317a193550461f84122/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/8d35df98a26e8317a193550461f84122/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/8d35df98a26e8317a193550461f84122/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/8d35df98a26e8317a193550461f84122/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.8546,
+        "max_test_cosine": 0.8135,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "9ec420c3155ef5af707cdefe012d0353",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/9ec420c3155ef5af707cdefe012d0353/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/9ec420c3155ef5af707cdefe012d0353/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/9ec420c3155ef5af707cdefe012d0353/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/9ec420c3155ef5af707cdefe012d0353/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/9ec420c3155ef5af707cdefe012d0353/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/9ec420c3155ef5af707cdefe012d0353/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/9ec420c3155ef5af707cdefe012d0353/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.4489,
+        "max_test_cosine": 0.6578,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "4cabc64d91668d76890992ddacc04113",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/4cabc64d91668d76890992ddacc04113/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/4cabc64d91668d76890992ddacc04113/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/4cabc64d91668d76890992ddacc04113/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/4cabc64d91668d76890992ddacc04113/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/4cabc64d91668d76890992ddacc04113/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/4cabc64d91668d76890992ddacc04113/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/4cabc64d91668d76890992ddacc04113/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.6631,
+        "max_test_cosine": 0.8192,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "1955e341a77661a749684afbca35f3c6",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/1955e341a77661a749684afbca35f3c6/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/1955e341a77661a749684afbca35f3c6/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/1955e341a77661a749684afbca35f3c6/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/1955e341a77661a749684afbca35f3c6/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/1955e341a77661a749684afbca35f3c6/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/1955e341a77661a749684afbca35f3c6/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/1955e341a77661a749684afbca35f3c6/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 7.7251,
+        "max_test_cosine": 0.6276,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "89cc879f005dcf50f1f50f6a678fb494",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/89cc879f005dcf50f1f50f6a678fb494/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/89cc879f005dcf50f1f50f6a678fb494/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/89cc879f005dcf50f1f50f6a678fb494/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/89cc879f005dcf50f1f50f6a678fb494/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/89cc879f005dcf50f1f50f6a678fb494/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/89cc879f005dcf50f1f50f6a678fb494/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/89cc879f005dcf50f1f50f6a678fb494/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.2368,
+        "max_test_cosine": 0.5457,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "20e65777d2ce327035ae67400a94a6fe",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/20e65777d2ce327035ae67400a94a6fe/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/20e65777d2ce327035ae67400a94a6fe/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/20e65777d2ce327035ae67400a94a6fe/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/20e65777d2ce327035ae67400a94a6fe/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/20e65777d2ce327035ae67400a94a6fe/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/20e65777d2ce327035ae67400a94a6fe/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/20e65777d2ce327035ae67400a94a6fe/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 11.474,
+        "max_test_cosine": 0.7101,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "17ba1ba8f935f2bbdb01c957364e77d0",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/17ba1ba8f935f2bbdb01c957364e77d0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/17ba1ba8f935f2bbdb01c957364e77d0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/17ba1ba8f935f2bbdb01c957364e77d0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/17ba1ba8f935f2bbdb01c957364e77d0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/17ba1ba8f935f2bbdb01c957364e77d0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/17ba1ba8f935f2bbdb01c957364e77d0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/17ba1ba8f935f2bbdb01c957364e77d0/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.0043,
+        "max_test_cosine": 0.6899,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "a5af3ca6791da8292c48d6b905457dcf",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/a5af3ca6791da8292c48d6b905457dcf/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/a5af3ca6791da8292c48d6b905457dcf/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/a5af3ca6791da8292c48d6b905457dcf/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/a5af3ca6791da8292c48d6b905457dcf/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/a5af3ca6791da8292c48d6b905457dcf/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/a5af3ca6791da8292c48d6b905457dcf/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/a5af3ca6791da8292c48d6b905457dcf/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.7303,
+        "max_test_cosine": 0.6101,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "8d608e1a1a1f34adf4b6538438a0b930",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/8d608e1a1a1f34adf4b6538438a0b930/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/8d608e1a1a1f34adf4b6538438a0b930/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/8d608e1a1a1f34adf4b6538438a0b930/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/8d608e1a1a1f34adf4b6538438a0b930/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/8d608e1a1a1f34adf4b6538438a0b930/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/8d608e1a1a1f34adf4b6538438a0b930/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/8d608e1a1a1f34adf4b6538438a0b930/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.2724,
+        "max_test_cosine": 0.705,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "7f71383698c24d4f43dbb6421d614c0d",
+      "category": "table",
+      "synset": "04379243",
+      "split": "train",
+      "image": "data/evolve/shapenet/04379243/7f71383698c24d4f43dbb6421d614c0d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/7f71383698c24d4f43dbb6421d614c0d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/7f71383698c24d4f43dbb6421d614c0d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/7f71383698c24d4f43dbb6421d614c0d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/7f71383698c24d4f43dbb6421d614c0d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/7f71383698c24d4f43dbb6421d614c0d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/7f71383698c24d4f43dbb6421d614c0d/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.5765,
+        "max_test_cosine": 0.6105,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "161b5260bcc6f8fc9befe610bb4b9f25",
+      "category": "table",
+      "synset": "04379243",
+      "split": "val",
+      "image": "data/evolve/shapenet/04379243/161b5260bcc6f8fc9befe610bb4b9f25/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/161b5260bcc6f8fc9befe610bb4b9f25/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/161b5260bcc6f8fc9befe610bb4b9f25/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/161b5260bcc6f8fc9befe610bb4b9f25/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/161b5260bcc6f8fc9befe610bb4b9f25/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/161b5260bcc6f8fc9befe610bb4b9f25/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/161b5260bcc6f8fc9befe610bb4b9f25/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 6.812,
+        "max_test_cosine": 0.5554,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "240ddf8b63318ef534506cc3910614fe",
+      "category": "table",
+      "synset": "04379243",
+      "split": "val",
+      "image": "data/evolve/shapenet/04379243/240ddf8b63318ef534506cc3910614fe/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/240ddf8b63318ef534506cc3910614fe/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/240ddf8b63318ef534506cc3910614fe/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/240ddf8b63318ef534506cc3910614fe/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/240ddf8b63318ef534506cc3910614fe/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/240ddf8b63318ef534506cc3910614fe/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/240ddf8b63318ef534506cc3910614fe/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.2169,
+        "max_test_cosine": 0.6377,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "4bd85ce20325ba7442c20743f866e1a6",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/4bd85ce20325ba7442c20743f866e1a6/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/4bd85ce20325ba7442c20743f866e1a6/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/4bd85ce20325ba7442c20743f866e1a6/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/4bd85ce20325ba7442c20743f866e1a6/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/4bd85ce20325ba7442c20743f866e1a6/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/4bd85ce20325ba7442c20743f866e1a6/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/4bd85ce20325ba7442c20743f866e1a6/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.114,
+        "max_test_cosine": 0.5386,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "81a7b820899ccbf15ddefb7321dceac0",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/81a7b820899ccbf15ddefb7321dceac0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/81a7b820899ccbf15ddefb7321dceac0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/81a7b820899ccbf15ddefb7321dceac0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/81a7b820899ccbf15ddefb7321dceac0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/81a7b820899ccbf15ddefb7321dceac0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/81a7b820899ccbf15ddefb7321dceac0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/81a7b820899ccbf15ddefb7321dceac0/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 4.0943,
+        "max_test_cosine": 0.4876,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "79803d0a02bbdc93ff790997f2048517",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/79803d0a02bbdc93ff790997f2048517/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/79803d0a02bbdc93ff790997f2048517/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/79803d0a02bbdc93ff790997f2048517/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/79803d0a02bbdc93ff790997f2048517/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/79803d0a02bbdc93ff790997f2048517/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/79803d0a02bbdc93ff790997f2048517/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/79803d0a02bbdc93ff790997f2048517/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.7289,
+        "max_test_cosine": 0.6537,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "57b3fb45b6c484c8cd9052ebaae01826",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/57b3fb45b6c484c8cd9052ebaae01826/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/57b3fb45b6c484c8cd9052ebaae01826/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/57b3fb45b6c484c8cd9052ebaae01826/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/57b3fb45b6c484c8cd9052ebaae01826/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/57b3fb45b6c484c8cd9052ebaae01826/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/57b3fb45b6c484c8cd9052ebaae01826/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/57b3fb45b6c484c8cd9052ebaae01826/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.7196,
+        "max_test_cosine": 0.5156,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "7cf500d15ff839e92f35bf9c34b31609",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/7cf500d15ff839e92f35bf9c34b31609/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/7cf500d15ff839e92f35bf9c34b31609/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/7cf500d15ff839e92f35bf9c34b31609/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/7cf500d15ff839e92f35bf9c34b31609/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/7cf500d15ff839e92f35bf9c34b31609/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/7cf500d15ff839e92f35bf9c34b31609/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/7cf500d15ff839e92f35bf9c34b31609/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.7996,
+        "max_test_cosine": 0.6623,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "87f68a979aece6f71f29de30ec1bf6a3",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/87f68a979aece6f71f29de30ec1bf6a3/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/87f68a979aece6f71f29de30ec1bf6a3/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/87f68a979aece6f71f29de30ec1bf6a3/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/87f68a979aece6f71f29de30ec1bf6a3/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/87f68a979aece6f71f29de30ec1bf6a3/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/87f68a979aece6f71f29de30ec1bf6a3/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/87f68a979aece6f71f29de30ec1bf6a3/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.7314,
+        "max_test_cosine": 0.6027,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "3948782a95f084b92336765b86c93d9",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/3948782a95f084b92336765b86c93d9/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/3948782a95f084b92336765b86c93d9/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/3948782a95f084b92336765b86c93d9/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/3948782a95f084b92336765b86c93d9/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/3948782a95f084b92336765b86c93d9/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/3948782a95f084b92336765b86c93d9/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/3948782a95f084b92336765b86c93d9/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.4766,
+        "max_test_cosine": 0.5385,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "7ba457477629beb8888d5ca4abf8aff",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/7ba457477629beb8888d5ca4abf8aff/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/7ba457477629beb8888d5ca4abf8aff/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/7ba457477629beb8888d5ca4abf8aff/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/7ba457477629beb8888d5ca4abf8aff/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/7ba457477629beb8888d5ca4abf8aff/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/7ba457477629beb8888d5ca4abf8aff/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/7ba457477629beb8888d5ca4abf8aff/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.1698,
+        "max_test_cosine": 0.4762,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "67b312f1ecd5e4a9810b5070d24f8934",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/67b312f1ecd5e4a9810b5070d24f8934/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/67b312f1ecd5e4a9810b5070d24f8934/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/67b312f1ecd5e4a9810b5070d24f8934/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/67b312f1ecd5e4a9810b5070d24f8934/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/67b312f1ecd5e4a9810b5070d24f8934/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/67b312f1ecd5e4a9810b5070d24f8934/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/67b312f1ecd5e4a9810b5070d24f8934/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 1.4241,
+        "max_test_cosine": 0.5585,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "68925483ebc30618698ab31ac670e62f",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "train",
+      "image": "data/evolve/shapenet/04530566/68925483ebc30618698ab31ac670e62f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/68925483ebc30618698ab31ac670e62f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/68925483ebc30618698ab31ac670e62f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/68925483ebc30618698ab31ac670e62f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/68925483ebc30618698ab31ac670e62f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/68925483ebc30618698ab31ac670e62f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/68925483ebc30618698ab31ac670e62f/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 7.0728,
+        "max_test_cosine": 0.5915,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "8eeb2bec8499fc6ba60ce6f0a0028c13",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "val",
+      "image": "data/evolve/shapenet/04530566/8eeb2bec8499fc6ba60ce6f0a0028c13/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/8eeb2bec8499fc6ba60ce6f0a0028c13/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/8eeb2bec8499fc6ba60ce6f0a0028c13/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/8eeb2bec8499fc6ba60ce6f0a0028c13/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/8eeb2bec8499fc6ba60ce6f0a0028c13/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/8eeb2bec8499fc6ba60ce6f0a0028c13/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/8eeb2bec8499fc6ba60ce6f0a0028c13/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 2.8018,
+        "max_test_cosine": 0.5277,
+        "threshold": 1.0
+      }
+    },
+    {
+      "obj_id": "60c58f42072396986d4334e260ec617d",
+      "category": "watercraft",
+      "synset": "04530566",
+      "split": "val",
+      "image": "data/evolve/shapenet/04530566/60c58f42072396986d4334e260ec617d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/60c58f42072396986d4334e260ec617d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/60c58f42072396986d4334e260ec617d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/60c58f42072396986d4334e260ec617d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/60c58f42072396986d4334e260ec617d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/60c58f42072396986d4334e260ec617d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/60c58f42072396986d4334e260ec617d/pointcloud.npz",
+      "dedup": {
+        "nearest_test_chamfer": 3.1847,
+        "max_test_cosine": 0.5802,
+        "threshold": 1.0
+      }
+    }
+  ]
+}

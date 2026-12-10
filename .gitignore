@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+.pytest_cache/
+
+# MuJoCo writes this beside whatever invoked it
+MUJOCO_LOG.TXT
+
+# Downloaded data and generated outputs. The leading slashes matter: an unanchored "data/" would also match
+# src/physdec/data/, which is source. The manifests, splits and labels under data/evolve/ are versioned.
+/data/ShapeNet/
+/data/evolve/shapenet/
+/data/*.tar.gz
+/runs/
+/logs/
+/.physdec_assets/
+/serve.yaml
+/serve_round2.yaml

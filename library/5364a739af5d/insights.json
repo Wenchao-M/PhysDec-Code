@@ -1,0 +1,3100 @@
+[
+ {
+  "id": "ins_0001",
+  "scope": {
+   "category": "airplane",
+   "part_role": "wing"
+  },
+  "when": "A wing or wing-like panel joins a rounded fuselage at the side or top, not along the fuselage centerline.",
+  "do": "Find the fuselage surface height at the wing root's lateral offset (it is lower than the crest), then place the wing's near-fuselage face below that height or start the root inside the fuselage axis.",
+  "why": "Using the crest height leaves the wing floating a few hundredths above the curved flank, which splits the model into separate pieces.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "b5589ad89ceab860123d1d349cb8cfb9/r1->r2",
+   "15442b53631b7e88232438a710acf1da/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0002",
+  "scope": {
+   "category": "airplane",
+   "part_role": "engine"
+  },
+  "when": "Engine nacelles hang below or beside a wing, either on short pylons or directly under it.",
+  "do": "Size each nacelle so its upper surface reaches into the pylon or wing underside, and tilt each pylon so its end lands inside the nacelle; check the end heights after rotation.",
+  "why": "Undersized nacelles, or pylons that slope away after rotation, leave small gaps that detach the engines from the wing.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "b5589ad89ceab860123d1d349cb8cfb9/r1->r2",
+   "15442b53631b7e88232438a710acf1da/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0003",
+  "scope": {
+   "category": "airplane",
+   "part_role": "any"
+  },
+  "when": "An aircraft rests on the floor on landing gear, its belly or a low part such as nacelles, tail cone or propeller tips.",
+  "do": "Pick the parts that truly touch the floor and set their lowest z exactly to the ground; then check every other low part's bottom and either bring it to that same z or keep it clearly above it.",
+  "why": "Low parts that end a few hundredths above the floor are flagged as just off the ground and break clean floor contact.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "2c64c521c114df40e51f766854841067/r2->r3",
+   "b2ae4acd6774f410833bb0b457d51a52/r0->r1",
+   "468e504d8c28d8c9b8b8dbe00be04f1d/r0->r1",
+   "4385e4300e72e49e90b1d6deb98feec6/r1->r2",
+   "1ea7a36e4f353416fe1f6e05091d5d9/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0004",
+  "scope": {
+   "category": "airplane",
+   "part_role": "any"
+  },
+  "when": "A rotated or tilted part sits low on an aircraft, such as propeller blades set in an X, a swept fin or a tilted tail cone.",
+  "do": "Compute the part's lowest point after rotation from its tip or corner, not its center, and compare that height with the ground level.",
+  "why": "Rotation moves the lowest tip, so a part placed by its center ends up hovering just above the floor or dipping below it.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "2c64c521c114df40e51f766854841067/r2->r3",
+   "b2ae4acd6774f410833bb0b457d51a52/r0->r1",
+   "468e504d8c28d8c9b8b8dbe00be04f1d/r0->r1",
+   "4385e4300e72e49e90b1d6deb98feec6/r1->r2",
+   "1ea7a36e4f353416fe1f6e05091d5d9/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0005",
+  "scope": {
+   "category": "airplane",
+   "part_role": "wheel"
+  },
+  "when": "An aircraft may stand on landing gear struts or wheels below the fuselage or engines.",
+  "do": "Add gear only where struts or wheels are visible in the photos; measure gear height from the photographed belly clearance as a fraction of fuselage depth and size struts so their bottoms just reach the floor.",
+  "why": "Unseen gear adds extra parts, and gear that is too short or too tall leaves surface uncovered or lifts low parts off the floor.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "1ea7a36e4f353416fe1f6e05091d5d9/r0->r1",
+   "1ea7a36e4f353416fe1f6e05091d5d9/r1->r2",
+   "1ea7a36e4f353416fe1f6e05091d5d9/r2->r3",
+   "2c64c521c114df40e51f766854841067/r2->r3",
+   "4385e4300e72e49e90b1d6deb98feec6/r1->r2",
+   "4385e4300e72e49e90b1d6deb98feec6/r2->r3",
+   "468e504d8c28d8c9b8b8dbe00be04f1d/r0->r1",
+   "47e48c70040beb9c8db97d9bc169245/r0->r1",
+   "47e48c70040beb9c8db97d9bc169245/r1->r2",
+   "47e48c70040beb9c8db97d9bc169245/r2->r3",
+   "a73be4c48272735df64801ad2940cdd5/r2->r3",
+   "a9a7f21271b3efbaf446f92b52bbd82a/r0->r1",
+   "aa0802b8b940b7222296d88107d065f6/r1->r2",
+   "b2ae4acd6774f410833bb0b457d51a52/r0->r1",
+   "b2ae4acd6774f410833bb0b457d51a52/r1->r2",
+   "b4de0e888e562f40873ec74c119307b9/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0006",
+  "scope": {
+   "category": "airplane",
+   "part_role": "engine"
+  },
+  "when": "Engine nacelles or pods are visible on the wings or the rear fuselage, sometimes with gear or wheels hanging beneath them.",
+  "do": "Count the pods per side in the photos and model only that many. Measure each pod's spanwise offset, hang height, length and depth against fuselage length in the front, side and top views. Place pods as far outboard and as low as shown.",
+  "why": "Pods guessed from memory come out too many, too small, too far inboard or too high, adding false surface and missing the real one.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "15442b53631b7e88232438a710acf1da/r1->r2",
+   "1ea7a36e4f353416fe1f6e05091d5d9/r0->r1",
+   "237b5aa80b3d3461d1d47c38683a697d/r2->r3",
+   "2b8bcb6e208a69b16a3383b58c4a9330/r0->r1",
+   "2b8bcb6e208a69b16a3383b58c4a9330/r2->r3",
+   "47e48c70040beb9c8db97d9bc169245/r1->r2",
+   "64f01ada275ba83df1218670339368db/r1->r2",
+   "79784107e5be61a562347b4731688b0f/r0->r1",
+   "79784107e5be61a562347b4731688b0f/r1->r2",
+   "8af730a8f082af9167b9bb226efd81df/r0->r1",
+   "8af730a8f082af9167b9bb226efd81df/r1->r2",
+   "926749549b15941e6455d739a5cbd8d7/r1->r2",
+   "926749549b15941e6455d739a5cbd8d7/r2->r3",
+   "a73be4c48272735df64801ad2940cdd5/r0->r1",
+   "aa0802b8b940b7222296d88107d065f6/r2->r3",
+   "b3066d613364710797020a1f4453e3a4/r0->r1",
+   "b3066d613364710797020a1f4453e3a4/r1->r2",
+   "b3066d613364710797020a1f4453e3a4/r2->r3",
+   "b4de0e888e562f40873ec74c119307b9/r2->r3",
+   "b5589ad89ceab860123d1d349cb8cfb9/r0->r1",
+   "b5589ad89ceab860123d1d349cb8cfb9/r2->r3",
+   "b702e35f4a59e81f64801ad2940cdd5/r0->r1",
+   "b702e35f4a59e81f64801ad2940cdd5/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0007",
+  "scope": {
+   "category": "airplane",
+   "part_role": "tail"
+  },
+  "when": "A tailplane sits partway up or on top of the vertical fin, as in a T-tail, or the fin rises well above the fuselage.",
+  "do": "Set the fin height from the photographed stabilizer height above the fuselage, and set the stabilizer span as a measured fraction of the main wing span, not a default width.",
+  "why": "A fin that is too short drops the tailplane, and a tailplane that is too wide puts surface where there is none.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "79784107e5be61a562347b4731688b0f/r1->r2",
+   "b3066d613364710797020a1f4453e3a4/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0008",
+  "scope": {
+   "category": "airplane",
+   "part_role": "wing"
+  },
+  "when": "Main wings are visible in a top or front view, especially slender or swept wings that taper toward the tips.",
+  "do": "Measure tip-to-tip span and root chord as fractions of fuselage length in the top view, keep the chord as narrow as photographed, taper it toward the tips instead of using a constant-chord slab, and set the tips as far aft as the sweep shows.",
+  "why": "Default wings come out too short in span and too broad in chord, which leaves the true tips uncovered and fills the space ahead of the tail.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "1ea7a36e4f353416fe1f6e05091d5d9/r0->r1",
+   "237b5aa80b3d3461d1d47c38683a697d/r2->r3",
+   "2b8bcb6e208a69b16a3383b58c4a9330/r0->r1",
+   "47e48c70040beb9c8db97d9bc169245/r1->r2",
+   "64f01ada275ba83df1218670339368db/r1->r2",
+   "79784107e5be61a562347b4731688b0f/r0->r1",
+   "8af730a8f082af9167b9bb226efd81df/r0->r1",
+   "b3066d613364710797020a1f4453e3a4/r0->r1",
+   "b4de0e888e562f40873ec74c119307b9/r2->r3",
+   "b5589ad89ceab860123d1d349cb8cfb9/r0->r1",
+   "b5589ad89ceab860123d1d349cb8cfb9/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0009",
+  "scope": {
+   "category": "airplane",
+   "part_role": "tail"
+  },
+  "when": "Fins, tailplanes or endplates are visible at the rear of an aircraft in a side or top view.",
+  "do": "Place the tail surfaces so their trailing edges reach the fuselage's aft end as photographed. Extend the tail cone to the full measured length, and set fin height from the photo rather than a default.",
+  "why": "Tail groups placed by habit sit too far forward and too short, leaving uncovered surface aft and above the tail.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "15442b53631b7e88232438a710acf1da/r1->r2",
+   "2b8bcb6e208a69b16a3383b58c4a9330/r2->r3",
+   "8af730a8f082af9167b9bb226efd81df/r1->r2",
+   "926749549b15941e6455d739a5cbd8d7/r1->r2",
+   "926749549b15941e6455d739a5cbd8d7/r2->r3",
+   "a73be4c48272735df64801ad2940cdd5/r0->r1",
+   "aa0802b8b940b7222296d88107d065f6/r2->r3",
+   "b3066d613364710797020a1f4453e3a4/r2->r3",
+   "b702e35f4a59e81f64801ad2940cdd5/r0->r1",
+   "b702e35f4a59e81f64801ad2940cdd5/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0010",
+  "scope": {
+   "category": "airplane",
+   "part_role": "fuselage"
+  },
+  "when": "A fuselage is visible in front and top views alongside wings.",
+  "do": "Measure fuselage width and depth as fractions of its length in the front and top views, and size the body from those ratios. Then move canopy, intakes and other attached parts out to the new surface.",
+  "why": "A default-thickness body comes out too thin or too thick, leaving a ring of uncovered surface along its whole length.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "15442b53631b7e88232438a710acf1da/r1->r2",
+   "1ea7a36e4f353416fe1f6e05091d5d9/r1->r2",
+   "2b8bcb6e208a69b16a3383b58c4a9330/r2->r3",
+   "4385e4300e72e49e90b1d6deb98feec6/r2->r3",
+   "47e48c70040beb9c8db97d9bc169245/r0->r1",
+   "47e48c70040beb9c8db97d9bc169245/r2->r3",
+   "926749549b15941e6455d739a5cbd8d7/r1->r2",
+   "926749549b15941e6455d739a5cbd8d7/r2->r3",
+   "a73be4c48272735df64801ad2940cdd5/r0->r1",
+   "a73be4c48272735df64801ad2940cdd5/r2->r3",
+   "a9a7f21271b3efbaf446f92b52bbd82a/r0->r1",
+   "aa0802b8b940b7222296d88107d065f6/r1->r2",
+   "aa0802b8b940b7222296d88107d065f6/r2->r3",
+   "b2ae4acd6774f410833bb0b457d51a52/r1->r2",
+   "b702e35f4a59e81f64801ad2940cdd5/r0->r1",
+   "b702e35f4a59e81f64801ad2940cdd5/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0011",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A part and its mirrored twin taper, bevel or bend toward one end, such as left and right wings, fins or arms.",
+  "do": "Give the mirrored copy the opposite taper or bend sign along the mirrored local axis, then confirm that both copies narrow toward their outer ends.",
+  "why": "Reusing the same taper sign makes the mirrored copy widen toward its tip, so one side comes out badly misshapen.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "a73be4c48272735df64801ad2940cdd5/r2->r3",
+   "a9a7f21271b3efbaf446f92b52bbd82a/r0->r1",
+   "1ea7a36e4f353416fe1f6e05091d5d9/r1->r2",
+   "47e48c70040beb9c8db97d9bc169245/r0->r1",
+   "47e48c70040beb9c8db97d9bc169245/r2->r3",
+   "aa0802b8b940b7222296d88107d065f6/r1->r2",
+   "b2ae4acd6774f410833bb0b457d51a52/r1->r2",
+   "4385e4300e72e49e90b1d6deb98feec6/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0012",
+  "scope": {
+   "category": "airplane",
+   "part_role": "fuselage"
+  },
+  "when": "A nose cone or cockpit canopy is visible on a fuselage in side or top views.",
+  "do": "Measure nose length and canopy length as fractions of fuselage length in the side view. Give the nose a rounded profile as full as the photographed one, and set the canopy bottom slightly inside the fuselage top.",
+  "why": "Guessed sizes make the canopy too long and floating, and the nose too short and thin like a wedge, leaving the real nose surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "8af730a8f082af9167b9bb226efd81df/r1->r2",
+   "b3066d613364710797020a1f4453e3a4/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0013",
+  "scope": {
+   "category": "bench",
+   "part_role": "seat"
+  },
+  "when": "Frames, dividers, armrests or rails stand on top of a seat slab rather than passing through it.",
+  "do": "Set the seat thickness from the photographed edge, compute its top face as center z plus half-height, and start each resting part's bottom bar a little below that top face so it sinks into the slab.",
+  "why": "A thin default seat or a bottom bar placed exactly at the top face only grazes the seat, so those parts count as separate floating pieces.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "a03c239b05374a837c8303a5f3977966/r0->r1",
+   "7536b671103f96e5b12a55dfcc392e26/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0014",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A panel or part is tilted by a rotation, such as a reclined backrest, sloped leg-rest or angled brace that must join another part at one end.",
+  "do": "After choosing the rotation sign, compute the heights of both ends and check that the raised end matches the photo; then place the low end inside the part it joins.",
+  "why": "A wrong rotation sign raises the wrong end, so the part floats above its neighbour and splits off, and the model may fall in the drop test.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "188621bbfc7d9477ce27281f3b76d1f5/r0->r1",
+   "41bd68dd23107cc4b0aa56928723eca5/r0->r1",
+   "5bf10196a11a166466ebaa8e9b491151/r0->r1",
+   "72b55fd0ec85d68164ac9dbe3ce7e6be/r0->r1",
+   "7536b671103f96e5b12a55dfcc392e26/r0->r1",
+   "7b2dcc7c4c879e9116f7ad0d1093bd39/r0->r1",
+   "7fbb5bb76b0058be972398ea2df8e7c2/r0->r1",
+   "8cfa9f11baad72e2ebb98dd2e3409b7c/r0->r1",
+   "a03c239b05374a837c8303a5f3977966/r0->r1",
+   "a9432163d01a99f1d38b9064784c4b38/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0015",
+  "scope": {
+   "category": "bench",
+   "part_role": "frame"
+  },
+  "when": "Supports, braces or brackets seem to sit under or behind a bench seat, between or beside the end leg frames.",
+  "do": "Add such a part only if the photos clearly show it, give it its photographed thickness, and either run its bottom down to the legs' floor z or end it high and tucked inside the seat underside.",
+  "why": "Guessed or slender braces end up hanging low near the floor, are flagged just off the ground, and add surface where the bench has none.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "16592a1467b7751fbb9faba74eec2c74/r2->r3",
+   "ab131feec69007a42250bf58700b4d8f/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0016",
+  "scope": {
+   "category": "bench",
+   "part_role": "leg"
+  },
+  "when": "Bench legs or end-frame supports are visible below the seat in a side or front view.",
+  "do": "Measure the seat's underside height as a fraction of total bench height in the photos, then extend the legs down from the seat to the floor so the seat sits at that measured height.",
+  "why": "Default legs come out too short, which leaves the real feet uncovered and makes the seat look too deep compared with the back.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "16592a1467b7751fbb9faba74eec2c74/r2->r3",
+   "360d4f846b37b7fb5b9049c85f69b9b4/r1->r2",
+   "60757e398b7d51c5c143e86eb74c3988/r1->r2",
+   "6512b58401c7ea51ad5067eac75a07f7/r1->r2",
+   "7540e6df58bf00ff13eaf3e3f6d466d9/r0->r1",
+   "7540e6df58bf00ff13eaf3e3f6d466d9/r2->r3",
+   "7de0323af143c38bd4d8765e3910f617/r0->r1",
+   "8596664f3d7925cdfdeb515ad63cf4b0/r0->r1",
+   "8596664f3d7925cdfdeb515ad63cf4b0/r2->r3",
+   "874577f61fe70621a1370c1659f8eb45/r2->r3",
+   "92f1fa8d3b5da497ad5067eac75a07f7/r2->r3",
+   "94bd6118c10de515d201085e80edb26a/r1->r2",
+   "94bd6118c10de515d201085e80edb26a/r2->r3",
+   "961d59d3ba6c7e1bf174129a51bed83/r2->r3",
+   "a03c239b05374a837c8303a5f3977966/r1->r2",
+   "ab131feec69007a42250bf58700b4d8f/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0017",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A part that does not stand on the floor has its lowest point near the ground, such as a brace, a skirt or a low bracket.",
+  "do": "Compute that part's lowest z, including any rotation, and either set it exactly to the ground z of the floor-touching parts or raise it clearly above the floor.",
+  "why": "A bottom that ends slightly above the floor is flagged as just off the ground and breaks clean floor contact.",
+  "weight": 10,
+  "status": "active",
+  "source_pairs": [
+   "13c127aad3fc8e6af51fa0238791f5dc/r1->r2",
+   "16592a1467b7751fbb9faba74eec2c74/r2->r3",
+   "18a1fb21c8c1c18f4dbc4096bca262f3/r1->r2",
+   "2ccc8183090b97cb21a66e8dfcce514a/r1->r2",
+   "3aa8876d86cf481d3fd2d4d929afab9/r0->r1",
+   "50336797d9a86e9625d9442054ff1a51/r1->r2",
+   "5ff47fe4724d0c9320768660cf080d12/r1->r2",
+   "67b312f1ecd5e4a9810b5070d24f8934/r1->r2",
+   "7328b4c001a249ca39d3717288022c20/r0->r1",
+   "74dd744f5c5b9d132fb56cff2a0f826/r0->r1",
+   "8701046c07327e3063f9008a349ae40b/r1->r2",
+   "9ec420c3155ef5af707cdefe012d0353/r2->r3",
+   "a5f8af7423a45b293568a24dac4b6dc2/r0->r1",
+   "ab131feec69007a42250bf58700b4d8f/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0018",
+  "scope": {
+   "category": "bench",
+   "part_role": "frame"
+  },
+  "when": "Armrest frames, dividers or pedestal legs are visible on a bench seat in front and top views.",
+  "do": "Measure each frame's extent across the seat depth and each leg's distance from the seat ends as fractions of seat length and depth, and size and place the parts from those ratios.",
+  "why": "Frames and legs placed by habit come out too narrow and too far inboard, which leaves the real outboard surface uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "16592a1467b7751fbb9faba74eec2c74/r0->r1",
+   "360d4f846b37b7fb5b9049c85f69b9b4/r2->r3",
+   "481885f3ffe14c40665f42dc26fed092/r2->r3",
+   "613e9e33ebb303b0e9e2744369bf17a3/r0->r1",
+   "613e9e33ebb303b0e9e2744369bf17a3/r2->r3",
+   "874577f61fe70621a1370c1659f8eb45/r0->r1",
+   "92f1fa8d3b5da497ad5067eac75a07f7/r0->r1",
+   "9aafd6c69c331aef535e3a87e2212e35/r1->r2",
+   "a03c239b05374a837c8303a5f3977966/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0019",
+  "scope": {
+   "category": "bench",
+   "part_role": "leg"
+  },
+  "when": "Bench end frames or legs splay front-to-back in a side view, or the backrest reclines behind the seat.",
+  "do": "Measure the seat depth and the front-to-back spread of the feet in the side view as fractions of bench height, then set the rear feet at least as far back as the backrest's centre of mass.",
+  "why": "Legs set too upright under a shallow seat give a narrow footprint, so the reclined back tips the bench backward in the drop test.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "8596664f3d7925cdfdeb515ad63cf4b0/r0->r1",
+   "7540e6df58bf00ff13eaf3e3f6d466d9/r0->r1",
+   "360d4f846b37b7fb5b9049c85f69b9b4/r1->r2",
+   "6512b58401c7ea51ad5067eac75a07f7/r1->r2",
+   "60757e398b7d51c5c143e86eb74c3988/r1->r2",
+   "94bd6118c10de515d201085e80edb26a/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0020",
+  "scope": {
+   "category": "bench",
+   "part_role": "frame"
+  },
+  "when": "Intermediate supports, uprights or under-seat cross braces are visible along a bench's length between the two end frames.",
+  "do": "Count every such support in the photos, including one at the middle if shown, and place each at its measured fraction of seat length rather than at habitual inset positions.",
+  "why": "Supports placed by habit cover no real surface, and the true supports at other positions or at the centre stay uncovered.",
+  "weight": 4,
+  "status": "active",
+  "source_pairs": [
+   "16592a1467b7751fbb9faba74eec2c74/r0->r1",
+   "360d4f846b37b7fb5b9049c85f69b9b4/r1->r2",
+   "360d4f846b37b7fb5b9049c85f69b9b4/r2->r3",
+   "481885f3ffe14c40665f42dc26fed092/r2->r3",
+   "60757e398b7d51c5c143e86eb74c3988/r1->r2",
+   "613e9e33ebb303b0e9e2744369bf17a3/r0->r1",
+   "613e9e33ebb303b0e9e2744369bf17a3/r2->r3",
+   "6512b58401c7ea51ad5067eac75a07f7/r1->r2",
+   "7540e6df58bf00ff13eaf3e3f6d466d9/r0->r1",
+   "7540e6df58bf00ff13eaf3e3f6d466d9/r2->r3",
+   "7de0323af143c38bd4d8765e3910f617/r0->r1",
+   "7de0323af143c38bd4d8765e3910f617/r1->r2",
+   "8596664f3d7925cdfdeb515ad63cf4b0/r0->r1",
+   "8596664f3d7925cdfdeb515ad63cf4b0/r2->r3",
+   "874577f61fe70621a1370c1659f8eb45/r0->r1",
+   "874577f61fe70621a1370c1659f8eb45/r2->r3",
+   "92f1fa8d3b5da497ad5067eac75a07f7/r0->r1",
+   "92f1fa8d3b5da497ad5067eac75a07f7/r2->r3",
+   "94bd6118c10de515d201085e80edb26a/r1->r2",
+   "94bd6118c10de515d201085e80edb26a/r2->r3",
+   "961d59d3ba6c7e1bf174129a51bed83/r2->r3",
+   "9aafd6c69c331aef535e3a87e2212e35/r1->r2",
+   "a03c239b05374a837c8303a5f3977966/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0021",
+  "scope": {
+   "category": "bench",
+   "part_role": "seat"
+  },
+  "when": "A bench seat slab or slatted seat is visible edge-on in a side or front view.",
+  "do": "Measure the seat or slat edge thickness as a fraction of seat length in the edge-on view and size each slab from that ratio, neither adding bulk nor shaving it below the photographed thickness.",
+  "why": "A seat that is too thick shrinks the visible leg height, and slats that are too thin leave a band of real seat-top surface uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "360d4f846b37b7fb5b9049c85f69b9b4/r0->r1",
+   "481885f3ffe14c40665f42dc26fed092/r0->r1",
+   "7540e6df58bf00ff13eaf3e3f6d466d9/r2->r3",
+   "7de0323af143c38bd4d8765e3910f617/r0->r1",
+   "7de0323af143c38bd4d8765e3910f617/r1->r2",
+   "8596664f3d7925cdfdeb515ad63cf4b0/r2->r3",
+   "874577f61fe70621a1370c1659f8eb45/r2->r3",
+   "92f1fa8d3b5da497ad5067eac75a07f7/r2->r3",
+   "94bd6118c10de515d201085e80edb26a/r1->r2",
+   "961d59d3ba6c7e1bf174129a51bed83/r2->r3",
+   "a03c239b05374a837c8303a5f3977966/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0022",
+  "scope": {
+   "category": "bench",
+   "part_role": "frame"
+  },
+  "when": "A bench seat or backrest is slatted, or curved side ribs carry the seat and back at the ends or the supports, as seen in an end or side view.",
+  "do": "Add one thin rib per support that follows the photographed seat-and-back profile, overlapping both the slab and the support, and keep brackets as thin as photographed.",
+  "why": "Plain solid slabs without the ribs lose the slatted design, and thick brackets add false mass behind the legs that tips the bench.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "360d4f846b37b7fb5b9049c85f69b9b4/r0->r1",
+   "481885f3ffe14c40665f42dc26fed092/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0023",
+  "scope": {
+   "category": "bench",
+   "part_role": "armrest"
+  },
+  "when": "Armrests or end rails are visible at the ends of a bench seat in side or top views.",
+  "do": "Measure armrest length as a fraction of seat depth and its rise above the seat as a fraction of backrest height, then end it no farther forward than the photographed front edge.",
+  "why": "Default armrests come out too long and too high, so they stick out past the seat front and sit above the real low rails.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "360d4f846b37b7fb5b9049c85f69b9b4/r0->r1",
+   "481885f3ffe14c40665f42dc26fed092/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0024",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "door"
+  },
+  "when": "Doors or a front panel close the front of a cabinet carcass built from separate side, top and bottom panels.",
+  "do": "Place each door so its back face sits slightly behind the front edges of the side panels, overlapping them by a small depth rather than ending exactly at the carcass front plane.",
+  "why": "A door whose back face only meets the panel edges counts as a separate piece, and the handles on it detach as well.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "1ded292e60cf7f11178e7d331e641179/r0->r1",
+   "47f477a8b67d28028f1735145fdf5c5c/r0->r1",
+   "47f477a8b67d28028f1735145fdf5c5c/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0025",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "door"
+  },
+  "when": "Handles or pulls are visible on a cabinet or door face.",
+  "do": "Find the face carrying the handles in the photos and give the body's depth to that axis, compute that face's coordinate as body center plus half-size, and sink each handle's mounting end into it; redo this after any body resize.",
+  "why": "Handles placed from a guessed face position float just clear of it or land on the wrong face, splitting the model and falling in the drop test.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "1ded292e60cf7f11178e7d331e641179/r0->r1",
+   "47f477a8b67d28028f1735145fdf5c5c/r0->r1",
+   "47f477a8b67d28028f1735145fdf5c5c/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0026",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "shelf"
+  },
+  "when": "The interior of a cabinet is visible through an opening, open top or glass door.",
+  "do": "Add an interior shelf wherever a photo shows its edge, including through glass, and extend its sides and back slightly into the side and back panels so it overlaps them.",
+  "why": "Missing shelves leave real interior surface uncovered, guessed shelves add false surface, and shelves that only graze the inner faces float loose.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "1ded292e60cf7f11178e7d331e641179/r0->r1",
+   "28bd3151d50a4d78c59350d819542ec7/r1->r2",
+   "47f477a8b67d28028f1735145fdf5c5c/r0->r1",
+   "47f477a8b67d28028f1735145fdf5c5c/r1->r2",
+   "91ae8db92f3dd88b55a8aec4bacc60b8/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0027",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "door"
+  },
+  "when": "A cabinet door, open or closed, is visible in a side or front view and may stop short of the base or floor.",
+  "do": "Measure the door's top and bottom as fractions of cabinet height and hang it from its photographed top edge; then set its bottom exactly to the floor z or clearly above it.",
+  "why": "Full-height default doors cover surface that isn't there, and a door ending a few hundredths above the floor is flagged as just off the ground.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "5ff47fe4724d0c9320768660cf080d12/r1->r2",
+   "7328b4c001a249ca39d3717288022c20/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0028",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "base"
+  },
+  "when": "A cabinet's lower edge shows a toe kick, recess or stepped base in a side or front view.",
+  "do": "Run the side panels or carcass down to the floor at full width, and model a front-only toe kick as a shallow notch rather than a narrower plinth under the whole body.",
+  "why": "A carcass set on a narrow plinth lifts the body, leaves the full-width bottom surface uncovered, and leaves low parts hovering off the floor.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "5ff47fe4724d0c9320768660cf080d12/r1->r2",
+   "7328b4c001a249ca39d3717288022c20/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0029",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "body"
+  },
+  "when": "A cabinet or chest has a shallow serpentine or bowed front, but its sides and back look straight and flat in the photos.",
+  "do": "Build the carcass as an unbent box with flat sides. Model the curve only as a thin front panel that overlaps the box slightly, on the face where the photos show the drawers or handles.",
+  "why": "Bending the whole carcass bows every face and pulls the corners in, so the real flat outline is left uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "46bb63196198ffa2fc98aa4b97627df6/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0030",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A box-like part such as a carcass, top slab, panel or leg shows crisp, square corners and edges in the photos.",
+  "do": "Give that primitive near-zero shape exponents (about 0.1 or less) so its corners come out square, and round corners only as much as the photos show.",
+  "why": "Default rounded exponents around 0.2 or more shave off the corners, leaving the true corner surface uncovered along every edge.",
+  "weight": 5,
+  "status": "active",
+  "source_pairs": [
+   "161de75c52763afade3a1fb6044fe536/r0->r1",
+   "188621bbfc7d9477ce27281f3b76d1f5/r1->r2",
+   "1aeee7288b89ec1cc805dfe4ca9f2fdb/r1->r2",
+   "1aeee7288b89ec1cc805dfe4ca9f2fdb/r2->r3",
+   "265559742ce70231fc6d5ebddbbbc39f/r2->r3",
+   "292353a763d0870432af7736a533c197/r0->r1",
+   "37325d57c8ea891ad77ea5e1afa5bfe6/r1->r2",
+   "37325d57c8ea891ad77ea5e1afa5bfe6/r2->r3",
+   "3aa8876d86cf481d3fd2d4d929afab9/r1->r2",
+   "3e16cce54c6f0b0f8c21317f25d028ee/r0->r1",
+   "41bd68dd23107cc4b0aa56928723eca5/r1->r2",
+   "441726d957d718a137b2bb75885cfc44/r0->r1",
+   "441726d957d718a137b2bb75885cfc44/r2->r3",
+   "46bb63196198ffa2fc98aa4b97627df6/r0->r1",
+   "481705a12fb7d10a20363e2561dd589a/r2->r3",
+   "548f94cd0c5fba501148996e35417db6/r0->r1",
+   "6bf052e16794f2a73e1b2d018c0512/r0->r1",
+   "72502c40fc59b62f4fb68b983a4df738/r2->r3",
+   "7611c8605cb47d74b11647ffa4306609/r1->r2",
+   "78d16c052215997b925c6624a25951b5/r1->r2",
+   "8b7ee8229a579ee135836c728d324152/r0->r1",
+   "8c18ef2a9170a8144884161c20b458b0/r1->r2",
+   "8c18ef2a9170a8144884161c20b458b0/r2->r3",
+   "8f4e1c212f6631baa72c94415b7f58/r1->r2",
+   "96ff36cb731b29a61ad88f716ea80910/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0031",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "body"
+  },
+  "when": "A cabinet has glass, open or see-through fronts, or its doors and panels suggest a hollow storage carcass rather than a solid block.",
+  "do": "Build the carcass from separate thin side, top, bottom and back panels that overlap at the joints, with shelves inside, instead of one solid box, and attach the doors and fronts to those panels.",
+  "why": "A solid box leaves the real inner walls and shelf surfaces uncovered and buries any interior parts, which raises the surface error.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "28bd3151d50a4d78c59350d819542ec7/r1->r2",
+   "30ad23a8f6a3a4479725f8348364f5a8/r0->r1",
+   "4e89985989c6a1936aedbd2a02b96953/r2->r3",
+   "7328b4c001a249ca39d3717288022c20/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0032",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "body"
+  },
+  "when": "A cabinet or shelving unit's depth is visible in a side or oblique view.",
+  "do": "Measure carcass depth as a fraction of height in the side view, then size the side panels, top, bottom and every shelf to that same depth instead of a default.",
+  "why": "A default depth runs too deep, so the flanks read too wide and the back and plinth are pushed out to edges the object lacks.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "1566915c8a69d58812de5317fe5b354f/r1->r2",
+   "1566915c8a69d58812de5317fe5b354f/r2->r3",
+   "1ded292e60cf7f11178e7d331e641179/r1->r2",
+   "28bd3151d50a4d78c59350d819542ec7/r0->r1",
+   "3167991b1c87967ac59350d819542ec7/r2->r3",
+   "346419b6e2131dda5785f58f071c8c43/r0->r1",
+   "367044e655cdce1f109be8beeb87a681/r1->r2",
+   "367044e655cdce1f109be8beeb87a681/r2->r3",
+   "39db396f57ec698cc59350d819542ec7/r0->r1",
+   "39db396f57ec698cc59350d819542ec7/r2->r3",
+   "46bb63196198ffa2fc98aa4b97627df6/r1->r2",
+   "47f477a8b67d28028f1735145fdf5c5c/r2->r3",
+   "721c788bb55b083ae8a9bc001231a118/r2->r3",
+   "74c692a9018b66592246f58eda789fa1/r1->r2",
+   "84ef04bae77ca17d532e8683617554c4/r0->r1",
+   "84ef04bae77ca17d532e8683617554c4/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0033",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "door"
+  },
+  "when": "Handles or pulls on a cabinet front bow outward or stand off the face, as seen in side or oblique views.",
+  "do": "Model each handle as a thin curved bar with both ends sunk into the face and its middle standing off the face by the photographed gap, not as a straight rod lying flush.",
+  "why": "Flush straight rods leave the projecting handle surface uncovered and misrepresent the handle shape.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "47f477a8b67d28028f1735145fdf5c5c/r2->r3",
+   "74c692a9018b66592246f58eda789fa1/r1->r2",
+   "1ded292e60cf7f11178e7d331e641179/r1->r2",
+   "39db396f57ec698cc59350d819542ec7/r2->r3",
+   "39db396f57ec698cc59350d819542ec7/r0->r1",
+   "84ef04bae77ca17d532e8683617554c4/r0->r1",
+   "3167991b1c87967ac59350d819542ec7/r2->r3",
+   "367044e655cdce1f109be8beeb87a681/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0034",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "top"
+  },
+  "when": "A cabinet is built as stacked sections, such as a crown or roof, an upper case, a lower cupboard and a plinth, seen in front or side views.",
+  "do": "Measure each section's height as a fraction of total height and set each to that fraction; keep the crown no deeper or wider than the case below unless the photo shows an overhang.",
+  "why": "Guessed sections give an oversized roof and a squashed upper case, and an overdeep crown bulges past the case and leaves the true top uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "1566915c8a69d58812de5317fe5b354f/r2->r3",
+   "28bd3151d50a4d78c59350d819542ec7/r0->r1",
+   "721c788bb55b083ae8a9bc001231a118/r2->r3",
+   "1566915c8a69d58812de5317fe5b354f/r1->r2",
+   "367044e655cdce1f109be8beeb87a681/r2->r3",
+   "84ef04bae77ca17d532e8683617554c4/r2->r3",
+   "346419b6e2131dda5785f58f071c8c43/r0->r1",
+   "46bb63196198ffa2fc98aa4b97627df6/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0035",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "frame"
+  },
+  "when": "Side panels, slatted sides or a platform hang between posts or legs above the floor, leaving a gap below their bottom rail.",
+  "do": "Measure the leg clearance below the lowest rail as a fraction of post height, set the panel bottoms to that height, and rest inner platforms on that bottom rail.",
+  "why": "A default clearance places the panels and platform too high, which leaves a band of real lower side surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "1566915c8a69d58812de5317fe5b354f/r2->r3",
+   "28bd3151d50a4d78c59350d819542ec7/r0->r1",
+   "721c788bb55b083ae8a9bc001231a118/r2->r3",
+   "1566915c8a69d58812de5317fe5b354f/r1->r2",
+   "367044e655cdce1f109be8beeb87a681/r2->r3",
+   "84ef04bae77ca17d532e8683617554c4/r2->r3",
+   "346419b6e2131dda5785f58f071c8c43/r0->r1",
+   "46bb63196198ffa2fc98aa4b97627df6/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0036",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "drawer"
+  },
+  "when": "Drawer fronts, knobs or pulls are visible on only one face of a box-like cabinet whose other faces look plain.",
+  "do": "Put drawer fronts and knobs only on the face where the photos show them, and leave the side and back faces as plain panels; never copy drawers onto a mirrored or adjacent face.",
+  "why": "Drawers repeated on faces the photos show as plain add false surface and misplace the front of the cabinet.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "30ad23a8f6a3a4479725f8348364f5a8/r0->r1",
+   "4e89985989c6a1936aedbd2a02b96953/r2->r3",
+   "7328b4c001a249ca39d3717288022c20/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0037",
+  "scope": {
+   "category": "cabinet",
+   "part_role": "body"
+  },
+  "when": "A cabinet face shows a recessed opening, bin or cavity set into it, darker or shadowed, in front or oblique views.",
+  "do": "Model the opening as thin frame panels around its edges plus a back panel set back to the photographed recess depth, not as a solid plate on the face, and keep the outer box depth unchanged.",
+  "why": "A projecting plate covers a hollow that is not there, and deepening the box to fill it pushes the outline past the real edges.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "30ad23a8f6a3a4479725f8348364f5a8/r0->r1",
+   "4e89985989c6a1936aedbd2a02b96953/r2->r3",
+   "7328b4c001a249ca39d3717288022c20/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0038",
+  "scope": {
+   "category": "car",
+   "part_role": "wheel"
+  },
+  "when": "Wheels stand outboard of a narrow body or nose, as on open-wheel cars, so the wheel's inner face does not reach the bodywork.",
+  "do": "Add one thin axle or suspension member per wheel pair that runs from inside each wheel hub through the body, overlapping both. Then check each wheel's inner face against the body edge at that axle position.",
+  "why": "Wheels set beside a narrow nose or behind short sidepods touch nothing, so each one becomes a separate floating piece.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "41bd68dd23107cc4b0aa56928723eca5/r0->r1",
+   "188621bbfc7d9477ce27281f3b76d1f5/r0->r1",
+   "8cfa9f11baad72e2ebb98dd2e3409b7c/r0->r1",
+   "7b2dcc7c4c879e9116f7ad0d1093bd39/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0039",
+  "scope": {
+   "category": "car",
+   "part_role": "body"
+  },
+  "when": "Small parts such as mirrors, running boards, a steering wheel or a windshield attach to a rounded car body or the cockpit floor.",
+  "do": "Compute the body surface height at the part's own lateral offset, allowing for rounded edges, and sink the part's mounting end slightly below it. Never place it from the body's crest or nominal top face.",
+  "why": "Parts placed at the nominal top or edge hover a few hundredths off the curved surface, split the model, and fall in the drop test.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "41bd68dd23107cc4b0aa56928723eca5/r0->r1",
+   "188621bbfc7d9477ce27281f3b76d1f5/r0->r1",
+   "8cfa9f11baad72e2ebb98dd2e3409b7c/r0->r1",
+   "7b2dcc7c4c879e9116f7ad0d1093bd39/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0040",
+  "scope": {
+   "category": "car",
+   "part_role": "wheel"
+  },
+  "when": "Car wheels are visible in front and side views, partly hidden by the body or wheel arches.",
+  "do": "Measure how far each wheel sticks out past the body side in the front view and how much of it shows below the body in the side view, then set wheel width, offset and radius to match.",
+  "why": "Wheels set by habit stick out too far or sink too deep into the body, which adds false surface or leaves the exposed tire surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "2ccc8183090b97cb21a66e8dfcce514a/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0041",
+  "scope": {
+   "category": "car",
+   "part_role": "body"
+  },
+  "when": "A car is photographed from an angle where its front and rear ends could be confused, especially a low car with the cabin set off-centre.",
+  "do": "Before placing parts, name the front from headlights, grille or intakes and windshield rake, and the rear from tail lights, diffuser or exhausts; then place hood, cabin, deck and larger wheels at the measured ends.",
+  "why": "A flipped front/back reading puts the hood on the engine-deck end, shifts the cabin the wrong way and swaps wheel sizes, leaving surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "265559742ce70231fc6d5ebddbbbc39f/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0042",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A whole layout must be reversed end-to-end along one axis after its front and back were read the wrong way round.",
+  "do": "Negate every part's position along that axis, negate rotations that tilt parts toward or away from it, and flip the sign of any taper or bend along it; then check that each sloped end still matches the photo.",
+  "why": "Moving the positions alone leaves parts sloped and tapered the old way, so tilted panels and tapered ends point backward.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "265559742ce70231fc6d5ebddbbbc39f/r0->r1",
+   "3948782a95f084b92336765b86c93d9/r1->r2",
+   "87f68a979aece6f71f29de30ec1bf6a3/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0043",
+  "scope": {
+   "category": "car",
+   "part_role": "body"
+  },
+  "when": "A car's side view shows a beltline where the window line meets the flat painted flank, including the door tops of open cars.",
+  "do": "Measure beltline height as a fraction of total height and end the lower body there along the full length; give the stacked bodies near-square exponents at their joint so the flank stays continuous.",
+  "why": "A lower body that is too low or too thick, or rounded edges at the joint, cuts a groove or leaves a missing band along the sides.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "8f4e1c212f6631baa72c94415b7f58/r2->r3",
+   "911029433b8ff0f1afe1d4530f4c6e24/r0->r1",
+   "60066a5369f1354e631a23fef2ba638b/r1->r2",
+   "7b2dcc7c4c879e9116f7ad0d1093bd39/r1->r2",
+   "51db4b49c5fc04a1d2350421a9405ba/r1->r2",
+   "1a15dff06b073d7282a2d03a8c21b1d6/r0->r1",
+   "2fcec17ab09a42782a9eb0f146e94477/r2->r3",
+   "662cd6478fa3dd482d7d789814cae761/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0044",
+  "scope": {
+   "category": "car",
+   "part_role": "wing"
+  },
+  "when": "A rear spoiler or wing is visible on a car's trunk or deck in side or top views.",
+  "do": "Measure the spoiler's chord and its aft edge as fractions of body length in the side view, and keep its trailing edge no farther back than the photographed rear end.",
+  "why": "Spoilers sized by habit overhang behind the car and add surface where there is none.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "8f4e1c212f6631baa72c94415b7f58/r2->r3",
+   "911029433b8ff0f1afe1d4530f4c6e24/r0->r1",
+   "60066a5369f1354e631a23fef2ba638b/r1->r2",
+   "7b2dcc7c4c879e9116f7ad0d1093bd39/r1->r2",
+   "51db4b49c5fc04a1d2350421a9405ba/r1->r2",
+   "1a15dff06b073d7282a2d03a8c21b1d6/r0->r1",
+   "2fcec17ab09a42782a9eb0f146e94477/r2->r3",
+   "662cd6478fa3dd482d7d789814cae761/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0045",
+  "scope": {
+   "category": "car",
+   "part_role": "body"
+  },
+  "when": "A car's cabin or greenhouse sits on the lower body, visible in side, front and top views.",
+  "do": "In the side view, measure the cabin's front and rear ends as fractions of body length and its roof height above the beltline. In the front view, measure roof width against base width, and taper only by that measured ratio.",
+  "why": "Guessed cabins stop short of the tail or overhang it, and strong tapers collapse the roof or pull the sides inside the true glass.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "188621bbfc7d9477ce27281f3b76d1f5/r1->r2",
+   "1a15dff06b073d7282a2d03a8c21b1d6/r2->r3",
+   "1aeee7288b89ec1cc805dfe4ca9f2fdb/r1->r2",
+   "1aeee7288b89ec1cc805dfe4ca9f2fdb/r2->r3",
+   "265559742ce70231fc6d5ebddbbbc39f/r2->r3",
+   "2ccc8183090b97cb21a66e8dfcce514a/r2->r3",
+   "41bd68dd23107cc4b0aa56928723eca5/r1->r2",
+   "41bd68dd23107cc4b0aa56928723eca5/r2->r3",
+   "4822076e48b366371f0d59cde6139796/r2->r3",
+   "51db4b49c5fc04a1d2350421a9405ba/r2->r3",
+   "72502c40fc59b62f4fb68b983a4df738/r2->r3",
+   "7611c8605cb47d74b11647ffa4306609/r1->r2",
+   "791885fd798b1981c1006ed55bc1a3fc/r2->r3",
+   "8f4e1c212f6631baa72c94415b7f58/r1->r2",
+   "911029433b8ff0f1afe1d4530f4c6e24/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0046",
+  "scope": {
+   "category": "car",
+   "part_role": "body"
+  },
+  "when": "A low car or open-wheel car shows its floor, sidepods, tub or nose cone just above the ground in a side view.",
+  "do": "Measure underside clearance as a fraction of wheel diameter and set floor and sidepod bottoms to it. Then check the lowest z of any tapered nose or sidepod at its widened end, keeping it above tyre bottoms.",
+  "why": "Bodies left riding high leave low surface uncovered, and tapered parts that swell downward scrape the floor or carry the car.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "188621bbfc7d9477ce27281f3b76d1f5/r1->r2",
+   "1a15dff06b073d7282a2d03a8c21b1d6/r2->r3",
+   "1aeee7288b89ec1cc805dfe4ca9f2fdb/r1->r2",
+   "1aeee7288b89ec1cc805dfe4ca9f2fdb/r2->r3",
+   "265559742ce70231fc6d5ebddbbbc39f/r2->r3",
+   "2ccc8183090b97cb21a66e8dfcce514a/r2->r3",
+   "41bd68dd23107cc4b0aa56928723eca5/r1->r2",
+   "41bd68dd23107cc4b0aa56928723eca5/r2->r3",
+   "4822076e48b366371f0d59cde6139796/r2->r3",
+   "51db4b49c5fc04a1d2350421a9405ba/r2->r3",
+   "72502c40fc59b62f4fb68b983a4df738/r2->r3",
+   "7611c8605cb47d74b11647ffa4306609/r1->r2",
+   "791885fd798b1981c1006ed55bc1a3fc/r2->r3",
+   "8f4e1c212f6631baa72c94415b7f58/r1->r2",
+   "911029433b8ff0f1afe1d4530f4c6e24/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0047",
+  "scope": {
+   "category": "car",
+   "part_role": "body"
+  },
+  "when": "A car's lower body is visible end to end in side and top views, with its nose and tail overhanging the wheels.",
+  "do": "Measure the front and rear overhangs as fractions of wheelbase in the side view. End the lower body's nose and tail at those measured points, and stretch it no further.",
+  "why": "A body lengthened by guess overshoots the true nose and tail, which adds false surface and raises the error.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "1a15dff06b073d7282a2d03a8c21b1d6/r2->r3",
+   "51db4b49c5fc04a1d2350421a9405ba/r2->r3",
+   "911029433b8ff0f1afe1d4530f4c6e24/r2->r3",
+   "791885fd798b1981c1006ed55bc1a3fc/r2->r3",
+   "4822076e48b366371f0d59cde6139796/r2->r3",
+   "41bd68dd23107cc4b0aa56928723eca5/r2->r3",
+   "2ccc8183090b97cb21a66e8dfcce514a/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0048",
+  "scope": {
+   "category": "car",
+   "part_role": "body"
+  },
+  "when": "Front or rear bumpers are visible at the nose or tail of a car body in side or top views.",
+  "do": "Model each bumper as a thin slab whose depth along the car's length matches the photographed bumper projection, a small fraction of body length, overlapping the body end only slightly, not a thick block buried deep in it.",
+  "why": "Thick, deeply sunk bumpers bulk out and blunt the ends, misrepresenting the car's shape while covering no extra real surface.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "56388e6da162d2b67c3b854f77474018/r1->r2",
+   "72502c40fc59b62f4fb68b983a4df738/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0049",
+  "scope": {
+   "category": "chair",
+   "part_role": "seat"
+  },
+  "when": "A chair's seat and backrest form one continuous sling or curved shell, seen edge-on in a side view.",
+  "do": "Measure the sling's front lip position as a fraction of seat depth and its back top height as a fraction of chair height, then size and place the seat and back primitives so they reach both measured ends.",
+  "why": "A sling sized by habit stops short at the front lip and the back top, which leaves both end surfaces uncovered and shifts weight so the chair can tip.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "71539c627eda703490ad276cd2af3a4/r0->r1",
+   "3b5eb8c85130476a38dc42f802aebe31/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0050",
+  "scope": {
+   "category": "chair",
+   "part_role": "back"
+  },
+  "when": "A chair's back panel looks upright in a side view, flush with the rear of the arms or sides and running down to the base.",
+  "do": "Model the back as a vertical slab whose rear face is level with the rear of the arms, and run its bottom down into the base; tilt it only as much as the side view shows.",
+  "why": "A forward-tilted back that ends at seat height leaves the whole rear face from the top rail to the floor uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "71539c627eda703490ad276cd2af3a4/r0->r1",
+   "3b5eb8c85130476a38dc42f802aebe31/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0051",
+  "scope": {
+   "category": "chair",
+   "part_role": "seat"
+  },
+  "when": "A chair seat slab or cushion is visible edge-on in a side or front view, with legs, a base or arms around it.",
+  "do": "Measure the seat top's height and the seat edge thickness as fractions of total chair height in the side view, then set the seat's center z and half-height so both match, without defaulting to a thin slab.",
+  "why": "Default seats come out too thin or at the wrong height, which leaves a band of real seat rim and seat-top surface uncovered.",
+  "weight": 4,
+  "status": "active",
+  "source_pairs": [
+   "1e7c8833d231178fdcddd0cba5e9fbec/r0->r1",
+   "379f0efc898d7a7e9fe74a48bbc553d7/r0->r1",
+   "379f0efc898d7a7e9fe74a48bbc553d7/r2->r3",
+   "3a9de2db9d78546892979c651b40698c/r0->r1",
+   "3a9de2db9d78546892979c651b40698c/r2->r3",
+   "3b5eb8c85130476a38dc42f802aebe31/r1->r2",
+   "3e2375ff9e7af8002861ed753d5b88a1/r0->r1",
+   "4499729e53c858ae71a782a4379556c7/r0->r1",
+   "4499729e53c858ae71a782a4379556c7/r1->r2",
+   "4499729e53c858ae71a782a4379556c7/r2->r3",
+   "50b4851d6e067f9bdfcd57c2094a665f/r0->r1",
+   "50b4851d6e067f9bdfcd57c2094a665f/r2->r3",
+   "568050037ad958625ea33df4b8846880/r0->r1",
+   "568050037ad958625ea33df4b8846880/r2->r3",
+   "5f06664b4eb0af4c352fc7e973ba7787/r1->r2",
+   "67017c046fee2900d09b414c3d8c49bc/r1->r2",
+   "697cb70c54a483f1f80ff10f4838c137/r0->r1",
+   "697cb70c54a483f1f80ff10f4838c137/r1->r2",
+   "6acb045fe11f7a81f771b7c5ceefa9be/r1->r2",
+   "700b11e2ea3e941faffa8ecba9b9d6f4/r1->r2",
+   "71539c627eda703490ad276cd2af3a4/r2->r3",
+   "791c488a167bd73f91663a74ccd2338/r0->r1",
+   "98ac0106ad244505e04fc3fcc1c852e0/r1->r2",
+   "9b359e42a5bc98572085b87de8f7581b/r0->r1",
+   "9b359e42a5bc98572085b87de8f7581b/r1->r2",
+   "9b359e42a5bc98572085b87de8f7581b/r2->r3",
+   "a85e81c62bed11ea7f4e21263a28c500/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0052",
+  "scope": {
+   "category": "chair",
+   "part_role": "frame"
+  },
+  "when": "Stretchers, rails or footrest rings run between chair legs, visible in a front or side view.",
+  "do": "Measure each stretcher's or ring's height above the floor as a fraction of seat height and its tube thickness against leg thickness, then place and size it from those ratios instead of putting it low by habit.",
+  "why": "Stretchers and rings placed by habit sit too low and too thin, so the real braces higher up are left uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "1e7c8833d231178fdcddd0cba5e9fbec/r0->r1",
+   "379f0efc898d7a7e9fe74a48bbc553d7/r0->r1",
+   "3a9de2db9d78546892979c651b40698c/r0->r1",
+   "67017c046fee2900d09b414c3d8c49bc/r1->r2",
+   "4499729e53c858ae71a782a4379556c7/r1->r2",
+   "568050037ad958625ea33df4b8846880/r0->r1",
+   "697cb70c54a483f1f80ff10f4838c137/r0->r1",
+   "791c488a167bd73f91663a74ccd2338/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0053",
+  "scope": {
+   "category": "chair",
+   "part_role": "leg"
+  },
+  "when": "Chair legs are visible below the seat in front, side and top views.",
+  "do": "Measure leg thickness and the spread of the feet as fractions of seat width in the front and top views. Put leg tops flush with the seat corners and tilt splayed legs outward so the feet land at the measured spread.",
+  "why": "Legs set by habit come out too thin, too far inboard or too upright, which leaves the real outer leg surface uncovered.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "1e7c8833d231178fdcddd0cba5e9fbec/r0->r1",
+   "1e7c8833d231178fdcddd0cba5e9fbec/r1->r2",
+   "379f0efc898d7a7e9fe74a48bbc553d7/r0->r1",
+   "3a9de2db9d78546892979c651b40698c/r0->r1",
+   "3e2375ff9e7af8002861ed753d5b88a1/r2->r3",
+   "4499729e53c858ae71a782a4379556c7/r1->r2",
+   "50b4851d6e067f9bdfcd57c2094a665f/r0->r1",
+   "568050037ad958625ea33df4b8846880/r0->r1",
+   "56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/r2->r3",
+   "67017c046fee2900d09b414c3d8c49bc/r1->r2",
+   "697cb70c54a483f1f80ff10f4838c137/r0->r1",
+   "697cb70c54a483f1f80ff10f4838c137/r1->r2",
+   "697cb70c54a483f1f80ff10f4838c137/r2->r3",
+   "6acb045fe11f7a81f771b7c5ceefa9be/r2->r3",
+   "791c488a167bd73f91663a74ccd2338/r0->r1",
+   "791c488a167bd73f91663a74ccd2338/r2->r3",
+   "98ac0106ad244505e04fc3fcc1c852e0/r0->r1",
+   "9b359e42a5bc98572085b87de8f7581b/r2->r3",
+   "a85e81c62bed11ea7f4e21263a28c500/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0054",
+  "scope": {
+   "category": "chair",
+   "part_role": "frame"
+  },
+  "when": "A chair shows an apron or skirt band below the seat edges between the legs, with open space visible under the seat.",
+  "do": "Model the apron as four thin boards along the seat edges, each overlapping the seat underside and the two legs it joins, with its bottom at the photographed apron depth, never one solid block.",
+  "why": "A solid apron block fills the hollow under the seat with false surface and misplaces the real board faces.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "1e7c8833d231178fdcddd0cba5e9fbec/r1->r2",
+   "3e2375ff9e7af8002861ed753d5b88a1/r0->r1",
+   "3e2375ff9e7af8002861ed753d5b88a1/r2->r3",
+   "4499729e53c858ae71a782a4379556c7/r2->r3",
+   "568050037ad958625ea33df4b8846880/r2->r3",
+   "56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/r2->r3",
+   "5f06664b4eb0af4c352fc7e973ba7787/r1->r2",
+   "697cb70c54a483f1f80ff10f4838c137/r2->r3",
+   "6acb045fe11f7a81f771b7c5ceefa9be/r2->r3",
+   "700b11e2ea3e941faffa8ecba9b9d6f4/r1->r2",
+   "71539c627eda703490ad276cd2af3a4/r2->r3",
+   "791c488a167bd73f91663a74ccd2338/r2->r3",
+   "98ac0106ad244505e04fc3fcc1c852e0/r0->r1",
+   "98ac0106ad244505e04fc3fcc1c852e0/r1->r2",
+   "9b359e42a5bc98572085b87de8f7581b/r1->r2",
+   "a85e81c62bed11ea7f4e21263a28c500/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0055",
+  "scope": {
+   "category": "chair",
+   "part_role": "body"
+  },
+  "when": "A chair's seat is a cup, egg or bowl-shaped shell whose open hollow interior is visible from the front or the top.",
+  "do": "Build the shell as a thin-walled hollow form, such as a wall ring plus a thin bowl bottom that overlap each other, rimmed to the photographed opening, instead of one solid ellipsoid.",
+  "why": "A solid ellipsoid fills the cup, so the real inner wall and seat surface stay uncovered and the rim shape is lost.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "3b5eb8c85130476a38dc42f802aebe31/r1->r2",
+   "379f0efc898d7a7e9fe74a48bbc553d7/r2->r3",
+   "6acb045fe11f7a81f771b7c5ceefa9be/r1->r2",
+   "3a9de2db9d78546892979c651b40698c/r2->r3",
+   "4499729e53c858ae71a782a4379556c7/r0->r1",
+   "a85e81c62bed11ea7f4e21263a28c500/r0->r1",
+   "50b4851d6e067f9bdfcd57c2094a665f/r2->r3",
+   "9b359e42a5bc98572085b87de8f7581b/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0056",
+  "scope": {
+   "category": "chair",
+   "part_role": "frame"
+  },
+  "when": "Footrest rings or stretchers join chair or stool legs that splay outward toward the floor, seen in front or side views.",
+  "do": "Compute each splayed leg's horizontal offset at the ring's own height by interpolating between leg top and foot, then size the ring's radius or the stretcher's length so it reaches into each leg there.",
+  "why": "Rings sized from the leg-top spread end up inside or short of the splayed legs, so they cover no real surface and can detach.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "791c488a167bd73f91663a74ccd2338/r2->r3",
+   "a85e81c62bed11ea7f4e21263a28c500/r1->r2",
+   "6acb045fe11f7a81f771b7c5ceefa9be/r2->r3",
+   "697cb70c54a483f1f80ff10f4838c137/r2->r3",
+   "56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/r2->r3",
+   "3e2375ff9e7af8002861ed753d5b88a1/r2->r3",
+   "98ac0106ad244505e04fc3fcc1c852e0/r0->r1",
+   "1e7c8833d231178fdcddd0cba5e9fbec/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0057",
+  "scope": {
+   "category": "chair",
+   "part_role": "back"
+  },
+  "when": "A chair back is built from spindles, dowels, slats or uprights below a top rail, visible in front or side views.",
+  "do": "Measure each spindle's or slat's thickness and the top rail's height against leg thickness in the front view, then size every spindle and rail from those ratios instead of a slim default rod.",
+  "why": "Default spindles and rails come out too thin, which leaves a ring of real rod surface uncovered along every member.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "50b4851d6e067f9bdfcd57c2094a665f/r0->r1",
+   "697cb70c54a483f1f80ff10f4838c137/r1->r2",
+   "9b359e42a5bc98572085b87de8f7581b/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0058",
+  "scope": {
+   "category": "chair",
+   "part_role": "back"
+  },
+  "when": "Back uprights or rear legs rise to meet a curved, horseshoe or arched back rail that wraps around or behind the seat, seen in top or side views.",
+  "do": "Find the rail tube's centerline at each upright's lateral offset and height, then set the upright's position so its top lands inside that tube rather than at the seat corner spacing.",
+  "why": "Uprights placed at the seat corners end up inside the rail's curve and miss the tube, so the rail floats as a separate piece and falls.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "56c8c9cfb9e6b1b9fdef1c01cbd4ae0c/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0059",
+  "scope": {
+   "category": "display",
+   "part_role": "screen"
+  },
+  "when": "A stand neck, pole or wall arm joins the back of a screen panel, especially when the neck or arm is tilted.",
+  "do": "Compute the panel's back-face coordinate as center plus half-thickness along its depth axis. Find the neck's top end after rotation, and sink it past that face into the flat central back, not a rounded corner. Redo this after any panel resize.",
+  "why": "A tilted neck ends behind the panel, and rounded edges open a gap, so the screen floats and falls forward off the stand.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "72b55fd0ec85d68164ac9dbe3ce7e6be/r0->r1",
+   "7fbb5bb76b0058be972398ea2df8e7c2/r0->r1",
+   "5bf10196a11a166466ebaa8e9b491151/r0->r1",
+   "a9432163d01a99f1d38b9064784c4b38/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0060",
+  "scope": {
+   "category": "display",
+   "part_role": "screen"
+  },
+  "when": "A display is built as a front screen slab plus a rear housing, wedge or bezel block behind it.",
+  "do": "Measure the bezel and housing depth as fractions of screen width in side or top views. Size the slabs to those depths, then set the screen's back face slightly behind the housing's front face so the two overlap.",
+  "why": "A too-thin screen slab leaves edge surface uncovered, and a screen that only meets the housing face counts as a separate piece and drops off.",
+  "weight": 5,
+  "status": "active",
+  "source_pairs": [
+   "2361d8f169a7f3479ed83bc63b2fb8ab/r0->r1",
+   "23c99db82c910931e2c8e43c97ec5a85/r0->r1",
+   "2d828dc0e75a47ab760433abc0037bf6/r1->r2",
+   "2d828dc0e75a47ab760433abc0037bf6/r2->r3",
+   "3aee103b0bde9cd7c16bf14ed6ef2f6/r2->r3",
+   "5bf10196a11a166466ebaa8e9b491151/r0->r1",
+   "72b55fd0ec85d68164ac9dbe3ce7e6be/r0->r1",
+   "72b55fd0ec85d68164ac9dbe3ce7e6be/r2->r3",
+   "7fbb5bb76b0058be972398ea2df8e7c2/r0->r1",
+   "813b3e438a8fcb189d9f3b4d1ec94c69/r1->r2",
+   "95df08344f4737e078785e24320d5ee9/r2->r3",
+   "a6fe1a137c076e51d404da78b2c36d5d/r1->r2",
+   "a9432163d01a99f1d38b9064784c4b38/r0->r1",
+   "ab69e803c34c6b8536871b478a4420ba/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0061",
+  "scope": {
+   "category": "display",
+   "part_role": "screen"
+  },
+  "when": "A display or framed panel shows a border or bezel ring around its front face, with the panel edge visible in a side or top view.",
+  "do": "Size the panel slab to the full photographed edge thickness, and model the border as a thin lip of small depth that sits proud of the front face and overlaps it, not as a full-depth ring around a thin recessed sheet.",
+  "why": "A thin membrane inside a deep frame leaves the panel's real interior depth uncovered and doubles overlap, which raises the surface error.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "2d828dc0e75a47ab760433abc0037bf6/r1->r2",
+   "2d828dc0e75a47ab760433abc0037bf6/r2->r3",
+   "3aee103b0bde9cd7c16bf14ed6ef2f6/r2->r3",
+   "ab69e803c34c6b8536871b478a4420ba/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0062",
+  "scope": {
+   "category": "display",
+   "part_role": "screen"
+  },
+  "when": "A flat screen or sign panel is carried by a neck, mast, truss or wall mount that sits on one side of it.",
+  "do": "Name the viewing face from the bezel, the printed face or the glass, and the back from the struts or mount, then put the panel on the front side of its support and every support part behind it.",
+  "why": "A panel set on the wrong side of its mast or stand covers the support's surface and leaves the real panel surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "95df08344f4737e078785e24320d5ee9/r2->r3",
+   "813b3e438a8fcb189d9f3b4d1ec94c69/r1->r2",
+   "2361d8f169a7f3479ed83bc63b2fb8ab/r0->r1",
+   "a6fe1a137c076e51d404da78b2c36d5d/r1->r2",
+   "23c99db82c910931e2c8e43c97ec5a85/r0->r1",
+   "72b55fd0ec85d68164ac9dbe3ce7e6be/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0063",
+  "scope": {
+   "category": "display",
+   "part_role": "base"
+  },
+  "when": "A display stands on a pedestal disc or foot below its screen, seen in front and side views.",
+  "do": "Measure the screen's height-to-width ratio and the base width as a fraction of screen width in the front view, size the screen and base from those ratios, then set the neck length to bridge them.",
+  "why": "Default screens come out too tall and bases too small, which leaves a ring of real base surface and the screen's true top edge uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "18371c836b01c024b41d52ced3f83dc3/r1->r2",
+   "2361d8f169a7f3479ed83bc63b2fb8ab/r0->r1",
+   "2361d8f169a7f3479ed83bc63b2fb8ab/r1->r2",
+   "23c99db82c910931e2c8e43c97ec5a85/r0->r1",
+   "3057eaec13a196fd5b244f7c2ed32e73/r1->r2",
+   "3aee103b0bde9cd7c16bf14ed6ef2f6/r0->r1",
+   "40c53f54e7fb0e3ff4c409c17e0a5165/r2->r3",
+   "72b55fd0ec85d68164ac9dbe3ce7e6be/r2->r3",
+   "813b3e438a8fcb189d9f3b4d1ec94c69/r1->r2",
+   "830b29f6fe5d9e51542a2cfb40957ec8/r1->r2",
+   "95df08344f4737e078785e24320d5ee9/r2->r3",
+   "9e087d56d1264f0bae8d825afe55a6fb/r0->r1",
+   "a6fe1a137c076e51d404da78b2c36d5d/r1->r2",
+   "a9432163d01a99f1d38b9064784c4b38/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0064",
+  "scope": {
+   "category": "display",
+   "part_role": "screen"
+  },
+  "when": "A screen or panel face looks plain and flat in the photos, with no visible ribs, strips, uprights or raised trim.",
+  "do": "Model the panel as a single slab matched to the photographed outline and thickness, and add ribs, strips or stiffeners only where a photo clearly shows them.",
+  "why": "Guessed strips add false surface and extra overlap, make the design less faithful, and can shift weight so the display tips over.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "23c99db82c910931e2c8e43c97ec5a85/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0065",
+  "scope": {
+   "category": "display",
+   "part_role": "screen"
+  },
+  "when": "A screen panel and its rear housing are seen in a side view on a stand, legs or shelf, possibly leaning back from vertical.",
+  "do": "Measure the panel's lean from vertical in the side view and rotate the panel and housing back by that angle. Then recompute the top-edge height and the neck joint after rotation.",
+  "why": "A panel left vertical when the photo shows a lean misses the slanted true surface along its whole height and stops short at the top.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "18371c836b01c024b41d52ced3f83dc3/r1->r2",
+   "a9432163d01a99f1d38b9064784c4b38/r2->r3",
+   "2361d8f169a7f3479ed83bc63b2fb8ab/r1->r2",
+   "40c53f54e7fb0e3ff4c409c17e0a5165/r2->r3",
+   "9e087d56d1264f0bae8d825afe55a6fb/r0->r1",
+   "3057eaec13a196fd5b244f7c2ed32e73/r1->r2",
+   "3aee103b0bde9cd7c16bf14ed6ef2f6/r0->r1",
+   "830b29f6fe5d9e51542a2cfb40957ec8/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0066",
+  "scope": {
+   "category": "lamp",
+   "part_role": "shade"
+  },
+  "when": "A lamp shade is built as a hollow ring, tube or toroid around a central stem, finial or ball top.",
+  "do": "Add a thin closed top disc or spider plate inside the shade that overlaps both the shade wall and the stem's top end, or make the shade a closed form. Never leave the stem standing inside the empty hole.",
+  "why": "The stem passes through the shade's hole without touching its wall, so the shade floats as a separate piece and falls in the drop test.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "6d14f1e95641dbb329a42a0444436860/r0->r1",
+   "308bd35d5f52de4e57b8f616df7adf9a/r2->r3",
+   "9cfefdc1e63a3c2535836c728d324152/r0->r1",
+   "77883e18cc08859ddb1afe6c464e7652/r0->r1",
+   "89ed63af13b79f3ef42a90fe4baf4591/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0067",
+  "scope": {
+   "category": "lamp",
+   "part_role": "arm"
+  },
+  "when": "Repeated arms radiate from a hub and carry shades, candles or cups at their outer ends.",
+  "do": "Work out each arm tip's position and height after its rotation, and end the tip inside the bottom of its shade or candle. Use an upturned cup or socket where the tip meets it, and keep the arm's repeat angle the same as the shades'.",
+  "why": "Arms set at a different angle, or sloping away from the shades, leave every shade or candle hanging free as its own piece.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "6d14f1e95641dbb329a42a0444436860/r0->r1",
+   "308bd35d5f52de4e57b8f616df7adf9a/r2->r3",
+   "9cfefdc1e63a3c2535836c728d324152/r0->r1",
+   "77883e18cc08859ddb1afe6c464e7652/r0->r1",
+   "89ed63af13b79f3ef42a90fe4baf4591/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0068",
+  "scope": {
+   "category": "lamp",
+   "part_role": "frame"
+  },
+  "when": "A pendant has a hub, inner tier, ring of tubes, crystal swag or drop hanging inside or below the main ring or arms.",
+  "do": "Run a central cord or stem down the axis from the canopy that overlaps every hub and tier it passes. Set each hanging ring or swag so its top overlaps the arms or rim that carry it.",
+  "why": "Inner tiers and swags placed by eye sit a few hundredths away from any support, so they split off as separate floating pieces.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "6d14f1e95641dbb329a42a0444436860/r0->r1",
+   "308bd35d5f52de4e57b8f616df7adf9a/r2->r3",
+   "9cfefdc1e63a3c2535836c728d324152/r0->r1",
+   "77883e18cc08859ddb1afe6c464e7652/r0->r1",
+   "89ed63af13b79f3ef42a90fe4baf4591/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0069",
+  "scope": {
+   "category": "lamp",
+   "part_role": "shade"
+  },
+  "when": "A lamp shade is visible in front or side views as a cone, bowl or drum hanging from a cable or sitting on a stem.",
+  "do": "Measure the shade's height and rim width as fractions of total lamp height, size one primitive to that profile, and add inner bowls or diffusers only where a photo clearly shows them.",
+  "why": "A guessed extra bowl adds false surface, while a squat default shade leaves the real lower rim and steep walls uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "13c127aad3fc8e6af51fa0238791f5dc/r1->r2",
+   "4242398ccded25abd3ba76930e17ffc8/r2->r3",
+   "52783aa89adf06f3250c527721570ba0/r0->r1",
+   "52783aa89adf06f3250c527721570ba0/r2->r3",
+   "555152a8e9cdbbe41afedc87fe387fe/r1->r2",
+   "555152a8e9cdbbe41afedc87fe387fe/r2->r3",
+   "6d14f1e95641dbb329a42a0444436860/r2->r3",
+   "89ed63af13b79f3ef42a90fe4baf4591/r1->r2",
+   "89ed63af13b79f3ef42a90fe4baf4591/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0070",
+  "scope": {
+   "category": "lamp",
+   "part_role": "any"
+  },
+  "when": "A pendant's cable or stem joins a shade whose height or apex position you have resized.",
+  "do": "Recompute the shade's top z after the resize, then set the cable's length and the canopy height so the cable's lower end sinks just inside the shade apex.",
+  "why": "A cable left at its old length either stops short of the moved apex, so the shade floats, or pokes through and adds false surface.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "13c127aad3fc8e6af51fa0238791f5dc/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0071",
+  "scope": {
+   "category": "lamp",
+   "part_role": "arm"
+  },
+  "when": "A chandelier shows arms, candles or sockets at more than one height or radius around its central column in front or side views.",
+  "do": "Count every tier in the photos, measure each tier's height and radius as fractions of lamp height, and write one repeated arm part and one repeated candle part per tier at those measured values.",
+  "why": "Leaving out a tier or placing candles by habit leaves a whole ring of real surface uncovered and puts surface where there is none.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "441726d957d718a137b2bb75885cfc44/r2->r3",
+   "8b7ee8229a579ee135836c728d324152/r0->r1",
+   "441726d957d718a137b2bb75885cfc44/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0072",
+  "scope": {
+   "category": "lamp",
+   "part_role": "frame"
+  },
+  "when": "Crystals, drops or ornaments hang as a cluster below or around a pendant's column rather than as a clear continuous hoop.",
+  "do": "Model the cluster as a compact primitive of the photographed width and drop below the column, overlapping the column's bottom, instead of a thin wide ring at the outer radius.",
+  "why": "A wide thin ring adds false surface out at the arms' radius and leaves the dense hanging mass under the column uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "441726d957d718a137b2bb75885cfc44/r2->r3",
+   "8b7ee8229a579ee135836c728d324152/r0->r1",
+   "441726d957d718a137b2bb75885cfc44/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0073",
+  "scope": {
+   "category": "lamp",
+   "part_role": "base"
+  },
+  "when": "A lamp or post stands on a foot, pedestal or plinth visible in a front or side view below its pole or body.",
+  "do": "Measure the base's width, height and flared foot as fractions of total lamp height, and where the pole rises on it (centre or rear), then size the base and offset its centre from the pole to match.",
+  "why": "Default bases come out too small, thin or centred under the pole, leaving the real foot rim and its forward part uncovered.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "1a3127ade9d7eca4fde8830b9596d8b9/r0->r1",
+   "1a3127ade9d7eca4fde8830b9596d8b9/r2->r3",
+   "3a5a0f4c78e17b284f0c4075db76b7c/r1->r2",
+   "3b15a4be5e248d114cc30865d6337b9c/r1->r2",
+   "3b15a4be5e248d114cc30865d6337b9c/r2->r3",
+   "4242398ccded25abd3ba76930e17ffc8/r0->r1",
+   "4242398ccded25abd3ba76930e17ffc8/r1->r2",
+   "4242398ccded25abd3ba76930e17ffc8/r2->r3",
+   "4b3bc509cc074ea5ccfcde790fc2f661/r0->r1",
+   "4b3bc509cc074ea5ccfcde790fc2f661/r2->r3",
+   "52783aa89adf06f3250c527721570ba0/r0->r1",
+   "52783aa89adf06f3250c527721570ba0/r2->r3",
+   "555152a8e9cdbbe41afedc87fe387fe/r0->r1",
+   "555152a8e9cdbbe41afedc87fe387fe/r1->r2",
+   "555152a8e9cdbbe41afedc87fe387fe/r2->r3",
+   "6d14f1e95641dbb329a42a0444436860/r2->r3",
+   "77883e18cc08859ddb1afe6c464e7652/r1->r2",
+   "8261f96cc33ddb264a7f20ad39e7a642/r0->r1",
+   "8261f96cc33ddb264a7f20ad39e7a642/r2->r3",
+   "89ed63af13b79f3ef42a90fe4baf4591/r1->r2",
+   "89ed63af13b79f3ef42a90fe4baf4591/r2->r3",
+   "9cfefdc1e63a3c2535836c728d324152/r2->r3",
+   "9d1e04bd3df11256bef045a510a22fbb/r1->r2",
+   "9d1e04bd3df11256bef045a510a22fbb/r2->r3",
+   "9f4b472b57e4eb76376135b28de9dd8b/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0074",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A square-section or box-like primitive is rotated about its long axis, for example 45 degrees, so it shows a corner toward the viewer.",
+  "do": "Compute the part's visible width after rotation from its diagonal, about 1.41 times the half-size, and shrink the half-sizes until that diagonal matches the photographed width.",
+  "why": "Sizing the rotated box by its face width makes its corners stick out far past the true outline, so the part comes out far too wide.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "3b15a4be5e248d114cc30865d6337b9c/r1->r2",
+   "555152a8e9cdbbe41afedc87fe387fe/r0->r1",
+   "8261f96cc33ddb264a7f20ad39e7a642/r0->r1",
+   "4242398ccded25abd3ba76930e17ffc8/r0->r1",
+   "4b3bc509cc074ea5ccfcde790fc2f661/r0->r1",
+   "9d1e04bd3df11256bef045a510a22fbb/r2->r3",
+   "4242398ccded25abd3ba76930e17ffc8/r1->r2",
+   "4b3bc509cc074ea5ccfcde790fc2f661/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0075",
+  "scope": {
+   "category": "lamp",
+   "part_role": "pole"
+  },
+  "when": "A lamp pole, stem, rod or suspension drop joins a shade, panel or canopy in front or side views.",
+  "do": "Measure the pole's diameter as a fraction of total lamp height and of shade width, and a hanging rod's drop against the shade or panel length; size the pole no thinner than measured and place the canopy from those ratios.",
+  "why": "Default poles come out too thin and default drops too long, leaving a band of real pole surface uncovered and pushing canopies above the true mounts.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "3b15a4be5e248d114cc30865d6337b9c/r1->r2",
+   "4242398ccded25abd3ba76930e17ffc8/r0->r1",
+   "4242398ccded25abd3ba76930e17ffc8/r1->r2",
+   "4242398ccded25abd3ba76930e17ffc8/r2->r3",
+   "4b3bc509cc074ea5ccfcde790fc2f661/r0->r1",
+   "4b3bc509cc074ea5ccfcde790fc2f661/r2->r3",
+   "52783aa89adf06f3250c527721570ba0/r0->r1",
+   "52783aa89adf06f3250c527721570ba0/r2->r3",
+   "555152a8e9cdbbe41afedc87fe387fe/r0->r1",
+   "555152a8e9cdbbe41afedc87fe387fe/r1->r2",
+   "555152a8e9cdbbe41afedc87fe387fe/r2->r3",
+   "6d14f1e95641dbb329a42a0444436860/r2->r3",
+   "8261f96cc33ddb264a7f20ad39e7a642/r0->r1",
+   "89ed63af13b79f3ef42a90fe4baf4591/r1->r2",
+   "89ed63af13b79f3ef42a90fe4baf4591/r2->r3",
+   "9d1e04bd3df11256bef045a510a22fbb/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0076",
+  "scope": {
+   "category": "lamp",
+   "part_role": "top"
+  },
+  "when": "A lantern or post lamp head carries a pyramid, cone or peaked roof with a finial above its body, seen in front or side views.",
+  "do": "Measure the roof's height and eave width as fractions of total lamp height, and size the roof from those ratios as a steep, narrow peak no wider than shown, keeping head and pole at their measured height shares.",
+  "why": "Default roofs come out wide and squat, making the head top-heavy, leaving the true peak uncovered and adding false surface at the eaves.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "9f4b472b57e4eb76376135b28de9dd8b/r1->r2",
+   "9cfefdc1e63a3c2535836c728d324152/r2->r3",
+   "3a5a0f4c78e17b284f0c4075db76b7c/r1->r2",
+   "77883e18cc08859ddb1afe6c464e7652/r1->r2",
+   "9d1e04bd3df11256bef045a510a22fbb/r1->r2",
+   "1a3127ade9d7eca4fde8830b9596d8b9/r0->r1",
+   "8261f96cc33ddb264a7f20ad39e7a642/r2->r3",
+   "1a3127ade9d7eca4fde8830b9596d8b9/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0077",
+  "scope": {
+   "category": "lamp",
+   "part_role": "arm"
+  },
+  "when": "A desk, floor or gooseneck lamp shows an upright, arm and head or shade above its base in a side view.",
+  "do": "Measure the height of the topmost point (shade rim, head or arm peak) and the arm's horizontal reach as fractions of total height, then lengthen the upright and arm so the head reaches that height and reach.",
+  "why": "Uprights left short make the head sag too low and the lamp too wide for its height, leaving a band of true surface above the head uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "9f4b472b57e4eb76376135b28de9dd8b/r1->r2",
+   "9cfefdc1e63a3c2535836c728d324152/r2->r3",
+   "3a5a0f4c78e17b284f0c4075db76b7c/r1->r2",
+   "77883e18cc08859ddb1afe6c464e7652/r1->r2",
+   "9d1e04bd3df11256bef045a510a22fbb/r1->r2",
+   "1a3127ade9d7eca4fde8830b9596d8b9/r0->r1",
+   "8261f96cc33ddb264a7f20ad39e7a642/r2->r3",
+   "1a3127ade9d7eca4fde8830b9596d8b9/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0078",
+  "scope": {
+   "category": "lamp",
+   "part_role": "pole"
+  },
+  "when": "A lamp shows several bodies stacked on one vertical axis (base, body, stem, shade or cylinder) with visible stem gaps between them in a front view.",
+  "do": "Measure each section's top and bottom z and width as fractions of total lamp height, including the length of each exposed stem gap, and size every section and stem from those fractions so no section eats into a gap.",
+  "why": "Sections sized by habit come out too wide or tall and swallow the stems between them, so the stacking proportions and gaps are wrong.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "3b15a4be5e248d114cc30865d6337b9c/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0079",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A board, slat, baffle or shelf spans the gap between two parallel side panels or walls, seen through an opening or edge-on.",
+  "do": "Compute each wall's inner face as its center minus or plus half its thickness, then set the spanning part's half-width larger than half that inner gap so both ends sink into the walls.",
+  "why": "A half-width equal to half the inner gap only meets the wall faces at a tangent, so the board counts as a separate piece and falls.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "91ae8db92f3dd88b55a8aec4bacc60b8/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0080",
+  "scope": {
+   "category": "loudspeaker",
+   "part_role": "body"
+  },
+  "when": "A speaker enclosure's front, side and top are visible, whether it is built as one box or as several side-by-side strips or blocks.",
+  "do": "Measure the enclosure's width and depth as fractions of its height in the front and side views, then size the box, or the combined outer faces of all strips, to exactly those ratios rather than default depth or footprint.",
+  "why": "Guessed enclosures come out too deep, too shallow or too small in footprint, which adds false surface or leaves bands of real flank uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "3aa8876d86cf481d3fd2d4d929afab9/r0->r1",
+   "3e16cce54c6f0b0f8c21317f25d028ee/r2->r3",
+   "4014de6b20178cb92633ff66beb9cf31/r0->r1",
+   "481705a12fb7d10a20363e2561dd589a/r1->r2",
+   "4d033564f0dcb412afac285245c66df0/r1->r2",
+   "548f94cd0c5fba501148996e35417db6/r2->r3",
+   "6bf052e16794f2a73e1b2d018c0512/r1->r2",
+   "6bf052e16794f2a73e1b2d018c0512/r2->r3",
+   "6d070eaa65ffa57193fef5a7dc080ac7/r0->r1",
+   "6d070eaa65ffa57193fef5a7dc080ac7/r1->r2",
+   "6d070eaa65ffa57193fef5a7dc080ac7/r2->r3",
+   "78d16c052215997b925c6624a25951b5/r0->r1",
+   "84d2d9ad08b4c39029cd33b1c7847c1d/r1->r2",
+   "91ae8db92f3dd88b55a8aec4bacc60b8/r1->r2",
+   "96ff36cb731b29a61ad88f716ea80910/r2->r3",
+   "9cd16abcc7fa224ce029fab54b6cfbd/r1->r2",
+   "aff81ceb0788c2c2d77f9c6ccbaf6fcc/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0081",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A part narrows toward one end in the photos, either in width or in height, and you plan to taper it.",
+  "do": "Set the deform axis to the direction along which it narrows, put the nonzero taper on the local axis that actually shrinks (width or height), and pick the sign so the end shown wide stays wide.",
+  "why": "A taper on the wrong local axis or with the wrong sign wedges the part the wrong way, leaving true surface uncovered and making the object tip.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "161de75c52763afade3a1fb6044fe536/r0->r1",
+   "37325d57c8ea891ad77ea5e1afa5bfe6/r1->r2",
+   "3e16cce54c6f0b0f8c21317f25d028ee/r0->r1",
+   "548f94cd0c5fba501148996e35417db6/r0->r1",
+   "548f94cd0c5fba501148996e35417db6/r2->r3",
+   "6bf052e16794f2a73e1b2d018c0512/r0->r1",
+   "6d070eaa65ffa57193fef5a7dc080ac7/r0->r1",
+   "6d070eaa65ffa57193fef5a7dc080ac7/r1->r2",
+   "78d16c052215997b925c6624a25951b5/r0->r1",
+   "78d16c052215997b925c6624a25951b5/r1->r2",
+   "84d2d9ad08b4c39029cd33b1c7847c1d/r1->r2",
+   "8c18ef2a9170a8144884161c20b458b0/r1->r2",
+   "91ae8db92f3dd88b55a8aec4bacc60b8/r1->r2",
+   "96ff36cb731b29a61ad88f716ea80910/r0->r1",
+   "9cd16abcc7fa224ce029fab54b6cfbd/r1->r2",
+   "aff81ceb0788c2c2d77f9c6ccbaf6fcc/r0->r1",
+   "aff81ceb0788c2c2d77f9c6ccbaf6fcc/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0082",
+  "scope": {
+   "category": "loudspeaker",
+   "part_role": "body"
+  },
+  "when": "A speaker cabinet tapers or curves away in a top or side view, with drivers or a baffle on one face.",
+  "do": "Name the front from the drivers or baffle first, keep that face at full measured width and height, and taper the cabinet only toward the back; then seat the drivers flush on the front face.",
+  "why": "A cabinet tapered toward its driver face narrows the front, leaving the flat baffle uncovered and the drivers standing proud.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "161de75c52763afade3a1fb6044fe536/r0->r1",
+   "37325d57c8ea891ad77ea5e1afa5bfe6/r1->r2",
+   "3e16cce54c6f0b0f8c21317f25d028ee/r0->r1",
+   "548f94cd0c5fba501148996e35417db6/r0->r1",
+   "6bf052e16794f2a73e1b2d018c0512/r0->r1",
+   "78d16c052215997b925c6624a25951b5/r1->r2",
+   "8c18ef2a9170a8144884161c20b458b0/r1->r2",
+   "96ff36cb731b29a61ad88f716ea80910/r0->r1",
+   "aff81ceb0788c2c2d77f9c6ccbaf6fcc/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0083",
+  "scope": {
+   "category": "loudspeaker",
+   "part_role": "body"
+  },
+  "when": "A speaker cabinet narrows toward its back in a top or side view, so the back face is smaller than the front baffle.",
+  "do": "Measure the full front-to-back depth as a fraction of cabinet height in the side or top view, and set the tapered cabinet's depth so its narrow back face reaches that measured distance.",
+  "why": "A tapered cabinet sized by habit comes out too shallow, leaving the real narrow back and rear flanks uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "aff81ceb0788c2c2d77f9c6ccbaf6fcc/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0084",
+  "scope": {
+   "category": "loudspeaker",
+   "part_role": "driver"
+  },
+  "when": "A speaker driver, horn or cone with an outer rim, flange or basket is visible from the front or side.",
+  "do": "Build the cone as a thin hollow shell that opens forward, with the hub or dust cap set back inside it behind the flange plane, and make the flange a narrow rim of the measured width, not a wide ring.",
+  "why": "Solid or thick-walled cones and raised hubs cover the hollow interior with false surface and leave the real concave diaphragm uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "292353a763d0870432af7736a533c197/r0->r1",
+   "37325d57c8ea891ad77ea5e1afa5bfe6/r2->r3",
+   "3aa8876d86cf481d3fd2d4d929afab9/r1->r2",
+   "481705a12fb7d10a20363e2561dd589a/r2->r3",
+   "548f94cd0c5fba501148996e35417db6/r2->r3",
+   "6d070eaa65ffa57193fef5a7dc080ac7/r0->r1",
+   "6d070eaa65ffa57193fef5a7dc080ac7/r1->r2",
+   "78d16c052215997b925c6624a25951b5/r0->r1",
+   "84d2d9ad08b4c39029cd33b1c7847c1d/r1->r2",
+   "8c18ef2a9170a8144884161c20b458b0/r2->r3",
+   "91ae8db92f3dd88b55a8aec4bacc60b8/r1->r2",
+   "9cd16abcc7fa224ce029fab54b6cfbd/r1->r2",
+   "aff81ceb0788c2c2d77f9c6ccbaf6fcc/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0085",
+  "scope": {
+   "category": "loudspeaker",
+   "part_role": "leg"
+  },
+  "when": "A speaker cabinet sits raised on posts, a neck or a stand above a base, seen in front and side views.",
+  "do": "Measure each post's or neck's thickness against cabinet width and its height as a fraction of total height, then size the posts no thinner and no shorter than measured, centered under the cabinet as photographed.",
+  "why": "Slim, short default supports leave the real post flanks uncovered and drop the cabinet below its true height.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "481705a12fb7d10a20363e2561dd589a/r1->r2",
+   "96ff36cb731b29a61ad88f716ea80910/r2->r3",
+   "4014de6b20178cb92633ff66beb9cf31/r0->r1",
+   "6bf052e16794f2a73e1b2d018c0512/r1->r2",
+   "3e16cce54c6f0b0f8c21317f25d028ee/r2->r3",
+   "6d070eaa65ffa57193fef5a7dc080ac7/r2->r3",
+   "4d033564f0dcb412afac285245c66df0/r1->r2",
+   "6bf052e16794f2a73e1b2d018c0512/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0086",
+  "scope": {
+   "category": "loudspeaker",
+   "part_role": "body"
+  },
+  "when": "A control panel, dial, knob plate or connector block sits on a speaker housing face, recessed or projecting, seen in front or oblique views.",
+  "do": "Count each separate control element in the photos and give each its own thin primitive. Size its width and height as measured fractions of the face it sits on, and sink its back slightly into that face.",
+  "why": "One merged plate, or controls shrunk by habit, drops visible elements and leaves the real panel surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "8c18ef2a9170a8144884161c20b458b0/r2->r3",
+   "37325d57c8ea891ad77ea5e1afa5bfe6/r2->r3",
+   "481705a12fb7d10a20363e2561dd589a/r2->r3",
+   "292353a763d0870432af7736a533c197/r0->r1",
+   "3aa8876d86cf481d3fd2d4d929afab9/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0087",
+  "scope": {
+   "category": "loudspeaker",
+   "part_role": "driver"
+  },
+  "when": "Round drivers, horns or ports are visible on a speaker's front baffle, even when the cabinet alone matches the overall outline.",
+  "do": "Count every driver, horn and port in the front view and give each its own primitive at its measured height and width fraction of the baffle, set into the front face; never stop at a plain cabinet box.",
+  "why": "A bare box misses the drivers and horn that identify the object, so it reads as a generic block.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "4014de6b20178cb92633ff66beb9cf31/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0088",
+  "scope": {
+   "category": "loudspeaker",
+   "part_role": "body"
+  },
+  "when": "Handles, grips or recessed hand pockets are visible on a speaker cabinet's sides or top in side or oblique views.",
+  "do": "Add each handle on the face where it appears, at its measured height and width fraction of that face: a thin bar with both ends sunk into the face, or a shallow recessed frame for a pocket.",
+  "why": "Leaving visible handles out loses a distinctive feature and weakens recognition of the cabinet.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "4014de6b20178cb92633ff66beb9cf31/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0089",
+  "scope": {
+   "category": "rifle",
+   "part_role": "stock"
+  },
+  "when": "A buttstock, stock neck, receiver and barrel run end to end along the rifle's long axis in a side view.",
+  "do": "For each segment, compute its rear and front end along the long axis as center minus or plus half-length, after any rotation, and start the next segment a little inside that end.",
+  "why": "Segments placed by their centers leave a small gap at a joint, so the butt detaches as a separate piece and the rifle falls.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "97a75366f7c6ef24b8d6e958e0707d71/r0->r1",
+   "7231363d3ec4da1c9a6e43b878d5b335/r0->r1",
+   "4e42faa1861597c9f2c612775ea2be4f/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0090",
+  "scope": {
+   "category": "rifle",
+   "part_role": "scope"
+  },
+  "when": "A scope or sight sits above a rifle's receiver, with or without visible mount rings.",
+  "do": "Compute the receiver's top z at the scope's position along the long axis, then add thin mounts or lower the tube so each one overlaps both the scope underside and the receiver top.",
+  "why": "A scope placed by eye above the receiver hovers just clear of it and counts as a separate floating piece.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "97a75366f7c6ef24b8d6e958e0707d71/r0->r1",
+   "7231363d3ec4da1c9a6e43b878d5b335/r0->r1",
+   "4e42faa1861597c9f2c612775ea2be4f/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0091",
+  "scope": {
+   "category": "rifle",
+   "part_role": "magazine"
+  },
+  "when": "A magazine, pistol grip or trigger guard hangs below a rifle receiver, and you place or move it along the long axis.",
+  "do": "At the part's new position, check that the receiver's underside spans that point, and sink the part's top slightly into it; widen loops such as trigger guards until they overlap both parts they join.",
+  "why": "Lower parts shifted along the body, or loops that only graze the body, end up beside it or under a gap and detach.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "97a75366f7c6ef24b8d6e958e0707d71/r0->r1",
+   "7231363d3ec4da1c9a6e43b878d5b335/r0->r1",
+   "4e42faa1861597c9f2c612775ea2be4f/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0092",
+  "scope": {
+   "category": "rifle",
+   "part_role": "magazine"
+  },
+  "when": "A magazine, pistol grip or foregrip hangs below a rifle body and is the lowest part near the floor in a side view.",
+  "do": "Measure each hanging part's fore-aft width, its drop below the bore and its position along the body as fractions of overall length; size it no narrower or shorter than measured, then set its lowest z to the ground or clearly above it.",
+  "why": "Hanging parts sized by habit come out too slim, too short and misplaced, leaving real surface uncovered and their bottoms hovering just off the floor.",
+  "weight": 4,
+  "status": "active",
+  "source_pairs": [
+   "18a1fb21c8c1c18f4dbc4096bca262f3/r1->r2",
+   "27b6d2084f80ef3a7b7f00333604764a/r2->r3",
+   "299416940399c3729d05095e3aff5e6c/r1->r2",
+   "2ab086ef262c8688d6a71f46c1c1c5da/r2->r3",
+   "3728ea8fca746a8d52499cf3d29e4e95/r1->r2",
+   "39219da571e93e9825c70fb1df3f879b/r0->r1",
+   "4e42faa1861597c9f2c612775ea2be4f/r1->r2",
+   "561430988b5af11bd04b05b0f20a897b/r0->r1",
+   "5febb85000f9df46c2e0257dfc41d300/r0->r1",
+   "5febb85000f9df46c2e0257dfc41d300/r2->r3",
+   "710148ab44c6e48441c4ee8eaf0d3f6e/r0->r1",
+   "710148ab44c6e48441c4ee8eaf0d3f6e/r1->r2",
+   "8181c6ea706bff129f433921788191f3/r0->r1",
+   "8894650164a2222b1a857c47fd0ecdc3/r1->r2",
+   "8894650164a2222b1a857c47fd0ecdc3/r2->r3",
+   "8a95676f5965c580276c3d558130f8b4/r1->r2",
+   "8a95676f5965c580276c3d558130f8b4/r2->r3",
+   "94bc0758fb14e8de104a9760d2a92bd3/r0->r1",
+   "94bc0758fb14e8de104a9760d2a92bd3/r2->r3",
+   "9dd3d881c473a5323666119626b2af32/r0->r1",
+   "a5f8af7423a45b293568a24dac4b6dc2/r0->r1",
+   "a5f8af7423a45b293568a24dac4b6dc2/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0093",
+  "scope": {
+   "category": "rifle",
+   "part_role": "body"
+  },
+  "when": "A rifle's upper receiver and handguard look like one continuous block of constant height in a side view, with a rail on top.",
+  "do": "Model them as one box from the photographed rear end to the measured front end, at the measured height, instead of a tall receiver plus a short handguard; then seat the rail and sights on its top face.",
+  "why": "Split sections of guessed heights leave steps and gaps along the upper outline, so real top surface stays uncovered along the whole length.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "18a1fb21c8c1c18f4dbc4096bca262f3/r1->r2",
+   "a5f8af7423a45b293568a24dac4b6dc2/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0094",
+  "scope": {
+   "category": "rifle",
+   "part_role": "body"
+  },
+  "when": "A rifle is photographed from an angle where its muzzle and butt ends could be confused.",
+  "do": "Before placing parts, name the muzzle from the thin barrel tip and front sight and the butt from the buttpad and stock, then slope the grip and place scope, magazine and fore-end relative to those ends.",
+  "why": "A flipped reading puts the stock where the barrel is, makes the grip slope the wrong way and shifts every attached part along the body.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "710148ab44c6e48441c4ee8eaf0d3f6e/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0095",
+  "scope": {
+   "category": "rifle",
+   "part_role": "barrel"
+  },
+  "when": "A rifle barrel, muzzle brake or bipod legs are visible under or along the front of the rifle in side or front views.",
+  "do": "Measure barrel and muzzle-brake diameter, and each bipod leg's thickness and length, against receiver height; size them no thinner than measured and end folded legs as high as photographed.",
+  "why": "Slim default barrels, brakes and long thin legs miss the real thicker surface near the muzzle and put leg surface where none exists.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "710148ab44c6e48441c4ee8eaf0d3f6e/r1->r2",
+   "8894650164a2222b1a857c47fd0ecdc3/r0->r1",
+   "94bc0758fb14e8de104a9760d2a92bd3/r0->r1",
+   "94bc0758fb14e8de104a9760d2a92bd3/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0096",
+  "scope": {
+   "category": "rifle",
+   "part_role": "body"
+  },
+  "when": "A rifle's receiver, handguard, stock or magazine is visible end-on or from above, showing its side-to-side thickness.",
+  "do": "Measure each part's side-to-side thickness as a fraction of its own height in front or top views and set its sideways half-size from that ratio, neither widening it by guess nor thinning a magazine or grip below the photographed thickness.",
+  "why": "Widened parts put surface beside the gun where none exists, and too-thin magazines or wells leave their real side faces uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "179764bc36fa4246fbf44f447f38c175/r0->r1",
+   "179764bc36fa4246fbf44f447f38c175/r2->r3",
+   "2ab086ef262c8688d6a71f46c1c1c5da/r2->r3",
+   "39219da571e93e9825c70fb1df3f879b/r0->r1",
+   "39219da571e93e9825c70fb1df3f879b/r2->r3",
+   "3d6ea8a01c3330ea8b22dc3851acefdd/r0->r1",
+   "3d6ea8a01c3330ea8b22dc3851acefdd/r2->r3",
+   "561430988b5af11bd04b05b0f20a897b/r0->r1",
+   "7231363d3ec4da1c9a6e43b878d5b335/r2->r3",
+   "8181c6ea706bff129f433921788191f3/r0->r1",
+   "8894650164a2222b1a857c47fd0ecdc3/r0->r1",
+   "8894650164a2222b1a857c47fd0ecdc3/r1->r2",
+   "8894650164a2222b1a857c47fd0ecdc3/r2->r3",
+   "8a95676f5965c580276c3d558130f8b4/r1->r2",
+   "97a75366f7c6ef24b8d6e958e0707d71/r1->r2",
+   "9dd3d881c473a5323666119626b2af32/r2->r3",
+   "a5f8af7423a45b293568a24dac4b6dc2/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0097",
+  "scope": {
+   "category": "rifle",
+   "part_role": "stock"
+  },
+  "when": "A rifle's buttstock, action, fore-end and exposed barrel are visible end to end in a side view.",
+  "do": "Measure where each segment starts and ends along the long axis as fractions of overall length, then size and place every segment and its attached scope, bolt and trigger guard from those fractions.",
+  "why": "Segments sized by habit misjudge the butt and fore-end length, often running the fore-end nearly to the muzzle and leaving too little exposed barrel.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "179764bc36fa4246fbf44f447f38c175/r0->r1",
+   "179764bc36fa4246fbf44f447f38c175/r2->r3",
+   "27b6d2084f80ef3a7b7f00333604764a/r2->r3",
+   "299416940399c3729d05095e3aff5e6c/r1->r2",
+   "2ab086ef262c8688d6a71f46c1c1c5da/r2->r3",
+   "3728ea8fca746a8d52499cf3d29e4e95/r1->r2",
+   "39219da571e93e9825c70fb1df3f879b/r0->r1",
+   "39219da571e93e9825c70fb1df3f879b/r2->r3",
+   "3d6ea8a01c3330ea8b22dc3851acefdd/r0->r1",
+   "3d6ea8a01c3330ea8b22dc3851acefdd/r2->r3",
+   "4e42faa1861597c9f2c612775ea2be4f/r1->r2",
+   "561430988b5af11bd04b05b0f20a897b/r0->r1",
+   "5febb85000f9df46c2e0257dfc41d300/r0->r1",
+   "5febb85000f9df46c2e0257dfc41d300/r2->r3",
+   "7231363d3ec4da1c9a6e43b878d5b335/r2->r3",
+   "8181c6ea706bff129f433921788191f3/r0->r1",
+   "8894650164a2222b1a857c47fd0ecdc3/r1->r2",
+   "8894650164a2222b1a857c47fd0ecdc3/r2->r3",
+   "8a95676f5965c580276c3d558130f8b4/r1->r2",
+   "8a95676f5965c580276c3d558130f8b4/r2->r3",
+   "97a75366f7c6ef24b8d6e958e0707d71/r1->r2",
+   "9dd3d881c473a5323666119626b2af32/r0->r1",
+   "9dd3d881c473a5323666119626b2af32/r2->r3",
+   "a5f8af7423a45b293568a24dac4b6dc2/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0098",
+  "scope": {
+   "category": "rifle",
+   "part_role": "stock"
+  },
+  "when": "A buttstock is skeletal or open-framed, with a visible hole between an upper arm and a lower strut running from grip to butt plate.",
+  "do": "Model the upper arm, the lower strut and the butt plate as separate thin parts that trace the photographed outline, each overlapping the grip or receiver and the butt plate at its ends.",
+  "why": "A single upper arm leaves the lower strut's real surface uncovered behind the grip and low at the butt.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "9dd3d881c473a5323666119626b2af32/r2->r3",
+   "97a75366f7c6ef24b8d6e958e0707d71/r1->r2",
+   "3d6ea8a01c3330ea8b22dc3851acefdd/r2->r3",
+   "39219da571e93e9825c70fb1df3f879b/r2->r3",
+   "179764bc36fa4246fbf44f447f38c175/r2->r3",
+   "3d6ea8a01c3330ea8b22dc3851acefdd/r0->r1",
+   "7231363d3ec4da1c9a6e43b878d5b335/r2->r3",
+   "179764bc36fa4246fbf44f447f38c175/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0099",
+  "scope": {
+   "category": "rifle",
+   "part_role": "barrel"
+  },
+  "when": "A rifle barrel runs forward out of a wooden fore-end or handguard and is only partly exposed in a side view.",
+  "do": "Model the barrel only over its exposed length: start its rear end just inside the fore-end tip and run it to the measured muzzle, not through the full length of the fore-end.",
+  "why": "A full-length barrel buried in the fore-end doubles the volume there and raises the overlap and surface error.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "3728ea8fca746a8d52499cf3d29e4e95/r1->r2",
+   "27b6d2084f80ef3a7b7f00333604764a/r2->r3",
+   "5febb85000f9df46c2e0257dfc41d300/r0->r1",
+   "299416940399c3729d05095e3aff5e6c/r1->r2",
+   "9dd3d881c473a5323666119626b2af32/r0->r1",
+   "5febb85000f9df46c2e0257dfc41d300/r2->r3",
+   "8a95676f5965c580276c3d558130f8b4/r2->r3",
+   "4e42faa1861597c9f2c612775ea2be4f/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0100",
+  "scope": {
+   "category": "rifle",
+   "part_role": "barrel"
+  },
+  "when": "A front sight post, rear sight or similar small protrusion stands on a rifle's barrel or receiver in a side view.",
+  "do": "Measure the sight's height above the surface it stands on as a fraction of receiver height, set its half-height from that ratio, and sink its base slightly into that surface.",
+  "why": "Default sights come out too tall, poke above the real outline and add false surface.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "8894650164a2222b1a857c47fd0ecdc3/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0101",
+  "scope": {
+   "category": "sofa",
+   "part_role": "back"
+  },
+  "when": "A sofa backrest rises behind the seat cushions and its lower edge is hidden behind or below them in the photos.",
+  "do": "Run the backrest slab down past the seat cushion top into the seat base frame: set its bottom z below the base's top face (center z minus half-height) and size its height from the photographed top.",
+  "why": "A backrest sized only to its visible part stops above the seat base, leaving a gap that splits it off and leaves the low rear surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "a1a4f5670251b8314b35a7d7cea7130/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0102",
+  "scope": {
+   "category": "sofa",
+   "part_role": "seat"
+  },
+  "when": "Sofa armrests or arm blocks rest on or beside a seat base or cushion that is visible edge-on in a side or front view.",
+  "do": "Measure the seat base thickness from the photographed edge and set its half-height from it, then check that each arm's bottom sinks below the seat top and its inner face reaches inside the seat's side edge.",
+  "why": "A thin default seat leaves the arms hovering just above or beside it, so they split off as separate pieces and fall in the drop test.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "12ae9aa6900536aaf24f0645d0949356/r0->r1",
+   "20f82d98b188f16cad885ade4bf3150c/r1->r2",
+   "35c611ddda81b9941206ff076758ec85/r1->r2",
+   "47c45ac7187a9674421b433358248213/r1->r2",
+   "4ae401feb8499f5c9f2349486c570dd4/r0->r1",
+   "660cad84e71a5f67a74931688d634d2/r0->r1",
+   "698a0a47dd9bba797ddb7abd4c043364/r1->r2",
+   "79a9aa1e8b3b108cc48383e281a276ec/r0->r1",
+   "a1a4f5670251b8314b35a7d7cea7130/r0->r1",
+   "a3604a6631bdd53b593ebeeedbff73b/r2->r3",
+   "accb504861a4091b894b04fea82e6039/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0103",
+  "scope": {
+   "category": "sofa",
+   "part_role": "seat"
+  },
+  "when": "A sofa's seat cushions sit flush on an upholstered base with no visible gap or leg space between them in side or front views.",
+  "do": "Model seat base and cushions as one block running from the floor z up to the photographed seat top, rather than a cushion primitive buried inside a separate base.",
+  "why": "A cushion stacked inside a base double-counts volume, inflates overlap and leaves error dots along hidden internal seams.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "12ae9aa6900536aaf24f0645d0949356/r0->r1",
+   "35c611ddda81b9941206ff076758ec85/r1->r2",
+   "8701046c07327e3063f9008a349ae40b/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0104",
+  "scope": {
+   "category": "sofa",
+   "part_role": "armrest"
+  },
+  "when": "Sofa arm blocks stand at the ends of a seat block or base, visible in front and top views.",
+  "do": "Measure each arm's width as a fraction of total sofa length, size the arm's half-width from that ratio, and overlap the seat only by a small depth.",
+  "why": "Arms that are too wide bury much of their volume in the seat, which raises overlap and leaves the arms' true outer faces misplaced.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "8701046c07327e3063f9008a349ae40b/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0105",
+  "scope": {
+   "category": "sofa",
+   "part_role": "any"
+  },
+  "when": "Throw pillows or loose cushions lean against a sofa backrest above the seat in front or side views.",
+  "do": "Measure each pillow's width, height and thickness as fractions of backrest height and seat depth, size it no smaller than measured, tilt it back as photographed, and sink its base into the seat and its rear into the back.",
+  "why": "Pillows sized by habit come out too small and upright, leaving their real surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "12ae9aa6900536aaf24f0645d0949356/r0->r1",
+   "35c611ddda81b9941206ff076758ec85/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0106",
+  "scope": {
+   "category": "sofa",
+   "part_role": "seat"
+  },
+  "when": "A sofa seat sits recessed between arms and a backrest that rise well above it, seen in front or side views.",
+  "do": "Measure the seat top's height as a fraction of the arm-top and back-top heights in the side view, then set the base and cushion top to that low height so the arms and back rise clearly above it.",
+  "why": "A base built too tall fills the recessed seat well with false volume and leaves the real lower seat surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "4fbadccbdd689b18b8708912bd92e115/r1->r2",
+   "24223e3bbba442ffd19c4e0cc3eb15dd/r2->r3",
+   "aa8b70ecfdd237bbf91663a74ccd2338/r0->r1",
+   "3946ab8df54210ef1789afaa92d90146/r2->r3",
+   "79bea3f7c72e0aae490ad276cd2af3a4/r2->r3",
+   "6f0f6571f173bd90f9883d2fd957d60f/r1->r2",
+   "4ae401feb8499f5c9f2349486c570dd4/r1->r2",
+   "a3604a6631bdd53b593ebeeedbff73b/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0107",
+  "scope": {
+   "category": "sofa",
+   "part_role": "base"
+  },
+  "when": "A sofa seat base sits between a backrest and arm blocks that each reach down to the base or floor.",
+  "do": "Size the seat base's depth and width to end just inside the backrest's front face and the arms' inner faces, overlapping them by a small depth rather than spanning the whole footprint under them.",
+  "why": "A base running the full depth and width sits deep inside the back and arms, which raises overlap and misplaces their true faces.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "4fbadccbdd689b18b8708912bd92e115/r1->r2",
+   "24223e3bbba442ffd19c4e0cc3eb15dd/r2->r3",
+   "aa8b70ecfdd237bbf91663a74ccd2338/r0->r1",
+   "3946ab8df54210ef1789afaa92d90146/r2->r3",
+   "79bea3f7c72e0aae490ad276cd2af3a4/r2->r3",
+   "6f0f6571f173bd90f9883d2fd957d60f/r1->r2",
+   "4ae401feb8499f5c9f2349486c570dd4/r1->r2",
+   "a3604a6631bdd53b593ebeeedbff73b/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0108",
+  "scope": {
+   "category": "sofa",
+   "part_role": "back"
+  },
+  "when": "A sofa seat or backrest shows seams or cushion divisions, with or without visible recessed gaps between sections.",
+  "do": "Model a section with plain seams and no gaps as one continuous full-width primitive. Where photos show recessed gaps, use separate cushions with small gaps between them, each still overlapping the base below.",
+  "why": "Splitting at plain seams adds overlap, while abutting boxes bridge real recessed gaps with false surface.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "24223e3bbba442ffd19c4e0cc3eb15dd/r2->r3",
+   "3946ab8df54210ef1789afaa92d90146/r2->r3",
+   "4ae401feb8499f5c9f2349486c570dd4/r1->r2",
+   "4fbadccbdd689b18b8708912bd92e115/r1->r2",
+   "660cad84e71a5f67a74931688d634d2/r1->r2",
+   "6f0f6571f173bd90f9883d2fd957d60f/r1->r2",
+   "79bea3f7c72e0aae490ad276cd2af3a4/r2->r3",
+   "a3604a6631bdd53b593ebeeedbff73b/r0->r1",
+   "a3604a6631bdd53b593ebeeedbff73b/r1->r2",
+   "aa8b70ecfdd237bbf91663a74ccd2338/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0109",
+  "scope": {
+   "category": "sofa",
+   "part_role": "back"
+  },
+  "when": "A sofa backrest panel or back cushions rise behind the seat, visible in side, front or rear views.",
+  "do": "Measure the back top's height above the seat top and the back's front-to-back thickness as fractions of total height and seat depth, then size the back slab to reach that top and span the full width out to the arms' outer ends.",
+  "why": "Default backs come out too low, too thin and too narrow, leaving the real upper and rear back surface and the back corners uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "79a9aa1e8b3b108cc48383e281a276ec/r0->r1",
+   "20f82d98b188f16cad885ade4bf3150c/r1->r2",
+   "accb504861a4091b894b04fea82e6039/r1->r2",
+   "4ae401feb8499f5c9f2349486c570dd4/r0->r1",
+   "660cad84e71a5f67a74931688d634d2/r0->r1",
+   "698a0a47dd9bba797ddb7abd4c043364/r1->r2",
+   "a3604a6631bdd53b593ebeeedbff73b/r2->r3",
+   "47c45ac7187a9674421b433358248213/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0110",
+  "scope": {
+   "category": "sofa",
+   "part_role": "seat"
+  },
+  "when": "A sofa has a chaise or projecting seat section, with its cushions or pillows, forming an L in top or oblique views.",
+  "do": "Measure how far the chaise projects beyond the main seat front, and its cushion length, as fractions of the main seat depth; size the chaise and its cushions to reach that measured front edge.",
+  "why": "Chaises and their cushions sized by habit stop short of the front, leaving the projecting end surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "79a9aa1e8b3b108cc48383e281a276ec/r0->r1",
+   "20f82d98b188f16cad885ade4bf3150c/r1->r2",
+   "accb504861a4091b894b04fea82e6039/r1->r2",
+   "4ae401feb8499f5c9f2349486c570dd4/r0->r1",
+   "660cad84e71a5f67a74931688d634d2/r0->r1",
+   "698a0a47dd9bba797ddb7abd4c043364/r1->r2",
+   "a3604a6631bdd53b593ebeeedbff73b/r2->r3",
+   "47c45ac7187a9674421b433358248213/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0111",
+  "scope": {
+   "category": "sofa",
+   "part_role": "leg"
+  },
+  "when": "A sofa base is lifted on short or slim legs, with visible floor clearance under the frame in side or front views.",
+  "do": "Measure the clearance under the base as a fraction of total sofa height, set the leg height so the base bottom sits at that clearance, sink each leg top into the base underside, and place one leg at every visible corner or support.",
+  "why": "Short default legs or missing corner legs drop the base too low and leave legs detached or ends unsupported.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "660cad84e71a5f67a74931688d634d2/r1->r2",
+   "a3604a6631bdd53b593ebeeedbff73b/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0112",
+  "scope": {
+   "category": "table",
+   "part_role": "shelf"
+  },
+  "when": "A lower shelf, ring or disc sits between table legs, carried by the legs rather than resting on the floor.",
+  "do": "Make the shelf's outer edge reach past each leg's inner face, so shelf half-size is more than leg offset minus leg half-width; redo this check whenever you move the legs or resize the shelf.",
+  "why": "Legs moved outward past the shelf edge leave it touching nothing, so it splits off as a separate piece and drops between the legs.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "45c2a08625ade6e5e50eebdd2d05baeb/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0113",
+  "scope": {
+   "category": "global",
+   "part_role": "any"
+  },
+  "when": "A part must be turned in plan view, like a V-shaped base blade or angled foot, so it runs diagonally across the footprint seen from above.",
+  "do": "Turn it only about the vertical z axis, since world rotations apply in X, then Y, then Z order; keep x and y rotations at zero unless the photo shows the part tipped out of level.",
+  "why": "Rotating about a horizontal axis tips the part onto a corner, so it stands tilted, lifts its neighbours off the floor and falls.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "50336797d9a86e9625d9442054ff1a51/r1->r2",
+   "9ec420c3155ef5af707cdefe012d0353/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0114",
+  "scope": {
+   "category": "table",
+   "part_role": "base"
+  },
+  "when": "A table base made of blades, arms or feet is visible under the top, and its spread shows in a top or front view.",
+  "do": "Measure where each blade's ends land as fractions of the tabletop width and depth in the top view, then size each blade's length and set its plan angle to reach those measured endpoints.",
+  "why": "A base sized by habit spans too little of the top, which leaves the real base surface uncovered and narrows the footprint so the table can tip.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "50336797d9a86e9625d9442054ff1a51/r1->r2",
+   "9ec420c3155ef5af707cdefe012d0353/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0115",
+  "scope": {
+   "category": "table",
+   "part_role": "top"
+  },
+  "when": "A table's top is clearly longer one way, and a drawer, knob or distinct apron face is visible on one of its sides.",
+  "do": "First decide whether the drawer face is a long or a short side in the photos; then lay the top's long extent on the matching world axis and put the drawer on that face, before sizing legs and stretchers.",
+  "why": "Reading the long axis 90 degrees off puts the drawer on the wrong face and swaps every leg and stretcher span, leaving surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "a5af3ca6791da8292c48d6b905457dcf/r0->r1",
+   "a5af3ca6791da8292c48d6b905457dcf/r2->r3",
+   "6ec67ee0e57282c01e6058fbce2703bb/r1->r2",
+   "4cabc64d91668d76890992ddacc04113/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0116",
+  "scope": {
+   "category": "table",
+   "part_role": "base"
+  },
+  "when": "A table base is built from beams, cross arms, block feet or stacked timbers rather than four slim corner legs.",
+  "do": "Trace the photographed layout: count each beam and foot, note which axis each runs along and whether it sits on the floor or above another beam, and give each its own box at its measured length, never generic legs.",
+  "why": "Default corner legs or one cross beam miss the real arms and feet and put material where the base has none.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "20e65777d2ce327035ae67400a94a6fe/r1->r2",
+   "240ddf8b63318ef534506cc3910614fe/r1->r2",
+   "279c8601278e827dab610b0c94236463/r0->r1",
+   "4cabc64d91668d76890992ddacc04113/r1->r2",
+   "5dbdb35766fd2d4c9f4b4145f6688869/r2->r3",
+   "631028ddb76eed4dbb0085d0daabdaea/r2->r3",
+   "6ec67ee0e57282c01e6058fbce2703bb/r1->r2",
+   "89cc879f005dcf50f1f50f6a678fb494/r0->r1",
+   "8d35df98a26e8317a193550461f84122/r1->r2",
+   "9ec420c3155ef5af707cdefe012d0353/r1->r2",
+   "a5af3ca6791da8292c48d6b905457dcf/r0->r1",
+   "a5af3ca6791da8292c48d6b905457dcf/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0117",
+  "scope": {
+   "category": "table",
+   "part_role": "leg"
+  },
+  "when": "A table's full height and top length are both visible in a side or front view.",
+  "do": "Measure total height as a fraction of top length and leg and top thickness against that height, then set leg length and slab thicknesses from those ratios, not from defaults.",
+  "why": "Default heights make the table too squat or too tall and default thicknesses bulk it up, leaving the true top surface uncovered.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "17ba1ba8f935f2bbdb01c957364e77d0/r2->r3",
+   "279c8601278e827dab610b0c94236463/r1->r2",
+   "4cabc64d91668d76890992ddacc04113/r1->r2",
+   "4cabc64d91668d76890992ddacc04113/r2->r3",
+   "631028ddb76eed4dbb0085d0daabdaea/r0->r1",
+   "6ec67ee0e57282c01e6058fbce2703bb/r0->r1",
+   "6ec67ee0e57282c01e6058fbce2703bb/r1->r2",
+   "6ec67ee0e57282c01e6058fbce2703bb/r2->r3",
+   "8d35df98a26e8317a193550461f84122/r0->r1",
+   "8d608e1a1a1f34adf4b6538438a0b930/r2->r3",
+   "919b2b8877c90f6885718c281d7fdf61/r1->r2",
+   "a5af3ca6791da8292c48d6b905457dcf/r0->r1",
+   "a5af3ca6791da8292c48d6b905457dcf/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0118",
+  "scope": {
+   "category": "table",
+   "part_role": "leg"
+  },
+  "when": "Table legs are visible under a tabletop in top, front or side views, whether the top is rectangular, round or polygonal.",
+  "do": "Count the legs in the photos and put one under each photographed corner or vertex. Measure each leg's inset from the top's edge along both axes as fractions of top length and width, and place legs from those fractions.",
+  "why": "Legs set at habitual corner or mid-side spots land too far in or out, or where none exist, so real leg surface is left uncovered.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "161b5260bcc6f8fc9befe610bb4b9f25/r2->r3",
+   "17ba1ba8f935f2bbdb01c957364e77d0/r0->r1",
+   "20e65777d2ce327035ae67400a94a6fe/r1->r2",
+   "240ddf8b63318ef534506cc3910614fe/r1->r2",
+   "240ddf8b63318ef534506cc3910614fe/r2->r3",
+   "279c8601278e827dab610b0c94236463/r0->r1",
+   "279c8601278e827dab610b0c94236463/r1->r2",
+   "4cabc64d91668d76890992ddacc04113/r2->r3",
+   "50336797d9a86e9625d9442054ff1a51/r2->r3",
+   "5dbdb35766fd2d4c9f4b4145f6688869/r2->r3",
+   "631028ddb76eed4dbb0085d0daabdaea/r0->r1",
+   "631028ddb76eed4dbb0085d0daabdaea/r2->r3",
+   "6726c2d72f835554781ba0fdb47276df/r1->r2",
+   "6ec67ee0e57282c01e6058fbce2703bb/r0->r1",
+   "6ec67ee0e57282c01e6058fbce2703bb/r2->r3",
+   "7f71383698c24d4f43dbb6421d614c0d/r0->r1",
+   "89cc879f005dcf50f1f50f6a678fb494/r0->r1",
+   "89cc879f005dcf50f1f50f6a678fb494/r1->r2",
+   "8d35df98a26e8317a193550461f84122/r0->r1",
+   "8d35df98a26e8317a193550461f84122/r1->r2",
+   "8d35df98a26e8317a193550461f84122/r2->r3",
+   "8d608e1a1a1f34adf4b6538438a0b930/r2->r3",
+   "919b2b8877c90f6885718c281d7fdf61/r1->r2",
+   "9ec420c3155ef5af707cdefe012d0353/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0119",
+  "scope": {
+   "category": "table",
+   "part_role": "base"
+  },
+  "when": "A table top rests on a solid base, loop, pedestal column or base plate rather than on separate slim legs, seen in front and side views.",
+  "do": "Measure the base's width and depth, and the column's thickness, as fractions of the top's width and depth in each view. Size them no smaller than measured, so the top overhangs only as much as shown.",
+  "why": "Undersized bases and thin columns leave wide false overhangs, and the real base flanks and column surface stay uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "631028ddb76eed4dbb0085d0daabdaea/r0->r1",
+   "919b2b8877c90f6885718c281d7fdf61/r1->r2",
+   "6ec67ee0e57282c01e6058fbce2703bb/r2->r3",
+   "4cabc64d91668d76890992ddacc04113/r2->r3",
+   "279c8601278e827dab610b0c94236463/r1->r2",
+   "8d35df98a26e8317a193550461f84122/r0->r1",
+   "8d608e1a1a1f34adf4b6538438a0b930/r2->r3",
+   "6ec67ee0e57282c01e6058fbce2703bb/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0120",
+  "scope": {
+   "category": "table",
+   "part_role": "top"
+  },
+  "when": "A tabletop or shelf is a tray with a raised rim around a recessed floor, seen in side, front or oblique views.",
+  "do": "Measure how far the rim stands above the tray floor as a fraction of rim height, and set the floor slab's top z just that far below the rim top, thick enough to fill up to it.",
+  "why": "A thin default floor leaves a deep false recess, so the real shallow tray floor and the rim top surface stay uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "89cc879f005dcf50f1f50f6a678fb494/r0->r1",
+   "20e65777d2ce327035ae67400a94a6fe/r1->r2",
+   "631028ddb76eed4dbb0085d0daabdaea/r2->r3",
+   "5dbdb35766fd2d4c9f4b4145f6688869/r2->r3",
+   "9ec420c3155ef5af707cdefe012d0353/r1->r2",
+   "8d35df98a26e8317a193550461f84122/r1->r2",
+   "240ddf8b63318ef534506cc3910614fe/r1->r2",
+   "279c8601278e827dab610b0c94236463/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0121",
+  "scope": {
+   "category": "table",
+   "part_role": "frame"
+  },
+  "when": "Flat vertical panels or webs hold up an upper slab over a lower slab or base, seen edge-on in side or front views.",
+  "do": "Measure each panel's horizontal span as a fraction of the slab depth it carries, and size the panel to that span, often nearly the full slab depth, as a thin wall rather than a narrow post.",
+  "why": "Panels sized like posts leave the real support faces between the slabs uncovered across most of the depth.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "7f71383698c24d4f43dbb6421d614c0d/r0->r1",
+   "6726c2d72f835554781ba0fdb47276df/r1->r2",
+   "50336797d9a86e9625d9442054ff1a51/r2->r3",
+   "161b5260bcc6f8fc9befe610bb4b9f25/r2->r3",
+   "8d35df98a26e8317a193550461f84122/r2->r3",
+   "89cc879f005dcf50f1f50f6a678fb494/r1->r2",
+   "17ba1ba8f935f2bbdb01c957364e77d0/r0->r1",
+   "240ddf8b63318ef534506cc3910614fe/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0122",
+  "scope": {
+   "category": "table",
+   "part_role": "frame"
+  },
+  "when": "Aprons, rails or cross battens are visible just under a tabletop, running along its edges or across its width.",
+  "do": "Count every apron and batten in the photos. Measure each one's drop below the top and its thickness as fractions of table height, then size each as a thin board overlapping the top underside and the legs.",
+  "why": "Missing or too-shallow battens leave bands of real surface under the top uncovered, and over-deep ones add false surface.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "7f71383698c24d4f43dbb6421d614c0d/r0->r1",
+   "6726c2d72f835554781ba0fdb47276df/r1->r2",
+   "50336797d9a86e9625d9442054ff1a51/r2->r3",
+   "161b5260bcc6f8fc9befe610bb4b9f25/r2->r3",
+   "8d35df98a26e8317a193550461f84122/r2->r3",
+   "89cc879f005dcf50f1f50f6a678fb494/r1->r2",
+   "17ba1ba8f935f2bbdb01c957364e77d0/r0->r1",
+   "240ddf8b63318ef534506cc3910614fe/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0123",
+  "scope": {
+   "category": "telephone",
+   "part_role": "body"
+  },
+  "when": "A handset rests on a cradle, hook ledge or rest block on top of a telephone housing that may have a sloped or tilted front.",
+  "do": "Size each cradle or ledge so it reaches past the housing's top or sloped face, checked at the ledge's own position after tilt, and up into the handset's underside, overlapping both rather than meeting them edge to edge.",
+  "why": "A ledge sized to the visible gap only grazes one side, so the handset and parts joined through it float as a separate piece.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "5413423e80c9f264abe7f17e61fac246/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0124",
+  "scope": {
+   "category": "telephone",
+   "part_role": "screen"
+  },
+  "when": "A telephone's display or front panel is seen edge-on in top or side views, showing its own thickness inside the body outline.",
+  "do": "Measure the panel's thickness as a fraction of total device thickness in the edge-on views, size the screen slab to that thickness, and sink its edges slightly into the surrounding frame.",
+  "why": "A thin default screen plate leaves a band of real panel surface uncovered across the whole device width.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "74dd744f5c5b9d132fb56cff2a0f826/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0125",
+  "scope": {
+   "category": "telephone",
+   "part_role": "body"
+  },
+  "when": "Back or side views show a telephone body as an open rim or frame with the panel visible through it, not a closed solid back.",
+  "do": "Build the body as a thin rim frame around the panel that overlaps the screen slab, and drop solid shells or bezel plates that would duplicate the frame.",
+  "why": "A solid shell plus bezel buries the real panel, adds false back surface, and leaves redundant low plates hovering just off the floor.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "74dd744f5c5b9d132fb56cff2a0f826/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0126",
+  "scope": {
+   "category": "telephone",
+   "part_role": "body"
+  },
+  "when": "A handheld or desk telephone body is visible face-on in a front view and edge-on in a side view, possibly as a wedge thicker at one end.",
+  "do": "Measure the body's width and its front-to-back thickness at top and bottom as fractions of its height, then set the width half-size, depth half-size and any taper to match, never padding the depth past the photographed edge.",
+  "why": "Padded slabs add false flank surface without covering recessed detail, and too-thin or too-wide ones leave real casing uncovered or tip over.",
+  "weight": 4,
+  "status": "active",
+  "source_pairs": [
+   "1ac1e6fc09611ff049c647f92ae11714/r0->r1",
+   "3aa2fd5054465056e25336bb76be9963/r1->r2",
+   "4458a5056f633fa13abacfd1353cca42/r2->r3",
+   "5413423e80c9f264abe7f17e61fac246/r2->r3",
+   "57daa58dd0715c58beafa80aadbc3232/r1->r2",
+   "57daa58dd0715c58beafa80aadbc3232/r2->r3",
+   "5deb3e8911dbef1adce6ba04fb42df/r1->r2",
+   "5deb3e8911dbef1adce6ba04fb42df/r2->r3",
+   "678ec09bbde5f116716c29316ac4d0a0/r1->r2",
+   "6ff995a8e9faa6e83e43be0b542efff8/r0->r1",
+   "74aab120cfb4d88257de0221db0b9d32/r1->r2",
+   "74dd744f5c5b9d132fb56cff2a0f826/r2->r3",
+   "8b174c67bfa00f03df269b2c62a1bd4a/r1->r2",
+   "8b174c67bfa00f03df269b2c62a1bd4a/r2->r3",
+   "8ede5d8c00e10a2ff35554ebed2bf2/r1->r2",
+   "937b3450c8976f3393078ad6013586e7/r1->r2",
+   "97e214d6b93e012f6337fbfda5096043/r1->r2",
+   "a0a41f9444733969c3d30d5f04be159e/r1->r2",
+   "a0a41f9444733969c3d30d5f04be159e/r2->r3",
+   "b159743a482e73baa56eeaf8467b96e/r2->r3",
+   "b18f0d53dd3db1999410a04d09c14d1a/r0->r1",
+   "b18f0d53dd3db1999410a04d09c14d1a/r1->r2",
+   "b18f0d53dd3db1999410a04d09c14d1a/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0127",
+  "scope": {
+   "category": "telephone",
+   "part_role": "screen"
+  },
+  "when": "A screen, display or inset panel sits on the front face of a thin telephone body slab.",
+  "do": "Size the body depth from the edge-on view first, compute the front face as body center plus half-depth, then place the screen so its back sinks slightly into that face; redo this after any body depth change.",
+  "why": "A screen placed before the body is thinned, or left at its old offset, floats off the face or juts out and adds false surface.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "8b174c67bfa00f03df269b2c62a1bd4a/r1->r2",
+   "b159743a482e73baa56eeaf8467b96e/r2->r3",
+   "8ede5d8c00e10a2ff35554ebed2bf2/r1->r2",
+   "b18f0d53dd3db1999410a04d09c14d1a/r1->r2",
+   "b18f0d53dd3db1999410a04d09c14d1a/r0->r1",
+   "5deb3e8911dbef1adce6ba04fb42df/r1->r2",
+   "8b174c67bfa00f03df269b2c62a1bd4a/r2->r3",
+   "678ec09bbde5f116716c29316ac4d0a0/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0128",
+  "scope": {
+   "category": "telephone",
+   "part_role": "keypad"
+  },
+  "when": "A keypad, button panel or domed top cap is visible on a telephone handset or housing in front and side views.",
+  "do": "Measure the keypad's width as a fraction of face width and its rise above the face, set it nearly flush and no wider than shown, and size the cap's height and top z from its measured share of total height.",
+  "why": "Default keypads come out too wide and proud, and low, short caps leave the real top end surface uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "5413423e80c9f264abe7f17e61fac246/r2->r3",
+   "57daa58dd0715c58beafa80aadbc3232/r1->r2",
+   "5deb3e8911dbef1adce6ba04fb42df/r1->r2",
+   "5deb3e8911dbef1adce6ba04fb42df/r2->r3",
+   "678ec09bbde5f116716c29316ac4d0a0/r1->r2",
+   "6ff995a8e9faa6e83e43be0b542efff8/r0->r1",
+   "8b174c67bfa00f03df269b2c62a1bd4a/r1->r2",
+   "8b174c67bfa00f03df269b2c62a1bd4a/r2->r3",
+   "8ede5d8c00e10a2ff35554ebed2bf2/r1->r2",
+   "937b3450c8976f3393078ad6013586e7/r1->r2",
+   "97e214d6b93e012f6337fbfda5096043/r1->r2",
+   "a0a41f9444733969c3d30d5f04be159e/r2->r3",
+   "b159743a482e73baa56eeaf8467b96e/r2->r3",
+   "b18f0d53dd3db1999410a04d09c14d1a/r0->r1",
+   "b18f0d53dd3db1999410a04d09c14d1a/r1->r2",
+   "b18f0d53dd3db1999410a04d09c14d1a/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0129",
+  "scope": {
+   "category": "telephone",
+   "part_role": "body"
+  },
+  "when": "Side strips, trim bands or flank rails run along the left and right edges of a telephone housing in front or side views.",
+  "do": "Measure each strip's top and bottom as fractions of housing height and its outer edge against housing width, then run it that full length with its outer face at the housing flank.",
+  "why": "Strips sized by habit come out too short and too far inboard, leaving columns of real flank surface uncovered above, below and outside them.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "6ff995a8e9faa6e83e43be0b542efff8/r0->r1",
+   "a0a41f9444733969c3d30d5f04be159e/r2->r3",
+   "b18f0d53dd3db1999410a04d09c14d1a/r2->r3",
+   "937b3450c8976f3393078ad6013586e7/r1->r2",
+   "57daa58dd0715c58beafa80aadbc3232/r1->r2",
+   "5deb3e8911dbef1adce6ba04fb42df/r2->r3",
+   "5413423e80c9f264abe7f17e61fac246/r2->r3",
+   "97e214d6b93e012f6337fbfda5096043/r1->r2"
+  ]
+ },
+ {
+  "id": "ins_0130",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "hull"
+  },
+  "when": "A separate bow, stern or deck section joins the main hull end to end along the boat's length in a side or top view.",
+  "do": "Compute the hull's end coordinate as center plus or minus half-length after any rotation or taper, then start the bow or stern piece well inside it, by a clear fraction of its own length rather than a hair.",
+  "why": "An end piece that overlaps the hull by only a sliver can end up touching it at a point or not at all, so it splits off as a separate piece.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "57b3fb45b6c484c8cd9052ebaae01826/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0131",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "mast"
+  },
+  "when": "Thin masts, railings, antennas or posts stand on a deck, cabin roof or wheelhouse top.",
+  "do": "Compute the supporting surface's top z at the part's own position, allowing for rounded edges and deck sheer, then start the thin part's bottom clearly below that z so it sinks into the support.",
+  "why": "A thin part that only reaches the nominal top face grazes it or hovers just above it, so it counts as a separate floating piece.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "57b3fb45b6c484c8cd9052ebaae01826/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0132",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "hull"
+  },
+  "when": "A boat hull is built from separate bow and aft sections, and its depth and beam are visible in side and front views.",
+  "do": "Measure each hull section's depth as a fraction of hull length at its own position in the side view, and its beam in the front view; set each section's height and width from those ratios, never widening it to fill gaps.",
+  "why": "An aft section left too shallow leaves the low stern surface uncovered, and widening it instead adds false surface beside the hull.",
+  "weight": 3,
+  "status": "active",
+  "source_pairs": [
+   "3625522559a753b78dd2cbb9124e6d20/r0->r1",
+   "3970dff155f0a8731aa129fffe673b3e/r0->r1",
+   "43bc1dd4f4d7f07a84f7e91f7eafd792/r0->r1",
+   "4bd85ce20325ba7442c20743f866e1a6/r1->r2",
+   "5a3924c1fb78bb908dea00b146cfa3de/r0->r1",
+   "5b6044746e12fb6733b68f5ec4e8a690/r1->r2",
+   "67b312f1ecd5e4a9810b5070d24f8934/r1->r2",
+   "67b312f1ecd5e4a9810b5070d24f8934/r2->r3",
+   "79803d0a02bbdc93ff790997f2048517/r1->r2",
+   "7cf500d15ff839e92f35bf9c34b31609/r1->r2",
+   "8b0d1cd6731593974543d90faa1260e8/r1->r2",
+   "8b0d1cd6731593974543d90faa1260e8/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0133",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "hull"
+  },
+  "when": "A boat or ship is photographed from an angle where its bow and stern ends could be confused.",
+  "do": "Before placing parts, name the bow from the pointed or flared stem and the stern from the rudder, transom or broad rounded end, then taper the hull toward the bow and place masts, funnel rake, aft decks and rudder relative to those ends.",
+  "why": "A flipped reading tapers the wrong end and puts the rudder, mast, funnels and terraced decks at the opposite ends, leaving the true bow uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "3948782a95f084b92336765b86c93d9/r1->r2",
+   "87f68a979aece6f71f29de30ec1bf6a3/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0134",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "body"
+  },
+  "when": "A ship shows a hull with stacked deck houses, a bridge and funnels rising above it in a side view.",
+  "do": "Measure total height from keel to funnel top and each tier's height as fractions of overall length, then set the hull depth and every deck, bridge and funnel half-height from those ratios, keeping the stack low and long.",
+  "why": "Tiers sized by habit make the ship too tall and short, perch the bridge and funnels too high, and leave the bow and stern ends uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "3948782a95f084b92336765b86c93d9/r1->r2",
+   "87f68a979aece6f71f29de30ec1bf6a3/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0135",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "mast"
+  },
+  "when": "Canopy posts, a hardtop, an antenna or a mast rise above a boat's deck or cockpit in a side or front view.",
+  "do": "Measure each post's and mast's height above the deck as a fraction of hull length, and the roof's height above the deck the same way, then size the half-heights from those ratios rather than default tall rods.",
+  "why": "Default posts and masts come out too tall, which lifts the roof and puts surface above the boat where there is none.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "5b6044746e12fb6733b68f5ec4e8a690/r0->r1",
+   "5a3924c1fb78bb908dea00b146cfa3de/r1->r2",
+   "60c58f42072396986d4334e260ec617d/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0136",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "seat"
+  },
+  "when": "An open boat's interior shows transverse thwarts, benches or seats spanning between the hull sides in top or oblique views.",
+  "do": "Count every thwart in the photos and place one thin board at each measured fraction of hull length, with both ends sunk into the hull sides; keep any hull floor thin enough to show its own surface.",
+  "why": "Dropped thwarts leave their real surface uncovered, and a thick floor buried inside the hull shell only adds overlap.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "5b6044746e12fb6733b68f5ec4e8a690/r0->r1",
+   "5a3924c1fb78bb908dea00b146cfa3de/r1->r2",
+   "60c58f42072396986d4334e260ec617d/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0137",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "body"
+  },
+  "when": "A raised cockpit, engine housing or deck block sits on the aft or fore deck of a hull, seen in side and top views.",
+  "do": "Measure the block's fore and aft ends as fractions of hull length and its height above the deck as a fraction of hull depth, run it as far toward the transom as shown, and move rails or struts on it to match.",
+  "why": "Blocks sized by habit stop short of the stern and sit too low, leaving the real aft and upper housing surface uncovered.",
+  "weight": 4,
+  "status": "active",
+  "source_pairs": [
+   "3f3912cf68cd28eed7259ae7450dc47b/r2->r3",
+   "43bc1dd4f4d7f07a84f7e91f7eafd792/r0->r1",
+   "43bc1dd4f4d7f07a84f7e91f7eafd792/r2->r3",
+   "5a3924c1fb78bb908dea00b146cfa3de/r1->r2",
+   "5b6044746e12fb6733b68f5ec4e8a690/r0->r1",
+   "5b6044746e12fb6733b68f5ec4e8a690/r2->r3",
+   "60c58f42072396986d4334e260ec617d/r0->r1",
+   "60c58f42072396986d4334e260ec617d/r1->r2",
+   "60c58f42072396986d4334e260ec617d/r2->r3",
+   "67b312f1ecd5e4a9810b5070d24f8934/r2->r3",
+   "68925483ebc30618698ab31ac670e62f/r1->r2",
+   "7ba457477629beb8888d5ca4abf8aff/r1->r2",
+   "7cf500d15ff839e92f35bf9c34b31609/r2->r3",
+   "81a7b820899ccbf15ddefb7321dceac0/r2->r3",
+   "8b0d1cd6731593974543d90faa1260e8/r0->r1",
+   "8b0d1cd6731593974543d90faa1260e8/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0138",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "hull"
+  },
+  "when": "A boat hull's full length is visible in a side or top view, including its bow tip, stern, transom or swim platform.",
+  "do": "Measure the overall length from bow tip to the aftmost stern point as a multiple of beam and of height, then set the hull's half-length from that ratio so both ends reach the measured tips, moving end fittings with them.",
+  "why": "Hulls sized by habit come out too short at both ends, leaving the real bow tip and stern surface uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "3625522559a753b78dd2cbb9124e6d20/r0->r1",
+   "3970dff155f0a8731aa129fffe673b3e/r0->r1",
+   "3970dff155f0a8731aa129fffe673b3e/r1->r2",
+   "3f3912cf68cd28eed7259ae7450dc47b/r0->r1",
+   "4bd85ce20325ba7442c20743f866e1a6/r0->r1",
+   "4bd85ce20325ba7442c20743f866e1a6/r1->r2",
+   "5a3924c1fb78bb908dea00b146cfa3de/r0->r1",
+   "5b6044746e12fb6733b68f5ec4e8a690/r1->r2",
+   "79803d0a02bbdc93ff790997f2048517/r1->r2",
+   "79803d0a02bbdc93ff790997f2048517/r2->r3",
+   "7ba457477629beb8888d5ca4abf8aff/r2->r3",
+   "7cf500d15ff839e92f35bf9c34b31609/r1->r2",
+   "81a7b820899ccbf15ddefb7321dceac0/r1->r2",
+   "87f68a979aece6f71f29de30ec1bf6a3/r1->r2",
+   "8b0d1cd6731593974543d90faa1260e8/r1->r2",
+   "8eeb2bec8499fc6ba60ce6f0a0028c13/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0139",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "hull"
+  },
+  "when": "A boat hull narrows toward its bow in a top view and you plan to taper one primitive along its length.",
+  "do": "Measure the beam at midships and at a station near the bow as fractions of maximum beam, keep the half-width at the widest beam, and pick the smallest taper that reaches the forward width, adding a separate bow piece for a sharp tip.",
+  "why": "A strong length taper pinches the forward hull and amidships, leaving a ring of real side surface uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "3625522559a753b78dd2cbb9124e6d20/r0->r1",
+   "3970dff155f0a8731aa129fffe673b3e/r0->r1",
+   "3970dff155f0a8731aa129fffe673b3e/r1->r2",
+   "3f3912cf68cd28eed7259ae7450dc47b/r0->r1",
+   "4bd85ce20325ba7442c20743f866e1a6/r0->r1",
+   "4bd85ce20325ba7442c20743f866e1a6/r1->r2",
+   "5a3924c1fb78bb908dea00b146cfa3de/r0->r1",
+   "5b6044746e12fb6733b68f5ec4e8a690/r1->r2",
+   "79803d0a02bbdc93ff790997f2048517/r1->r2",
+   "79803d0a02bbdc93ff790997f2048517/r2->r3",
+   "7ba457477629beb8888d5ca4abf8aff/r2->r3",
+   "7cf500d15ff839e92f35bf9c34b31609/r1->r2",
+   "81a7b820899ccbf15ddefb7321dceac0/r1->r2",
+   "87f68a979aece6f71f29de30ec1bf6a3/r1->r2",
+   "8b0d1cd6731593974543d90faa1260e8/r1->r2",
+   "8eeb2bec8499fc6ba60ce6f0a0028c13/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0140",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "hull"
+  },
+  "when": "A boat hull's bottom and sides are visible in a front or end view, showing its beam and how far a V or rounded bottom drops to the keel.",
+  "do": "Measure the beam and the keel-to-deck depth as fractions of hull length. Size the hull's half-width and half-height to those ratios, run it down to the keel bottom, and taper it so it narrows downward toward the keel instead of using a flat box.",
+  "why": "A flat, shallow box sized by habit misses the deep V bottom or comes out too wide or narrow, leaving real hull surface uncovered.",
+  "weight": 2,
+  "status": "active",
+  "source_pairs": [
+   "3970dff155f0a8731aa129fffe673b3e/r1->r2",
+   "3f3912cf68cd28eed7259ae7450dc47b/r0->r1",
+   "4bd85ce20325ba7442c20743f866e1a6/r0->r1",
+   "68925483ebc30618698ab31ac670e62f/r1->r2",
+   "79803d0a02bbdc93ff790997f2048517/r2->r3",
+   "7ba457477629beb8888d5ca4abf8aff/r2->r3",
+   "81a7b820899ccbf15ddefb7321dceac0/r1->r2",
+   "87f68a979aece6f71f29de30ec1bf6a3/r1->r2",
+   "8b0d1cd6731593974543d90faa1260e8/r0->r1",
+   "8eeb2bec8499fc6ba60ce6f0a0028c13/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0141",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "body"
+  },
+  "when": "A cabin, deckhouse, windshield or hardtop roof sits on a boat deck, visible in front, top and side views.",
+  "do": "Measure each one's width as a fraction of hull beam in the front or top view and its fore and aft ends as fractions of hull length in the side view, then size its half-width and half-length from those ratios.",
+  "why": "Habitual sizes make cabins and windshields too narrow and roofs too long, which leaves real flank surface uncovered and overhangs the cockpit.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "5b6044746e12fb6733b68f5ec4e8a690/r2->r3",
+   "43bc1dd4f4d7f07a84f7e91f7eafd792/r2->r3",
+   "7cf500d15ff839e92f35bf9c34b31609/r2->r3",
+   "60c58f42072396986d4334e260ec617d/r0->r1",
+   "7ba457477629beb8888d5ca4abf8aff/r1->r2",
+   "60c58f42072396986d4334e260ec617d/r1->r2",
+   "81a7b820899ccbf15ddefb7321dceac0/r2->r3",
+   "3f3912cf68cd28eed7259ae7450dc47b/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0142",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "hull"
+  },
+  "when": "Side floats, sponsons or outrigger pods run beside a central hull, visible in side and front views.",
+  "do": "Measure each float's height as a fraction of hull depth and its aft end as a fraction of hull length, then size its half-height and half-length so it stands as tall as shown and reaches the measured stern point.",
+  "why": "Low, short default floats stop before the transom and leave the real tall aft pod surface uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "5b6044746e12fb6733b68f5ec4e8a690/r2->r3",
+   "43bc1dd4f4d7f07a84f7e91f7eafd792/r2->r3",
+   "7cf500d15ff839e92f35bf9c34b31609/r2->r3",
+   "60c58f42072396986d4334e260ec617d/r0->r1",
+   "7ba457477629beb8888d5ca4abf8aff/r1->r2",
+   "60c58f42072396986d4334e260ec617d/r1->r2",
+   "81a7b820899ccbf15ddefb7321dceac0/r2->r3",
+   "3f3912cf68cd28eed7259ae7450dc47b/r2->r3"
+  ]
+ },
+ {
+  "id": "ins_0143",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "mast"
+  },
+  "when": "A sail is set on a mast above a boat deck, visible in side or front views.",
+  "do": "Measure the sail's foot height above the deck and its head height as fractions of mast height, then set the sail's half-height and center z so it spans both, bent no more than shown.",
+  "why": "Sails sized by habit come out too short and too high, which leaves the real lower sail surface near the deck uncovered.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "68925483ebc30618698ab31ac670e62f/r1->r2",
+   "8b0d1cd6731593974543d90faa1260e8/r0->r1"
+  ]
+ },
+ {
+  "id": "ins_0144",
+  "scope": {
+   "category": "watercraft",
+   "part_role": "engine"
+  },
+  "when": "An outboard motor, jet unit or engine housing is mounted on a boat's transom or stern, seen in side or rear views.",
+  "do": "Measure the motor head's height above the transom top and its fore-aft length as fractions of hull depth and length, size its half-sizes no larger than measured, and sink its mount into the transom.",
+  "why": "Motor heads sized by habit come out oversized and stand too tall above the stern, which distorts the boat's proportions.",
+  "weight": 1,
+  "status": "active",
+  "source_pairs": [
+   "67b312f1ecd5e4a9810b5070d24f8934/r2->r3",
+   "43bc1dd4f4d7f07a84f7e91f7eafd792/r0->r1",
+   "8b0d1cd6731593974543d90faa1260e8/r2->r3"
+  ]
+ }
+]

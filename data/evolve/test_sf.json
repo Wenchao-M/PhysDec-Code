@@ -1,0 +1,2493 @@
+{
+  "seed": 0,
+  "per_category": 10,
+  "categories": [
+    "airplane",
+    "bench",
+    "cabinet",
+    "car",
+    "chair",
+    "display",
+    "lamp",
+    "loudspeaker",
+    "rifle",
+    "sofa",
+    "table",
+    "telephone",
+    "watercraft"
+  ],
+  "n_objects": 130,
+  "source": "ONet dataset_small_v1.1.zip, official test.lst per category; order = numpy default_rng([seed, int(synset)]).permutation of the sorted ids",
+  "objects": [
+    {
+      "key": "sf_airplane_0",
+      "model_id": "e5fe5ed2cdc8b11d62b600da24e0965",
+      "obj_id": "e5fe5ed2cdc8b11d62b600da24e0965",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/e5fe5ed2cdc8b11d62b600da24e0965/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/e5fe5ed2cdc8b11d62b600da24e0965/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/e5fe5ed2cdc8b11d62b600da24e0965/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/e5fe5ed2cdc8b11d62b600da24e0965/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/e5fe5ed2cdc8b11d62b600da24e0965/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/e5fe5ed2cdc8b11d62b600da24e0965/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/e5fe5ed2cdc8b11d62b600da24e0965/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/e5fe5ed2cdc8b11d62b600da24e0965/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_airplane_1",
+      "model_id": "e3d197bfb47ec943c9d7d324d11034c9",
+      "obj_id": "e3d197bfb47ec943c9d7d324d11034c9",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/e3d197bfb47ec943c9d7d324d11034c9/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/e3d197bfb47ec943c9d7d324d11034c9/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/e3d197bfb47ec943c9d7d324d11034c9/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/e3d197bfb47ec943c9d7d324d11034c9/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/e3d197bfb47ec943c9d7d324d11034c9/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/e3d197bfb47ec943c9d7d324d11034c9/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/e3d197bfb47ec943c9d7d324d11034c9/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/e3d197bfb47ec943c9d7d324d11034c9/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_airplane_2",
+      "model_id": "ff28d340bf0b5d9387b2a887422ab97",
+      "obj_id": "ff28d340bf0b5d9387b2a887422ab97",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/ff28d340bf0b5d9387b2a887422ab97/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/ff28d340bf0b5d9387b2a887422ab97/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/ff28d340bf0b5d9387b2a887422ab97/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/ff28d340bf0b5d9387b2a887422ab97/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/ff28d340bf0b5d9387b2a887422ab97/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/ff28d340bf0b5d9387b2a887422ab97/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/ff28d340bf0b5d9387b2a887422ab97/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/ff28d340bf0b5d9387b2a887422ab97/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_airplane_3",
+      "model_id": "e93a2143cbec37a173fac4529123dfb2",
+      "obj_id": "e93a2143cbec37a173fac4529123dfb2",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/e93a2143cbec37a173fac4529123dfb2/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/e93a2143cbec37a173fac4529123dfb2/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/e93a2143cbec37a173fac4529123dfb2/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/e93a2143cbec37a173fac4529123dfb2/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/e93a2143cbec37a173fac4529123dfb2/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/e93a2143cbec37a173fac4529123dfb2/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/e93a2143cbec37a173fac4529123dfb2/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/e93a2143cbec37a173fac4529123dfb2/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_airplane_4",
+      "model_id": "d639c8d2f55982558b96ae1a0a8b84ec",
+      "obj_id": "d639c8d2f55982558b96ae1a0a8b84ec",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/d639c8d2f55982558b96ae1a0a8b84ec/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/d639c8d2f55982558b96ae1a0a8b84ec/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/d639c8d2f55982558b96ae1a0a8b84ec/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/d639c8d2f55982558b96ae1a0a8b84ec/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/d639c8d2f55982558b96ae1a0a8b84ec/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/d639c8d2f55982558b96ae1a0a8b84ec/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/d639c8d2f55982558b96ae1a0a8b84ec/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/d639c8d2f55982558b96ae1a0a8b84ec/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_airplane_5",
+      "model_id": "d84bb293898861ed9b2acbfd8323f804",
+      "obj_id": "d84bb293898861ed9b2acbfd8323f804",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/d84bb293898861ed9b2acbfd8323f804/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/d84bb293898861ed9b2acbfd8323f804/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/d84bb293898861ed9b2acbfd8323f804/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/d84bb293898861ed9b2acbfd8323f804/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/d84bb293898861ed9b2acbfd8323f804/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/d84bb293898861ed9b2acbfd8323f804/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/d84bb293898861ed9b2acbfd8323f804/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/d84bb293898861ed9b2acbfd8323f804/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_airplane_6",
+      "model_id": "ddc14c7e0a228663796843908eee8f7d",
+      "obj_id": "ddc14c7e0a228663796843908eee8f7d",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/ddc14c7e0a228663796843908eee8f7d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/ddc14c7e0a228663796843908eee8f7d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/ddc14c7e0a228663796843908eee8f7d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/ddc14c7e0a228663796843908eee8f7d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/ddc14c7e0a228663796843908eee8f7d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/ddc14c7e0a228663796843908eee8f7d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/ddc14c7e0a228663796843908eee8f7d/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/ddc14c7e0a228663796843908eee8f7d/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_airplane_7",
+      "model_id": "e0cc4f538a8da2d65d3bbd70fc7759b7",
+      "obj_id": "e0cc4f538a8da2d65d3bbd70fc7759b7",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/e0cc4f538a8da2d65d3bbd70fc7759b7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/e0cc4f538a8da2d65d3bbd70fc7759b7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/e0cc4f538a8da2d65d3bbd70fc7759b7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/e0cc4f538a8da2d65d3bbd70fc7759b7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/e0cc4f538a8da2d65d3bbd70fc7759b7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/e0cc4f538a8da2d65d3bbd70fc7759b7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/e0cc4f538a8da2d65d3bbd70fc7759b7/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/e0cc4f538a8da2d65d3bbd70fc7759b7/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_airplane_8",
+      "model_id": "efc2f4eb92871bb2b7a641946dd77b16",
+      "obj_id": "efc2f4eb92871bb2b7a641946dd77b16",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/efc2f4eb92871bb2b7a641946dd77b16/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/efc2f4eb92871bb2b7a641946dd77b16/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/efc2f4eb92871bb2b7a641946dd77b16/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/efc2f4eb92871bb2b7a641946dd77b16/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/efc2f4eb92871bb2b7a641946dd77b16/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/efc2f4eb92871bb2b7a641946dd77b16/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/efc2f4eb92871bb2b7a641946dd77b16/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/efc2f4eb92871bb2b7a641946dd77b16/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_airplane_9",
+      "model_id": "fc44636ad5fd9754927b6179bcc6e892",
+      "obj_id": "fc44636ad5fd9754927b6179bcc6e892",
+      "category": "airplane",
+      "synset": "02691156",
+      "image": "data/evolve/shapenet/02691156/fc44636ad5fd9754927b6179bcc6e892/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02691156/fc44636ad5fd9754927b6179bcc6e892/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02691156/fc44636ad5fd9754927b6179bcc6e892/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02691156/fc44636ad5fd9754927b6179bcc6e892/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02691156/fc44636ad5fd9754927b6179bcc6e892/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02691156/fc44636ad5fd9754927b6179bcc6e892/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02691156/fc44636ad5fd9754927b6179bcc6e892/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02691156/fc44636ad5fd9754927b6179bcc6e892/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_bench_0",
+      "model_id": "e86a2291d77b8ff9408623dbb138b966",
+      "obj_id": "e86a2291d77b8ff9408623dbb138b966",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/e86a2291d77b8ff9408623dbb138b966/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/e86a2291d77b8ff9408623dbb138b966/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/e86a2291d77b8ff9408623dbb138b966/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/e86a2291d77b8ff9408623dbb138b966/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/e86a2291d77b8ff9408623dbb138b966/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/e86a2291d77b8ff9408623dbb138b966/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/e86a2291d77b8ff9408623dbb138b966/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/e86a2291d77b8ff9408623dbb138b966/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_bench_1",
+      "model_id": "cc5d0040931906ae81faebbdea6bd9be",
+      "obj_id": "cc5d0040931906ae81faebbdea6bd9be",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/cc5d0040931906ae81faebbdea6bd9be/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/cc5d0040931906ae81faebbdea6bd9be/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/cc5d0040931906ae81faebbdea6bd9be/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/cc5d0040931906ae81faebbdea6bd9be/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/cc5d0040931906ae81faebbdea6bd9be/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/cc5d0040931906ae81faebbdea6bd9be/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/cc5d0040931906ae81faebbdea6bd9be/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/cc5d0040931906ae81faebbdea6bd9be/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_bench_2",
+      "model_id": "e8480e72fb656057656a19d1d18fdbac",
+      "obj_id": "e8480e72fb656057656a19d1d18fdbac",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/e8480e72fb656057656a19d1d18fdbac/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/e8480e72fb656057656a19d1d18fdbac/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/e8480e72fb656057656a19d1d18fdbac/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/e8480e72fb656057656a19d1d18fdbac/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/e8480e72fb656057656a19d1d18fdbac/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/e8480e72fb656057656a19d1d18fdbac/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/e8480e72fb656057656a19d1d18fdbac/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/e8480e72fb656057656a19d1d18fdbac/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_bench_3",
+      "model_id": "d7d7a6bada0ba7705fceaa39a8353bde",
+      "obj_id": "d7d7a6bada0ba7705fceaa39a8353bde",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/d7d7a6bada0ba7705fceaa39a8353bde/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/d7d7a6bada0ba7705fceaa39a8353bde/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/d7d7a6bada0ba7705fceaa39a8353bde/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/d7d7a6bada0ba7705fceaa39a8353bde/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/d7d7a6bada0ba7705fceaa39a8353bde/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/d7d7a6bada0ba7705fceaa39a8353bde/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/d7d7a6bada0ba7705fceaa39a8353bde/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/d7d7a6bada0ba7705fceaa39a8353bde/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_bench_4",
+      "model_id": "d9de3b770e53a41d5b7bc62e486d578c",
+      "obj_id": "d9de3b770e53a41d5b7bc62e486d578c",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/d9de3b770e53a41d5b7bc62e486d578c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/d9de3b770e53a41d5b7bc62e486d578c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/d9de3b770e53a41d5b7bc62e486d578c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/d9de3b770e53a41d5b7bc62e486d578c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/d9de3b770e53a41d5b7bc62e486d578c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/d9de3b770e53a41d5b7bc62e486d578c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/d9de3b770e53a41d5b7bc62e486d578c/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/d9de3b770e53a41d5b7bc62e486d578c/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_bench_5",
+      "model_id": "e3c1e31ca2a0247979dee05d9c95f934",
+      "obj_id": "e3c1e31ca2a0247979dee05d9c95f934",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/e3c1e31ca2a0247979dee05d9c95f934/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/e3c1e31ca2a0247979dee05d9c95f934/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/e3c1e31ca2a0247979dee05d9c95f934/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/e3c1e31ca2a0247979dee05d9c95f934/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/e3c1e31ca2a0247979dee05d9c95f934/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/e3c1e31ca2a0247979dee05d9c95f934/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/e3c1e31ca2a0247979dee05d9c95f934/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/e3c1e31ca2a0247979dee05d9c95f934/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_bench_6",
+      "model_id": "f3ec1b92140e1d80cb2a965e75be701c",
+      "obj_id": "f3ec1b92140e1d80cb2a965e75be701c",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/f3ec1b92140e1d80cb2a965e75be701c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/f3ec1b92140e1d80cb2a965e75be701c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/f3ec1b92140e1d80cb2a965e75be701c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/f3ec1b92140e1d80cb2a965e75be701c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/f3ec1b92140e1d80cb2a965e75be701c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/f3ec1b92140e1d80cb2a965e75be701c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/f3ec1b92140e1d80cb2a965e75be701c/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/f3ec1b92140e1d80cb2a965e75be701c/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_bench_7",
+      "model_id": "f5e4f9657ecc18efc862eec8232fff1e",
+      "obj_id": "f5e4f9657ecc18efc862eec8232fff1e",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/f5e4f9657ecc18efc862eec8232fff1e/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/f5e4f9657ecc18efc862eec8232fff1e/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/f5e4f9657ecc18efc862eec8232fff1e/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/f5e4f9657ecc18efc862eec8232fff1e/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/f5e4f9657ecc18efc862eec8232fff1e/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/f5e4f9657ecc18efc862eec8232fff1e/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/f5e4f9657ecc18efc862eec8232fff1e/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/f5e4f9657ecc18efc862eec8232fff1e/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_bench_8",
+      "model_id": "fbf16da56e709e422056b4bd5d870b47",
+      "obj_id": "fbf16da56e709e422056b4bd5d870b47",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/fbf16da56e709e422056b4bd5d870b47/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/fbf16da56e709e422056b4bd5d870b47/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/fbf16da56e709e422056b4bd5d870b47/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/fbf16da56e709e422056b4bd5d870b47/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/fbf16da56e709e422056b4bd5d870b47/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/fbf16da56e709e422056b4bd5d870b47/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/fbf16da56e709e422056b4bd5d870b47/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/fbf16da56e709e422056b4bd5d870b47/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_bench_9",
+      "model_id": "fc0486ec53630bdbd2b12aa6a0f050b3",
+      "obj_id": "fc0486ec53630bdbd2b12aa6a0f050b3",
+      "category": "bench",
+      "synset": "02828884",
+      "image": "data/evolve/shapenet/02828884/fc0486ec53630bdbd2b12aa6a0f050b3/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02828884/fc0486ec53630bdbd2b12aa6a0f050b3/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02828884/fc0486ec53630bdbd2b12aa6a0f050b3/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02828884/fc0486ec53630bdbd2b12aa6a0f050b3/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02828884/fc0486ec53630bdbd2b12aa6a0f050b3/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02828884/fc0486ec53630bdbd2b12aa6a0f050b3/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02828884/fc0486ec53630bdbd2b12aa6a0f050b3/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02828884/fc0486ec53630bdbd2b12aa6a0f050b3/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_cabinet_0",
+      "model_id": "b235be00006f3c03e6513d84422cefc4",
+      "obj_id": "b235be00006f3c03e6513d84422cefc4",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/b235be00006f3c03e6513d84422cefc4/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/b235be00006f3c03e6513d84422cefc4/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/b235be00006f3c03e6513d84422cefc4/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/b235be00006f3c03e6513d84422cefc4/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/b235be00006f3c03e6513d84422cefc4/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/b235be00006f3c03e6513d84422cefc4/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/b235be00006f3c03e6513d84422cefc4/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/b235be00006f3c03e6513d84422cefc4/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_cabinet_1",
+      "model_id": "bc1298b1c55849b14e82b8d74b98baba",
+      "obj_id": "bc1298b1c55849b14e82b8d74b98baba",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/bc1298b1c55849b14e82b8d74b98baba/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/bc1298b1c55849b14e82b8d74b98baba/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/bc1298b1c55849b14e82b8d74b98baba/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/bc1298b1c55849b14e82b8d74b98baba/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/bc1298b1c55849b14e82b8d74b98baba/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/bc1298b1c55849b14e82b8d74b98baba/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/bc1298b1c55849b14e82b8d74b98baba/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/bc1298b1c55849b14e82b8d74b98baba/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_cabinet_2",
+      "model_id": "eb2843ff62280f5320768660cf080d12",
+      "obj_id": "eb2843ff62280f5320768660cf080d12",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/eb2843ff62280f5320768660cf080d12/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/eb2843ff62280f5320768660cf080d12/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/eb2843ff62280f5320768660cf080d12/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/eb2843ff62280f5320768660cf080d12/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/eb2843ff62280f5320768660cf080d12/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/eb2843ff62280f5320768660cf080d12/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/eb2843ff62280f5320768660cf080d12/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/eb2843ff62280f5320768660cf080d12/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_cabinet_3",
+      "model_id": "c5212968cd5ef1dc3c6e7539caf3791c",
+      "obj_id": "c5212968cd5ef1dc3c6e7539caf3791c",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/c5212968cd5ef1dc3c6e7539caf3791c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/c5212968cd5ef1dc3c6e7539caf3791c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/c5212968cd5ef1dc3c6e7539caf3791c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/c5212968cd5ef1dc3c6e7539caf3791c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/c5212968cd5ef1dc3c6e7539caf3791c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/c5212968cd5ef1dc3c6e7539caf3791c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/c5212968cd5ef1dc3c6e7539caf3791c/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/c5212968cd5ef1dc3c6e7539caf3791c/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_cabinet_4",
+      "model_id": "b12fd3c4e5912a7dd8b510632cc84b8c",
+      "obj_id": "b12fd3c4e5912a7dd8b510632cc84b8c",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/b12fd3c4e5912a7dd8b510632cc84b8c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/b12fd3c4e5912a7dd8b510632cc84b8c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/b12fd3c4e5912a7dd8b510632cc84b8c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/b12fd3c4e5912a7dd8b510632cc84b8c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/b12fd3c4e5912a7dd8b510632cc84b8c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/b12fd3c4e5912a7dd8b510632cc84b8c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/b12fd3c4e5912a7dd8b510632cc84b8c/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/b12fd3c4e5912a7dd8b510632cc84b8c/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_cabinet_5",
+      "model_id": "f3bc5eb543bd852bb7ea82317702e856",
+      "obj_id": "f3bc5eb543bd852bb7ea82317702e856",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/f3bc5eb543bd852bb7ea82317702e856/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/f3bc5eb543bd852bb7ea82317702e856/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/f3bc5eb543bd852bb7ea82317702e856/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/f3bc5eb543bd852bb7ea82317702e856/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/f3bc5eb543bd852bb7ea82317702e856/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/f3bc5eb543bd852bb7ea82317702e856/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/f3bc5eb543bd852bb7ea82317702e856/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/f3bc5eb543bd852bb7ea82317702e856/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_cabinet_6",
+      "model_id": "d3ff3bd1badb62c2c59350d819542ec7",
+      "obj_id": "d3ff3bd1badb62c2c59350d819542ec7",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/d3ff3bd1badb62c2c59350d819542ec7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/d3ff3bd1badb62c2c59350d819542ec7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/d3ff3bd1badb62c2c59350d819542ec7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/d3ff3bd1badb62c2c59350d819542ec7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/d3ff3bd1badb62c2c59350d819542ec7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/d3ff3bd1badb62c2c59350d819542ec7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/d3ff3bd1badb62c2c59350d819542ec7/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/d3ff3bd1badb62c2c59350d819542ec7/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_cabinet_7",
+      "model_id": "bfec781e562e1dde3eec26c23f5bc80b",
+      "obj_id": "bfec781e562e1dde3eec26c23f5bc80b",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/bfec781e562e1dde3eec26c23f5bc80b/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/bfec781e562e1dde3eec26c23f5bc80b/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/bfec781e562e1dde3eec26c23f5bc80b/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/bfec781e562e1dde3eec26c23f5bc80b/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/bfec781e562e1dde3eec26c23f5bc80b/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/bfec781e562e1dde3eec26c23f5bc80b/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/bfec781e562e1dde3eec26c23f5bc80b/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/bfec781e562e1dde3eec26c23f5bc80b/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_cabinet_8",
+      "model_id": "b4da5084ae0237fca4ab444e58fa9bdc",
+      "obj_id": "b4da5084ae0237fca4ab444e58fa9bdc",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/b4da5084ae0237fca4ab444e58fa9bdc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/b4da5084ae0237fca4ab444e58fa9bdc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/b4da5084ae0237fca4ab444e58fa9bdc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/b4da5084ae0237fca4ab444e58fa9bdc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/b4da5084ae0237fca4ab444e58fa9bdc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/b4da5084ae0237fca4ab444e58fa9bdc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/b4da5084ae0237fca4ab444e58fa9bdc/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/b4da5084ae0237fca4ab444e58fa9bdc/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_cabinet_9",
+      "model_id": "babe716e40b3aa81a54c1b71c072d546",
+      "obj_id": "babe716e40b3aa81a54c1b71c072d546",
+      "category": "cabinet",
+      "synset": "02933112",
+      "image": "data/evolve/shapenet/02933112/babe716e40b3aa81a54c1b71c072d546/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02933112/babe716e40b3aa81a54c1b71c072d546/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02933112/babe716e40b3aa81a54c1b71c072d546/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02933112/babe716e40b3aa81a54c1b71c072d546/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02933112/babe716e40b3aa81a54c1b71c072d546/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02933112/babe716e40b3aa81a54c1b71c072d546/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02933112/babe716e40b3aa81a54c1b71c072d546/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02933112/babe716e40b3aa81a54c1b71c072d546/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_car_0",
+      "model_id": "d07d4c102e78abb35fa436ce5ebeadc1",
+      "obj_id": "d07d4c102e78abb35fa436ce5ebeadc1",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/d07d4c102e78abb35fa436ce5ebeadc1/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/d07d4c102e78abb35fa436ce5ebeadc1/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/d07d4c102e78abb35fa436ce5ebeadc1/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/d07d4c102e78abb35fa436ce5ebeadc1/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/d07d4c102e78abb35fa436ce5ebeadc1/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/d07d4c102e78abb35fa436ce5ebeadc1/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/d07d4c102e78abb35fa436ce5ebeadc1/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/d07d4c102e78abb35fa436ce5ebeadc1/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_car_1",
+      "model_id": "f40491f443503db0ae956f9cce63f4a4",
+      "obj_id": "f40491f443503db0ae956f9cce63f4a4",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/f40491f443503db0ae956f9cce63f4a4/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/f40491f443503db0ae956f9cce63f4a4/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/f40491f443503db0ae956f9cce63f4a4/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/f40491f443503db0ae956f9cce63f4a4/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/f40491f443503db0ae956f9cce63f4a4/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/f40491f443503db0ae956f9cce63f4a4/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/f40491f443503db0ae956f9cce63f4a4/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/f40491f443503db0ae956f9cce63f4a4/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_car_2",
+      "model_id": "cfb6c8867c6dd84c80e74058ee862f05",
+      "obj_id": "cfb6c8867c6dd84c80e74058ee862f05",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/cfb6c8867c6dd84c80e74058ee862f05/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/cfb6c8867c6dd84c80e74058ee862f05/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/cfb6c8867c6dd84c80e74058ee862f05/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/cfb6c8867c6dd84c80e74058ee862f05/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/cfb6c8867c6dd84c80e74058ee862f05/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/cfb6c8867c6dd84c80e74058ee862f05/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/cfb6c8867c6dd84c80e74058ee862f05/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/cfb6c8867c6dd84c80e74058ee862f05/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_car_3",
+      "model_id": "d1f100f660eae4548acb0ff76f4aec7d",
+      "obj_id": "d1f100f660eae4548acb0ff76f4aec7d",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/d1f100f660eae4548acb0ff76f4aec7d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/d1f100f660eae4548acb0ff76f4aec7d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/d1f100f660eae4548acb0ff76f4aec7d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/d1f100f660eae4548acb0ff76f4aec7d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/d1f100f660eae4548acb0ff76f4aec7d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/d1f100f660eae4548acb0ff76f4aec7d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/d1f100f660eae4548acb0ff76f4aec7d/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/d1f100f660eae4548acb0ff76f4aec7d/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_car_4",
+      "model_id": "f9128880a897f77f713566bcaeffe8b1",
+      "obj_id": "f9128880a897f77f713566bcaeffe8b1",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/f9128880a897f77f713566bcaeffe8b1/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/f9128880a897f77f713566bcaeffe8b1/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/f9128880a897f77f713566bcaeffe8b1/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/f9128880a897f77f713566bcaeffe8b1/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/f9128880a897f77f713566bcaeffe8b1/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/f9128880a897f77f713566bcaeffe8b1/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/f9128880a897f77f713566bcaeffe8b1/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/f9128880a897f77f713566bcaeffe8b1/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_car_5",
+      "model_id": "f3b776ad13e88865cfc78902445ccff8",
+      "obj_id": "f3b776ad13e88865cfc78902445ccff8",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/f3b776ad13e88865cfc78902445ccff8/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/f3b776ad13e88865cfc78902445ccff8/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/f3b776ad13e88865cfc78902445ccff8/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/f3b776ad13e88865cfc78902445ccff8/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/f3b776ad13e88865cfc78902445ccff8/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/f3b776ad13e88865cfc78902445ccff8/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/f3b776ad13e88865cfc78902445ccff8/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/f3b776ad13e88865cfc78902445ccff8/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_car_6",
+      "model_id": "fc985e482144ecc8c881a336952b3d24",
+      "obj_id": "fc985e482144ecc8c881a336952b3d24",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/fc985e482144ecc8c881a336952b3d24/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/fc985e482144ecc8c881a336952b3d24/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/fc985e482144ecc8c881a336952b3d24/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/fc985e482144ecc8c881a336952b3d24/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/fc985e482144ecc8c881a336952b3d24/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/fc985e482144ecc8c881a336952b3d24/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/fc985e482144ecc8c881a336952b3d24/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/fc985e482144ecc8c881a336952b3d24/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_car_7",
+      "model_id": "e6ba0b89ea63716dea06004e0c2193ad",
+      "obj_id": "e6ba0b89ea63716dea06004e0c2193ad",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/e6ba0b89ea63716dea06004e0c2193ad/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/e6ba0b89ea63716dea06004e0c2193ad/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/e6ba0b89ea63716dea06004e0c2193ad/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/e6ba0b89ea63716dea06004e0c2193ad/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/e6ba0b89ea63716dea06004e0c2193ad/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/e6ba0b89ea63716dea06004e0c2193ad/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/e6ba0b89ea63716dea06004e0c2193ad/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/e6ba0b89ea63716dea06004e0c2193ad/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_car_8",
+      "model_id": "d691906c87bb2850a9733fa2ac6b95bc",
+      "obj_id": "d691906c87bb2850a9733fa2ac6b95bc",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/d691906c87bb2850a9733fa2ac6b95bc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/d691906c87bb2850a9733fa2ac6b95bc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/d691906c87bb2850a9733fa2ac6b95bc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/d691906c87bb2850a9733fa2ac6b95bc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/d691906c87bb2850a9733fa2ac6b95bc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/d691906c87bb2850a9733fa2ac6b95bc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/d691906c87bb2850a9733fa2ac6b95bc/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/d691906c87bb2850a9733fa2ac6b95bc/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_car_9",
+      "model_id": "ea3561150f4f2790253c03b7df20edd5",
+      "obj_id": "ea3561150f4f2790253c03b7df20edd5",
+      "category": "car",
+      "synset": "02958343",
+      "image": "data/evolve/shapenet/02958343/ea3561150f4f2790253c03b7df20edd5/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/02958343/ea3561150f4f2790253c03b7df20edd5/img_choy2016/000.jpg",
+        "data/evolve/shapenet/02958343/ea3561150f4f2790253c03b7df20edd5/img_choy2016/001.jpg",
+        "data/evolve/shapenet/02958343/ea3561150f4f2790253c03b7df20edd5/img_choy2016/002.jpg",
+        "data/evolve/shapenet/02958343/ea3561150f4f2790253c03b7df20edd5/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/02958343/ea3561150f4f2790253c03b7df20edd5/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/02958343/ea3561150f4f2790253c03b7df20edd5/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/02958343/ea3561150f4f2790253c03b7df20edd5/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_chair_0",
+      "model_id": "da264a41dd8fdd655357c338ec9641",
+      "obj_id": "da264a41dd8fdd655357c338ec9641",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/da264a41dd8fdd655357c338ec9641/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/da264a41dd8fdd655357c338ec9641/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/da264a41dd8fdd655357c338ec9641/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/da264a41dd8fdd655357c338ec9641/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/da264a41dd8fdd655357c338ec9641/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/da264a41dd8fdd655357c338ec9641/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/da264a41dd8fdd655357c338ec9641/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/da264a41dd8fdd655357c338ec9641/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_chair_1",
+      "model_id": "f51ab8433184dfd2c8687ff9b0b4e4ac",
+      "obj_id": "f51ab8433184dfd2c8687ff9b0b4e4ac",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/f51ab8433184dfd2c8687ff9b0b4e4ac/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/f51ab8433184dfd2c8687ff9b0b4e4ac/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/f51ab8433184dfd2c8687ff9b0b4e4ac/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/f51ab8433184dfd2c8687ff9b0b4e4ac/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/f51ab8433184dfd2c8687ff9b0b4e4ac/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/f51ab8433184dfd2c8687ff9b0b4e4ac/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/f51ab8433184dfd2c8687ff9b0b4e4ac/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/f51ab8433184dfd2c8687ff9b0b4e4ac/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_chair_2",
+      "model_id": "d2b9e98373e96afec8d65ca96e6b18ef",
+      "obj_id": "d2b9e98373e96afec8d65ca96e6b18ef",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/d2b9e98373e96afec8d65ca96e6b18ef/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/d2b9e98373e96afec8d65ca96e6b18ef/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/d2b9e98373e96afec8d65ca96e6b18ef/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/d2b9e98373e96afec8d65ca96e6b18ef/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/d2b9e98373e96afec8d65ca96e6b18ef/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/d2b9e98373e96afec8d65ca96e6b18ef/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/d2b9e98373e96afec8d65ca96e6b18ef/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/d2b9e98373e96afec8d65ca96e6b18ef/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_chair_3",
+      "model_id": "ff5e8226b88c6b95741cdb62023d6a2f",
+      "obj_id": "ff5e8226b88c6b95741cdb62023d6a2f",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/ff5e8226b88c6b95741cdb62023d6a2f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/ff5e8226b88c6b95741cdb62023d6a2f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/ff5e8226b88c6b95741cdb62023d6a2f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/ff5e8226b88c6b95741cdb62023d6a2f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/ff5e8226b88c6b95741cdb62023d6a2f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/ff5e8226b88c6b95741cdb62023d6a2f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/ff5e8226b88c6b95741cdb62023d6a2f/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/ff5e8226b88c6b95741cdb62023d6a2f/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_chair_4",
+      "model_id": "e29fb377ebf475c51b1a00a31bfed97b",
+      "obj_id": "e29fb377ebf475c51b1a00a31bfed97b",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/e29fb377ebf475c51b1a00a31bfed97b/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/e29fb377ebf475c51b1a00a31bfed97b/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/e29fb377ebf475c51b1a00a31bfed97b/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/e29fb377ebf475c51b1a00a31bfed97b/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/e29fb377ebf475c51b1a00a31bfed97b/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/e29fb377ebf475c51b1a00a31bfed97b/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/e29fb377ebf475c51b1a00a31bfed97b/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/e29fb377ebf475c51b1a00a31bfed97b/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_chair_5",
+      "model_id": "ced9c5eee916cce089c398a8a379054a",
+      "obj_id": "ced9c5eee916cce089c398a8a379054a",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/ced9c5eee916cce089c398a8a379054a/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/ced9c5eee916cce089c398a8a379054a/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/ced9c5eee916cce089c398a8a379054a/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/ced9c5eee916cce089c398a8a379054a/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/ced9c5eee916cce089c398a8a379054a/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/ced9c5eee916cce089c398a8a379054a/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/ced9c5eee916cce089c398a8a379054a/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/ced9c5eee916cce089c398a8a379054a/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_chair_6",
+      "model_id": "ea389bc8d94f87ad95db811b45a94857",
+      "obj_id": "ea389bc8d94f87ad95db811b45a94857",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/ea389bc8d94f87ad95db811b45a94857/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/ea389bc8d94f87ad95db811b45a94857/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/ea389bc8d94f87ad95db811b45a94857/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/ea389bc8d94f87ad95db811b45a94857/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/ea389bc8d94f87ad95db811b45a94857/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/ea389bc8d94f87ad95db811b45a94857/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/ea389bc8d94f87ad95db811b45a94857/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/ea389bc8d94f87ad95db811b45a94857/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_chair_7",
+      "model_id": "dfc9e6a84553253ef91663a74ccd2338",
+      "obj_id": "dfc9e6a84553253ef91663a74ccd2338",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/dfc9e6a84553253ef91663a74ccd2338/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/dfc9e6a84553253ef91663a74ccd2338/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/dfc9e6a84553253ef91663a74ccd2338/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/dfc9e6a84553253ef91663a74ccd2338/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/dfc9e6a84553253ef91663a74ccd2338/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/dfc9e6a84553253ef91663a74ccd2338/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/dfc9e6a84553253ef91663a74ccd2338/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/dfc9e6a84553253ef91663a74ccd2338/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_chair_8",
+      "model_id": "d4e974b1d57693ab65ae658fdfdd758d",
+      "obj_id": "d4e974b1d57693ab65ae658fdfdd758d",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/d4e974b1d57693ab65ae658fdfdd758d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/d4e974b1d57693ab65ae658fdfdd758d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/d4e974b1d57693ab65ae658fdfdd758d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/d4e974b1d57693ab65ae658fdfdd758d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/d4e974b1d57693ab65ae658fdfdd758d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/d4e974b1d57693ab65ae658fdfdd758d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/d4e974b1d57693ab65ae658fdfdd758d/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/d4e974b1d57693ab65ae658fdfdd758d/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_chair_9",
+      "model_id": "fca55be264355b1ac30ba10ebbf8ea21",
+      "obj_id": "fca55be264355b1ac30ba10ebbf8ea21",
+      "category": "chair",
+      "synset": "03001627",
+      "image": "data/evolve/shapenet/03001627/fca55be264355b1ac30ba10ebbf8ea21/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03001627/fca55be264355b1ac30ba10ebbf8ea21/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03001627/fca55be264355b1ac30ba10ebbf8ea21/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03001627/fca55be264355b1ac30ba10ebbf8ea21/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03001627/fca55be264355b1ac30ba10ebbf8ea21/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03001627/fca55be264355b1ac30ba10ebbf8ea21/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03001627/fca55be264355b1ac30ba10ebbf8ea21/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03001627/fca55be264355b1ac30ba10ebbf8ea21/points.npz",
+      "order_index": 10
+    },
+    {
+      "key": "sf_display_0",
+      "model_id": "f7a5ed426a6195d97c8d48014e04ccd1",
+      "obj_id": "f7a5ed426a6195d97c8d48014e04ccd1",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/f7a5ed426a6195d97c8d48014e04ccd1/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/f7a5ed426a6195d97c8d48014e04ccd1/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/f7a5ed426a6195d97c8d48014e04ccd1/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/f7a5ed426a6195d97c8d48014e04ccd1/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/f7a5ed426a6195d97c8d48014e04ccd1/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/f7a5ed426a6195d97c8d48014e04ccd1/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/f7a5ed426a6195d97c8d48014e04ccd1/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/f7a5ed426a6195d97c8d48014e04ccd1/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_display_1",
+      "model_id": "ed9d09a17e472e0acc9692a1d1e7dea",
+      "obj_id": "ed9d09a17e472e0acc9692a1d1e7dea",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/ed9d09a17e472e0acc9692a1d1e7dea/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/ed9d09a17e472e0acc9692a1d1e7dea/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/ed9d09a17e472e0acc9692a1d1e7dea/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/ed9d09a17e472e0acc9692a1d1e7dea/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/ed9d09a17e472e0acc9692a1d1e7dea/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/ed9d09a17e472e0acc9692a1d1e7dea/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/ed9d09a17e472e0acc9692a1d1e7dea/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/ed9d09a17e472e0acc9692a1d1e7dea/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_display_2",
+      "model_id": "f84f47c7ffe0e49e44175b4dddf5be08",
+      "obj_id": "f84f47c7ffe0e49e44175b4dddf5be08",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/f84f47c7ffe0e49e44175b4dddf5be08/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/f84f47c7ffe0e49e44175b4dddf5be08/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/f84f47c7ffe0e49e44175b4dddf5be08/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/f84f47c7ffe0e49e44175b4dddf5be08/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/f84f47c7ffe0e49e44175b4dddf5be08/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/f84f47c7ffe0e49e44175b4dddf5be08/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/f84f47c7ffe0e49e44175b4dddf5be08/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/f84f47c7ffe0e49e44175b4dddf5be08/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_display_3",
+      "model_id": "decec5d8e1f9f54e1a5295d0078b5d60",
+      "obj_id": "decec5d8e1f9f54e1a5295d0078b5d60",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/decec5d8e1f9f54e1a5295d0078b5d60/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/decec5d8e1f9f54e1a5295d0078b5d60/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/decec5d8e1f9f54e1a5295d0078b5d60/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/decec5d8e1f9f54e1a5295d0078b5d60/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/decec5d8e1f9f54e1a5295d0078b5d60/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/decec5d8e1f9f54e1a5295d0078b5d60/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/decec5d8e1f9f54e1a5295d0078b5d60/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/decec5d8e1f9f54e1a5295d0078b5d60/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_display_4",
+      "model_id": "ed7d00e977de27e2bdfd4afbfb3ee4a",
+      "obj_id": "ed7d00e977de27e2bdfd4afbfb3ee4a",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/ed7d00e977de27e2bdfd4afbfb3ee4a/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/ed7d00e977de27e2bdfd4afbfb3ee4a/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/ed7d00e977de27e2bdfd4afbfb3ee4a/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/ed7d00e977de27e2bdfd4afbfb3ee4a/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/ed7d00e977de27e2bdfd4afbfb3ee4a/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/ed7d00e977de27e2bdfd4afbfb3ee4a/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/ed7d00e977de27e2bdfd4afbfb3ee4a/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/ed7d00e977de27e2bdfd4afbfb3ee4a/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_display_5",
+      "model_id": "f0482a9b7084c6f8c83b51ded97d6038",
+      "obj_id": "f0482a9b7084c6f8c83b51ded97d6038",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/f0482a9b7084c6f8c83b51ded97d6038/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/f0482a9b7084c6f8c83b51ded97d6038/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/f0482a9b7084c6f8c83b51ded97d6038/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/f0482a9b7084c6f8c83b51ded97d6038/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/f0482a9b7084c6f8c83b51ded97d6038/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/f0482a9b7084c6f8c83b51ded97d6038/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/f0482a9b7084c6f8c83b51ded97d6038/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/f0482a9b7084c6f8c83b51ded97d6038/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_display_6",
+      "model_id": "eb2b450565c77e3efc7ff8f848d1c6c9",
+      "obj_id": "eb2b450565c77e3efc7ff8f848d1c6c9",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/eb2b450565c77e3efc7ff8f848d1c6c9/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/eb2b450565c77e3efc7ff8f848d1c6c9/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/eb2b450565c77e3efc7ff8f848d1c6c9/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/eb2b450565c77e3efc7ff8f848d1c6c9/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/eb2b450565c77e3efc7ff8f848d1c6c9/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/eb2b450565c77e3efc7ff8f848d1c6c9/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/eb2b450565c77e3efc7ff8f848d1c6c9/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/eb2b450565c77e3efc7ff8f848d1c6c9/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_display_7",
+      "model_id": "d9bc4b2da5df08b7eedaa5970dd41792",
+      "obj_id": "d9bc4b2da5df08b7eedaa5970dd41792",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/d9bc4b2da5df08b7eedaa5970dd41792/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/d9bc4b2da5df08b7eedaa5970dd41792/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/d9bc4b2da5df08b7eedaa5970dd41792/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/d9bc4b2da5df08b7eedaa5970dd41792/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/d9bc4b2da5df08b7eedaa5970dd41792/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/d9bc4b2da5df08b7eedaa5970dd41792/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/d9bc4b2da5df08b7eedaa5970dd41792/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/d9bc4b2da5df08b7eedaa5970dd41792/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_display_8",
+      "model_id": "e5e5018fe96e414528d0f4c81cc1f1d8",
+      "obj_id": "e5e5018fe96e414528d0f4c81cc1f1d8",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/e5e5018fe96e414528d0f4c81cc1f1d8/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/e5e5018fe96e414528d0f4c81cc1f1d8/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/e5e5018fe96e414528d0f4c81cc1f1d8/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/e5e5018fe96e414528d0f4c81cc1f1d8/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/e5e5018fe96e414528d0f4c81cc1f1d8/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/e5e5018fe96e414528d0f4c81cc1f1d8/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/e5e5018fe96e414528d0f4c81cc1f1d8/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/e5e5018fe96e414528d0f4c81cc1f1d8/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_display_9",
+      "model_id": "d854bf9f589e5a6e69a98c3ec2f88e7d",
+      "obj_id": "d854bf9f589e5a6e69a98c3ec2f88e7d",
+      "category": "display",
+      "synset": "03211117",
+      "image": "data/evolve/shapenet/03211117/d854bf9f589e5a6e69a98c3ec2f88e7d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03211117/d854bf9f589e5a6e69a98c3ec2f88e7d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03211117/d854bf9f589e5a6e69a98c3ec2f88e7d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03211117/d854bf9f589e5a6e69a98c3ec2f88e7d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03211117/d854bf9f589e5a6e69a98c3ec2f88e7d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03211117/d854bf9f589e5a6e69a98c3ec2f88e7d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03211117/d854bf9f589e5a6e69a98c3ec2f88e7d/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03211117/d854bf9f589e5a6e69a98c3ec2f88e7d/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_lamp_0",
+      "model_id": "d5400264679eac33ef3a2c64cef919d0",
+      "obj_id": "d5400264679eac33ef3a2c64cef919d0",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/d5400264679eac33ef3a2c64cef919d0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/d5400264679eac33ef3a2c64cef919d0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/d5400264679eac33ef3a2c64cef919d0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/d5400264679eac33ef3a2c64cef919d0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/d5400264679eac33ef3a2c64cef919d0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/d5400264679eac33ef3a2c64cef919d0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/d5400264679eac33ef3a2c64cef919d0/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/d5400264679eac33ef3a2c64cef919d0/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_lamp_1",
+      "model_id": "d456beea1501f278f70220cd6be776f7",
+      "obj_id": "d456beea1501f278f70220cd6be776f7",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/d456beea1501f278f70220cd6be776f7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/d456beea1501f278f70220cd6be776f7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/d456beea1501f278f70220cd6be776f7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/d456beea1501f278f70220cd6be776f7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/d456beea1501f278f70220cd6be776f7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/d456beea1501f278f70220cd6be776f7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/d456beea1501f278f70220cd6be776f7/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/d456beea1501f278f70220cd6be776f7/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_lamp_2",
+      "model_id": "d21f149ace9ed2ffa3714990138052c2",
+      "obj_id": "d21f149ace9ed2ffa3714990138052c2",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/d21f149ace9ed2ffa3714990138052c2/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/d21f149ace9ed2ffa3714990138052c2/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/d21f149ace9ed2ffa3714990138052c2/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/d21f149ace9ed2ffa3714990138052c2/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/d21f149ace9ed2ffa3714990138052c2/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/d21f149ace9ed2ffa3714990138052c2/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/d21f149ace9ed2ffa3714990138052c2/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/d21f149ace9ed2ffa3714990138052c2/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_lamp_3",
+      "model_id": "eecf97919cea666e67903707764646db",
+      "obj_id": "eecf97919cea666e67903707764646db",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/eecf97919cea666e67903707764646db/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/eecf97919cea666e67903707764646db/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/eecf97919cea666e67903707764646db/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/eecf97919cea666e67903707764646db/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/eecf97919cea666e67903707764646db/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/eecf97919cea666e67903707764646db/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/eecf97919cea666e67903707764646db/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/eecf97919cea666e67903707764646db/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_lamp_4",
+      "model_id": "e88e3d0c851a00fe6764a784715fb668",
+      "obj_id": "e88e3d0c851a00fe6764a784715fb668",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/e88e3d0c851a00fe6764a784715fb668/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/e88e3d0c851a00fe6764a784715fb668/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/e88e3d0c851a00fe6764a784715fb668/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/e88e3d0c851a00fe6764a784715fb668/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/e88e3d0c851a00fe6764a784715fb668/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/e88e3d0c851a00fe6764a784715fb668/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/e88e3d0c851a00fe6764a784715fb668/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/e88e3d0c851a00fe6764a784715fb668/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_lamp_5",
+      "model_id": "f092117adb1e9254d1cbf3e52b9b6237",
+      "obj_id": "f092117adb1e9254d1cbf3e52b9b6237",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/f092117adb1e9254d1cbf3e52b9b6237/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/f092117adb1e9254d1cbf3e52b9b6237/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/f092117adb1e9254d1cbf3e52b9b6237/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/f092117adb1e9254d1cbf3e52b9b6237/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/f092117adb1e9254d1cbf3e52b9b6237/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/f092117adb1e9254d1cbf3e52b9b6237/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/f092117adb1e9254d1cbf3e52b9b6237/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/f092117adb1e9254d1cbf3e52b9b6237/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_lamp_6",
+      "model_id": "ffc2479f27a1013afcec439ba0368db0",
+      "obj_id": "ffc2479f27a1013afcec439ba0368db0",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/ffc2479f27a1013afcec439ba0368db0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/ffc2479f27a1013afcec439ba0368db0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/ffc2479f27a1013afcec439ba0368db0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/ffc2479f27a1013afcec439ba0368db0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/ffc2479f27a1013afcec439ba0368db0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/ffc2479f27a1013afcec439ba0368db0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/ffc2479f27a1013afcec439ba0368db0/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/ffc2479f27a1013afcec439ba0368db0/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_lamp_7",
+      "model_id": "e8006513d5f46d79e738f481f8560d58",
+      "obj_id": "e8006513d5f46d79e738f481f8560d58",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/e8006513d5f46d79e738f481f8560d58/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/e8006513d5f46d79e738f481f8560d58/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/e8006513d5f46d79e738f481f8560d58/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/e8006513d5f46d79e738f481f8560d58/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/e8006513d5f46d79e738f481f8560d58/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/e8006513d5f46d79e738f481f8560d58/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/e8006513d5f46d79e738f481f8560d58/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/e8006513d5f46d79e738f481f8560d58/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_lamp_8",
+      "model_id": "e8568e17d0fc6418e6543556f230fe9c",
+      "obj_id": "e8568e17d0fc6418e6543556f230fe9c",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/e8568e17d0fc6418e6543556f230fe9c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/e8568e17d0fc6418e6543556f230fe9c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/e8568e17d0fc6418e6543556f230fe9c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/e8568e17d0fc6418e6543556f230fe9c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/e8568e17d0fc6418e6543556f230fe9c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/e8568e17d0fc6418e6543556f230fe9c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/e8568e17d0fc6418e6543556f230fe9c/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/e8568e17d0fc6418e6543556f230fe9c/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_lamp_9",
+      "model_id": "f01cf64f05572ac4b509f4ddcfa8ca1",
+      "obj_id": "f01cf64f05572ac4b509f4ddcfa8ca1",
+      "category": "lamp",
+      "synset": "03636649",
+      "image": "data/evolve/shapenet/03636649/f01cf64f05572ac4b509f4ddcfa8ca1/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03636649/f01cf64f05572ac4b509f4ddcfa8ca1/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03636649/f01cf64f05572ac4b509f4ddcfa8ca1/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03636649/f01cf64f05572ac4b509f4ddcfa8ca1/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03636649/f01cf64f05572ac4b509f4ddcfa8ca1/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03636649/f01cf64f05572ac4b509f4ddcfa8ca1/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03636649/f01cf64f05572ac4b509f4ddcfa8ca1/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03636649/f01cf64f05572ac4b509f4ddcfa8ca1/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_loudspeaker_0",
+      "model_id": "ea944f309ec70895c9fff209a296912",
+      "obj_id": "ea944f309ec70895c9fff209a296912",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/ea944f309ec70895c9fff209a296912/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/ea944f309ec70895c9fff209a296912/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/ea944f309ec70895c9fff209a296912/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/ea944f309ec70895c9fff209a296912/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/ea944f309ec70895c9fff209a296912/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/ea944f309ec70895c9fff209a296912/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/ea944f309ec70895c9fff209a296912/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/ea944f309ec70895c9fff209a296912/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_loudspeaker_1",
+      "model_id": "f6954ca2e4c2b03c67b2ae8c967fcba0",
+      "obj_id": "f6954ca2e4c2b03c67b2ae8c967fcba0",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/f6954ca2e4c2b03c67b2ae8c967fcba0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/f6954ca2e4c2b03c67b2ae8c967fcba0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/f6954ca2e4c2b03c67b2ae8c967fcba0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/f6954ca2e4c2b03c67b2ae8c967fcba0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/f6954ca2e4c2b03c67b2ae8c967fcba0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/f6954ca2e4c2b03c67b2ae8c967fcba0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/f6954ca2e4c2b03c67b2ae8c967fcba0/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/f6954ca2e4c2b03c67b2ae8c967fcba0/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_loudspeaker_2",
+      "model_id": "e34b3e11083387b9c9d5b08933b9e0c1",
+      "obj_id": "e34b3e11083387b9c9d5b08933b9e0c1",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/e34b3e11083387b9c9d5b08933b9e0c1/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/e34b3e11083387b9c9d5b08933b9e0c1/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/e34b3e11083387b9c9d5b08933b9e0c1/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/e34b3e11083387b9c9d5b08933b9e0c1/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/e34b3e11083387b9c9d5b08933b9e0c1/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/e34b3e11083387b9c9d5b08933b9e0c1/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/e34b3e11083387b9c9d5b08933b9e0c1/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/e34b3e11083387b9c9d5b08933b9e0c1/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_loudspeaker_3",
+      "model_id": "fbcef568b50216e3e180a1a604561d3b",
+      "obj_id": "fbcef568b50216e3e180a1a604561d3b",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/fbcef568b50216e3e180a1a604561d3b/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/fbcef568b50216e3e180a1a604561d3b/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/fbcef568b50216e3e180a1a604561d3b/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/fbcef568b50216e3e180a1a604561d3b/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/fbcef568b50216e3e180a1a604561d3b/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/fbcef568b50216e3e180a1a604561d3b/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/fbcef568b50216e3e180a1a604561d3b/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/fbcef568b50216e3e180a1a604561d3b/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_loudspeaker_4",
+      "model_id": "f150315ffddd85353ad55e05c29c23ee",
+      "obj_id": "f150315ffddd85353ad55e05c29c23ee",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/f150315ffddd85353ad55e05c29c23ee/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/f150315ffddd85353ad55e05c29c23ee/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/f150315ffddd85353ad55e05c29c23ee/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/f150315ffddd85353ad55e05c29c23ee/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/f150315ffddd85353ad55e05c29c23ee/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/f150315ffddd85353ad55e05c29c23ee/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/f150315ffddd85353ad55e05c29c23ee/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/f150315ffddd85353ad55e05c29c23ee/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_loudspeaker_5",
+      "model_id": "fb60dd3c36439d836d74ed7e4da4b6ec",
+      "obj_id": "fb60dd3c36439d836d74ed7e4da4b6ec",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/fb60dd3c36439d836d74ed7e4da4b6ec/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/fb60dd3c36439d836d74ed7e4da4b6ec/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/fb60dd3c36439d836d74ed7e4da4b6ec/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/fb60dd3c36439d836d74ed7e4da4b6ec/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/fb60dd3c36439d836d74ed7e4da4b6ec/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/fb60dd3c36439d836d74ed7e4da4b6ec/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/fb60dd3c36439d836d74ed7e4da4b6ec/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/fb60dd3c36439d836d74ed7e4da4b6ec/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_loudspeaker_6",
+      "model_id": "cc01f463f825ee9024fa1bc380696e03",
+      "obj_id": "cc01f463f825ee9024fa1bc380696e03",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/cc01f463f825ee9024fa1bc380696e03/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/cc01f463f825ee9024fa1bc380696e03/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/cc01f463f825ee9024fa1bc380696e03/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/cc01f463f825ee9024fa1bc380696e03/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/cc01f463f825ee9024fa1bc380696e03/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/cc01f463f825ee9024fa1bc380696e03/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/cc01f463f825ee9024fa1bc380696e03/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/cc01f463f825ee9024fa1bc380696e03/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_loudspeaker_7",
+      "model_id": "f452418d7be7e78eeb752889d5199f9f",
+      "obj_id": "f452418d7be7e78eeb752889d5199f9f",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/f452418d7be7e78eeb752889d5199f9f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/f452418d7be7e78eeb752889d5199f9f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/f452418d7be7e78eeb752889d5199f9f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/f452418d7be7e78eeb752889d5199f9f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/f452418d7be7e78eeb752889d5199f9f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/f452418d7be7e78eeb752889d5199f9f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/f452418d7be7e78eeb752889d5199f9f/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/f452418d7be7e78eeb752889d5199f9f/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_loudspeaker_8",
+      "model_id": "ea4215e0c4455737dd3b7710c385b572",
+      "obj_id": "ea4215e0c4455737dd3b7710c385b572",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/ea4215e0c4455737dd3b7710c385b572/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/ea4215e0c4455737dd3b7710c385b572/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/ea4215e0c4455737dd3b7710c385b572/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/ea4215e0c4455737dd3b7710c385b572/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/ea4215e0c4455737dd3b7710c385b572/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/ea4215e0c4455737dd3b7710c385b572/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/ea4215e0c4455737dd3b7710c385b572/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/ea4215e0c4455737dd3b7710c385b572/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_loudspeaker_9",
+      "model_id": "fa98563736440326ce1db673cf70420f",
+      "obj_id": "fa98563736440326ce1db673cf70420f",
+      "category": "loudspeaker",
+      "synset": "03691459",
+      "image": "data/evolve/shapenet/03691459/fa98563736440326ce1db673cf70420f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/03691459/fa98563736440326ce1db673cf70420f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/03691459/fa98563736440326ce1db673cf70420f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/03691459/fa98563736440326ce1db673cf70420f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/03691459/fa98563736440326ce1db673cf70420f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/03691459/fa98563736440326ce1db673cf70420f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/03691459/fa98563736440326ce1db673cf70420f/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/03691459/fa98563736440326ce1db673cf70420f/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_rifle_0",
+      "model_id": "cced6c0c2bd60368b0f24bb611f821a8",
+      "obj_id": "cced6c0c2bd60368b0f24bb611f821a8",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/cced6c0c2bd60368b0f24bb611f821a8/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/cced6c0c2bd60368b0f24bb611f821a8/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/cced6c0c2bd60368b0f24bb611f821a8/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/cced6c0c2bd60368b0f24bb611f821a8/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/cced6c0c2bd60368b0f24bb611f821a8/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/cced6c0c2bd60368b0f24bb611f821a8/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/cced6c0c2bd60368b0f24bb611f821a8/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/cced6c0c2bd60368b0f24bb611f821a8/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_rifle_1",
+      "model_id": "d03854e6d6c6eaa19be81fcc2b07ba08",
+      "obj_id": "d03854e6d6c6eaa19be81fcc2b07ba08",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/d03854e6d6c6eaa19be81fcc2b07ba08/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/d03854e6d6c6eaa19be81fcc2b07ba08/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/d03854e6d6c6eaa19be81fcc2b07ba08/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/d03854e6d6c6eaa19be81fcc2b07ba08/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/d03854e6d6c6eaa19be81fcc2b07ba08/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/d03854e6d6c6eaa19be81fcc2b07ba08/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/d03854e6d6c6eaa19be81fcc2b07ba08/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/d03854e6d6c6eaa19be81fcc2b07ba08/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_rifle_2",
+      "model_id": "e0513d1ceaac23ad341b8a806253912c",
+      "obj_id": "e0513d1ceaac23ad341b8a806253912c",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/e0513d1ceaac23ad341b8a806253912c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/e0513d1ceaac23ad341b8a806253912c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/e0513d1ceaac23ad341b8a806253912c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/e0513d1ceaac23ad341b8a806253912c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/e0513d1ceaac23ad341b8a806253912c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/e0513d1ceaac23ad341b8a806253912c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/e0513d1ceaac23ad341b8a806253912c/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/e0513d1ceaac23ad341b8a806253912c/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_rifle_3",
+      "model_id": "e574eb37ea6ee685e1f2a1daf140ac9f",
+      "obj_id": "e574eb37ea6ee685e1f2a1daf140ac9f",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/e574eb37ea6ee685e1f2a1daf140ac9f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/e574eb37ea6ee685e1f2a1daf140ac9f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/e574eb37ea6ee685e1f2a1daf140ac9f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/e574eb37ea6ee685e1f2a1daf140ac9f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/e574eb37ea6ee685e1f2a1daf140ac9f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/e574eb37ea6ee685e1f2a1daf140ac9f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/e574eb37ea6ee685e1f2a1daf140ac9f/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/e574eb37ea6ee685e1f2a1daf140ac9f/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_rifle_4",
+      "model_id": "f1f0a765def9499c6a2345809e2bb169",
+      "obj_id": "f1f0a765def9499c6a2345809e2bb169",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/f1f0a765def9499c6a2345809e2bb169/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/f1f0a765def9499c6a2345809e2bb169/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/f1f0a765def9499c6a2345809e2bb169/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/f1f0a765def9499c6a2345809e2bb169/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/f1f0a765def9499c6a2345809e2bb169/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/f1f0a765def9499c6a2345809e2bb169/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/f1f0a765def9499c6a2345809e2bb169/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/f1f0a765def9499c6a2345809e2bb169/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_rifle_5",
+      "model_id": "e74ab615b3008320e2bb19fbad3e4596",
+      "obj_id": "e74ab615b3008320e2bb19fbad3e4596",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/e74ab615b3008320e2bb19fbad3e4596/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/e74ab615b3008320e2bb19fbad3e4596/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/e74ab615b3008320e2bb19fbad3e4596/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/e74ab615b3008320e2bb19fbad3e4596/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/e74ab615b3008320e2bb19fbad3e4596/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/e74ab615b3008320e2bb19fbad3e4596/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/e74ab615b3008320e2bb19fbad3e4596/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/e74ab615b3008320e2bb19fbad3e4596/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_rifle_6",
+      "model_id": "e63cd617410ceddfc9ae1c09f478779",
+      "obj_id": "e63cd617410ceddfc9ae1c09f478779",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/e63cd617410ceddfc9ae1c09f478779/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/e63cd617410ceddfc9ae1c09f478779/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/e63cd617410ceddfc9ae1c09f478779/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/e63cd617410ceddfc9ae1c09f478779/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/e63cd617410ceddfc9ae1c09f478779/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/e63cd617410ceddfc9ae1c09f478779/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/e63cd617410ceddfc9ae1c09f478779/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/e63cd617410ceddfc9ae1c09f478779/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_rifle_7",
+      "model_id": "e88c326a1c2a570fe2bb19fbad3e4596",
+      "obj_id": "e88c326a1c2a570fe2bb19fbad3e4596",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/e88c326a1c2a570fe2bb19fbad3e4596/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/e88c326a1c2a570fe2bb19fbad3e4596/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/e88c326a1c2a570fe2bb19fbad3e4596/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/e88c326a1c2a570fe2bb19fbad3e4596/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/e88c326a1c2a570fe2bb19fbad3e4596/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/e88c326a1c2a570fe2bb19fbad3e4596/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/e88c326a1c2a570fe2bb19fbad3e4596/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/e88c326a1c2a570fe2bb19fbad3e4596/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_rifle_8",
+      "model_id": "d0eac7ba7e964d72cc34b900bb2492e",
+      "obj_id": "d0eac7ba7e964d72cc34b900bb2492e",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/d0eac7ba7e964d72cc34b900bb2492e/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/d0eac7ba7e964d72cc34b900bb2492e/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/d0eac7ba7e964d72cc34b900bb2492e/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/d0eac7ba7e964d72cc34b900bb2492e/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/d0eac7ba7e964d72cc34b900bb2492e/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/d0eac7ba7e964d72cc34b900bb2492e/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/d0eac7ba7e964d72cc34b900bb2492e/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/d0eac7ba7e964d72cc34b900bb2492e/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_rifle_9",
+      "model_id": "d16ba2810dd8489cfcace4d823343363",
+      "obj_id": "d16ba2810dd8489cfcace4d823343363",
+      "category": "rifle",
+      "synset": "04090263",
+      "image": "data/evolve/shapenet/04090263/d16ba2810dd8489cfcace4d823343363/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04090263/d16ba2810dd8489cfcace4d823343363/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04090263/d16ba2810dd8489cfcace4d823343363/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04090263/d16ba2810dd8489cfcace4d823343363/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04090263/d16ba2810dd8489cfcace4d823343363/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04090263/d16ba2810dd8489cfcace4d823343363/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04090263/d16ba2810dd8489cfcace4d823343363/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04090263/d16ba2810dd8489cfcace4d823343363/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_sofa_0",
+      "model_id": "d8b0f33dd965d49447558b47f7ba0b0c",
+      "obj_id": "d8b0f33dd965d49447558b47f7ba0b0c",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/d8b0f33dd965d49447558b47f7ba0b0c/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/d8b0f33dd965d49447558b47f7ba0b0c/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/d8b0f33dd965d49447558b47f7ba0b0c/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/d8b0f33dd965d49447558b47f7ba0b0c/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/d8b0f33dd965d49447558b47f7ba0b0c/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/d8b0f33dd965d49447558b47f7ba0b0c/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/d8b0f33dd965d49447558b47f7ba0b0c/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/d8b0f33dd965d49447558b47f7ba0b0c/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_sofa_1",
+      "model_id": "ef6ec9f481a67015ee3907b60a74e8f8",
+      "obj_id": "ef6ec9f481a67015ee3907b60a74e8f8",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/ef6ec9f481a67015ee3907b60a74e8f8/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/ef6ec9f481a67015ee3907b60a74e8f8/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/ef6ec9f481a67015ee3907b60a74e8f8/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/ef6ec9f481a67015ee3907b60a74e8f8/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/ef6ec9f481a67015ee3907b60a74e8f8/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/ef6ec9f481a67015ee3907b60a74e8f8/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/ef6ec9f481a67015ee3907b60a74e8f8/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/ef6ec9f481a67015ee3907b60a74e8f8/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_sofa_2",
+      "model_id": "ead777f4e8c5bc346ad8177a9d42d3c9",
+      "obj_id": "ead777f4e8c5bc346ad8177a9d42d3c9",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/ead777f4e8c5bc346ad8177a9d42d3c9/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/ead777f4e8c5bc346ad8177a9d42d3c9/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/ead777f4e8c5bc346ad8177a9d42d3c9/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/ead777f4e8c5bc346ad8177a9d42d3c9/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/ead777f4e8c5bc346ad8177a9d42d3c9/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/ead777f4e8c5bc346ad8177a9d42d3c9/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/ead777f4e8c5bc346ad8177a9d42d3c9/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/ead777f4e8c5bc346ad8177a9d42d3c9/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_sofa_3",
+      "model_id": "d21b63623023b40a593ebeeedbff73b",
+      "obj_id": "d21b63623023b40a593ebeeedbff73b",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/d21b63623023b40a593ebeeedbff73b/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/d21b63623023b40a593ebeeedbff73b/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/d21b63623023b40a593ebeeedbff73b/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/d21b63623023b40a593ebeeedbff73b/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/d21b63623023b40a593ebeeedbff73b/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/d21b63623023b40a593ebeeedbff73b/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/d21b63623023b40a593ebeeedbff73b/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/d21b63623023b40a593ebeeedbff73b/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_sofa_4",
+      "model_id": "d5a2b159a5fbbc4c510e2ce46c1af6e",
+      "obj_id": "d5a2b159a5fbbc4c510e2ce46c1af6e",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/d5a2b159a5fbbc4c510e2ce46c1af6e/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/d5a2b159a5fbbc4c510e2ce46c1af6e/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/d5a2b159a5fbbc4c510e2ce46c1af6e/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/d5a2b159a5fbbc4c510e2ce46c1af6e/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/d5a2b159a5fbbc4c510e2ce46c1af6e/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/d5a2b159a5fbbc4c510e2ce46c1af6e/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/d5a2b159a5fbbc4c510e2ce46c1af6e/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/d5a2b159a5fbbc4c510e2ce46c1af6e/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_sofa_5",
+      "model_id": "f5ee22abc76f7491cc9651014a82e2b9",
+      "obj_id": "f5ee22abc76f7491cc9651014a82e2b9",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/f5ee22abc76f7491cc9651014a82e2b9/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/f5ee22abc76f7491cc9651014a82e2b9/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/f5ee22abc76f7491cc9651014a82e2b9/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/f5ee22abc76f7491cc9651014a82e2b9/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/f5ee22abc76f7491cc9651014a82e2b9/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/f5ee22abc76f7491cc9651014a82e2b9/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/f5ee22abc76f7491cc9651014a82e2b9/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/f5ee22abc76f7491cc9651014a82e2b9/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_sofa_6",
+      "model_id": "d562328792a3314519fb4103277a6b93",
+      "obj_id": "d562328792a3314519fb4103277a6b93",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/d562328792a3314519fb4103277a6b93/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/d562328792a3314519fb4103277a6b93/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/d562328792a3314519fb4103277a6b93/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/d562328792a3314519fb4103277a6b93/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/d562328792a3314519fb4103277a6b93/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/d562328792a3314519fb4103277a6b93/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/d562328792a3314519fb4103277a6b93/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/d562328792a3314519fb4103277a6b93/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_sofa_7",
+      "model_id": "daf0e2193c5d1096540b442e651b7ad2",
+      "obj_id": "daf0e2193c5d1096540b442e651b7ad2",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/daf0e2193c5d1096540b442e651b7ad2/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/daf0e2193c5d1096540b442e651b7ad2/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/daf0e2193c5d1096540b442e651b7ad2/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/daf0e2193c5d1096540b442e651b7ad2/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/daf0e2193c5d1096540b442e651b7ad2/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/daf0e2193c5d1096540b442e651b7ad2/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/daf0e2193c5d1096540b442e651b7ad2/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/daf0e2193c5d1096540b442e651b7ad2/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_sofa_8",
+      "model_id": "f85f8e6cefe5aaba4b3c42e318f3affc",
+      "obj_id": "f85f8e6cefe5aaba4b3c42e318f3affc",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/f85f8e6cefe5aaba4b3c42e318f3affc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/f85f8e6cefe5aaba4b3c42e318f3affc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/f85f8e6cefe5aaba4b3c42e318f3affc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/f85f8e6cefe5aaba4b3c42e318f3affc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/f85f8e6cefe5aaba4b3c42e318f3affc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/f85f8e6cefe5aaba4b3c42e318f3affc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/f85f8e6cefe5aaba4b3c42e318f3affc/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/f85f8e6cefe5aaba4b3c42e318f3affc/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_sofa_9",
+      "model_id": "efddbcc9852c0584e235eb1ec8984f53",
+      "obj_id": "efddbcc9852c0584e235eb1ec8984f53",
+      "category": "sofa",
+      "synset": "04256520",
+      "image": "data/evolve/shapenet/04256520/efddbcc9852c0584e235eb1ec8984f53/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04256520/efddbcc9852c0584e235eb1ec8984f53/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04256520/efddbcc9852c0584e235eb1ec8984f53/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04256520/efddbcc9852c0584e235eb1ec8984f53/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04256520/efddbcc9852c0584e235eb1ec8984f53/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04256520/efddbcc9852c0584e235eb1ec8984f53/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04256520/efddbcc9852c0584e235eb1ec8984f53/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04256520/efddbcc9852c0584e235eb1ec8984f53/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_table_0",
+      "model_id": "f7ce798a5ea0850c4b3c42e318f3affc",
+      "obj_id": "f7ce798a5ea0850c4b3c42e318f3affc",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/f7ce798a5ea0850c4b3c42e318f3affc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/f7ce798a5ea0850c4b3c42e318f3affc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/f7ce798a5ea0850c4b3c42e318f3affc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/f7ce798a5ea0850c4b3c42e318f3affc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/f7ce798a5ea0850c4b3c42e318f3affc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/f7ce798a5ea0850c4b3c42e318f3affc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/f7ce798a5ea0850c4b3c42e318f3affc/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/f7ce798a5ea0850c4b3c42e318f3affc/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_table_1",
+      "model_id": "e731ffc67b03d0555f46d55537192b6",
+      "obj_id": "e731ffc67b03d0555f46d55537192b6",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/e731ffc67b03d0555f46d55537192b6/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/e731ffc67b03d0555f46d55537192b6/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/e731ffc67b03d0555f46d55537192b6/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/e731ffc67b03d0555f46d55537192b6/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/e731ffc67b03d0555f46d55537192b6/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/e731ffc67b03d0555f46d55537192b6/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/e731ffc67b03d0555f46d55537192b6/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/e731ffc67b03d0555f46d55537192b6/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_table_2",
+      "model_id": "d7576f0e6f9acba7d261e17fa0c462a7",
+      "obj_id": "d7576f0e6f9acba7d261e17fa0c462a7",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/d7576f0e6f9acba7d261e17fa0c462a7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/d7576f0e6f9acba7d261e17fa0c462a7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/d7576f0e6f9acba7d261e17fa0c462a7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/d7576f0e6f9acba7d261e17fa0c462a7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/d7576f0e6f9acba7d261e17fa0c462a7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/d7576f0e6f9acba7d261e17fa0c462a7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/d7576f0e6f9acba7d261e17fa0c462a7/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/d7576f0e6f9acba7d261e17fa0c462a7/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_table_3",
+      "model_id": "ec8a05151bdfd44779368d1198f406e7",
+      "obj_id": "ec8a05151bdfd44779368d1198f406e7",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/ec8a05151bdfd44779368d1198f406e7/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/ec8a05151bdfd44779368d1198f406e7/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/ec8a05151bdfd44779368d1198f406e7/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/ec8a05151bdfd44779368d1198f406e7/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/ec8a05151bdfd44779368d1198f406e7/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/ec8a05151bdfd44779368d1198f406e7/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/ec8a05151bdfd44779368d1198f406e7/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/ec8a05151bdfd44779368d1198f406e7/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_table_4",
+      "model_id": "e809af47a0255110855931d119219022",
+      "obj_id": "e809af47a0255110855931d119219022",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/e809af47a0255110855931d119219022/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/e809af47a0255110855931d119219022/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/e809af47a0255110855931d119219022/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/e809af47a0255110855931d119219022/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/e809af47a0255110855931d119219022/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/e809af47a0255110855931d119219022/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/e809af47a0255110855931d119219022/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/e809af47a0255110855931d119219022/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_table_5",
+      "model_id": "f3fd419f725aa894ba5342d638d0c267",
+      "obj_id": "f3fd419f725aa894ba5342d638d0c267",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/f3fd419f725aa894ba5342d638d0c267/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/f3fd419f725aa894ba5342d638d0c267/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/f3fd419f725aa894ba5342d638d0c267/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/f3fd419f725aa894ba5342d638d0c267/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/f3fd419f725aa894ba5342d638d0c267/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/f3fd419f725aa894ba5342d638d0c267/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/f3fd419f725aa894ba5342d638d0c267/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/f3fd419f725aa894ba5342d638d0c267/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_table_6",
+      "model_id": "debd11754f993031eef3a45c2f31a227",
+      "obj_id": "debd11754f993031eef3a45c2f31a227",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/debd11754f993031eef3a45c2f31a227/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/debd11754f993031eef3a45c2f31a227/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/debd11754f993031eef3a45c2f31a227/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/debd11754f993031eef3a45c2f31a227/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/debd11754f993031eef3a45c2f31a227/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/debd11754f993031eef3a45c2f31a227/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/debd11754f993031eef3a45c2f31a227/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/debd11754f993031eef3a45c2f31a227/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_table_7",
+      "model_id": "dd197fdad7f339cbe8b31d97326b3fa0",
+      "obj_id": "dd197fdad7f339cbe8b31d97326b3fa0",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/dd197fdad7f339cbe8b31d97326b3fa0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/dd197fdad7f339cbe8b31d97326b3fa0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/dd197fdad7f339cbe8b31d97326b3fa0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/dd197fdad7f339cbe8b31d97326b3fa0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/dd197fdad7f339cbe8b31d97326b3fa0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/dd197fdad7f339cbe8b31d97326b3fa0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/dd197fdad7f339cbe8b31d97326b3fa0/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/dd197fdad7f339cbe8b31d97326b3fa0/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_table_8",
+      "model_id": "ec7795f1efb90af9f37db3b69001ec04",
+      "obj_id": "ec7795f1efb90af9f37db3b69001ec04",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/ec7795f1efb90af9f37db3b69001ec04/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/ec7795f1efb90af9f37db3b69001ec04/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/ec7795f1efb90af9f37db3b69001ec04/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/ec7795f1efb90af9f37db3b69001ec04/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/ec7795f1efb90af9f37db3b69001ec04/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/ec7795f1efb90af9f37db3b69001ec04/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/ec7795f1efb90af9f37db3b69001ec04/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/ec7795f1efb90af9f37db3b69001ec04/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_table_9",
+      "model_id": "e4c8211dafa5b903febad4f49b26ec52",
+      "obj_id": "e4c8211dafa5b903febad4f49b26ec52",
+      "category": "table",
+      "synset": "04379243",
+      "image": "data/evolve/shapenet/04379243/e4c8211dafa5b903febad4f49b26ec52/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04379243/e4c8211dafa5b903febad4f49b26ec52/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04379243/e4c8211dafa5b903febad4f49b26ec52/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04379243/e4c8211dafa5b903febad4f49b26ec52/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04379243/e4c8211dafa5b903febad4f49b26ec52/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04379243/e4c8211dafa5b903febad4f49b26ec52/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04379243/e4c8211dafa5b903febad4f49b26ec52/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04379243/e4c8211dafa5b903febad4f49b26ec52/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_telephone_0",
+      "model_id": "fecfbab790d979a25d560b84ad8d9e87",
+      "obj_id": "fecfbab790d979a25d560b84ad8d9e87",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/fecfbab790d979a25d560b84ad8d9e87/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/fecfbab790d979a25d560b84ad8d9e87/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/fecfbab790d979a25d560b84ad8d9e87/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/fecfbab790d979a25d560b84ad8d9e87/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/fecfbab790d979a25d560b84ad8d9e87/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/fecfbab790d979a25d560b84ad8d9e87/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/fecfbab790d979a25d560b84ad8d9e87/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/fecfbab790d979a25d560b84ad8d9e87/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_telephone_1",
+      "model_id": "ed52bccead5926dfa9fe1734a6086750",
+      "obj_id": "ed52bccead5926dfa9fe1734a6086750",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/ed52bccead5926dfa9fe1734a6086750/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/ed52bccead5926dfa9fe1734a6086750/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/ed52bccead5926dfa9fe1734a6086750/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/ed52bccead5926dfa9fe1734a6086750/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/ed52bccead5926dfa9fe1734a6086750/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/ed52bccead5926dfa9fe1734a6086750/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/ed52bccead5926dfa9fe1734a6086750/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/ed52bccead5926dfa9fe1734a6086750/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_telephone_2",
+      "model_id": "f2245c0ff356a85dda10b9c82531bbc2",
+      "obj_id": "f2245c0ff356a85dda10b9c82531bbc2",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/f2245c0ff356a85dda10b9c82531bbc2/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/f2245c0ff356a85dda10b9c82531bbc2/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/f2245c0ff356a85dda10b9c82531bbc2/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/f2245c0ff356a85dda10b9c82531bbc2/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/f2245c0ff356a85dda10b9c82531bbc2/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/f2245c0ff356a85dda10b9c82531bbc2/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/f2245c0ff356a85dda10b9c82531bbc2/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/f2245c0ff356a85dda10b9c82531bbc2/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_telephone_3",
+      "model_id": "d7c350e5d29074c9b4c216fa1de7d5a1",
+      "obj_id": "d7c350e5d29074c9b4c216fa1de7d5a1",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/d7c350e5d29074c9b4c216fa1de7d5a1/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/d7c350e5d29074c9b4c216fa1de7d5a1/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/d7c350e5d29074c9b4c216fa1de7d5a1/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/d7c350e5d29074c9b4c216fa1de7d5a1/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/d7c350e5d29074c9b4c216fa1de7d5a1/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/d7c350e5d29074c9b4c216fa1de7d5a1/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/d7c350e5d29074c9b4c216fa1de7d5a1/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/d7c350e5d29074c9b4c216fa1de7d5a1/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_telephone_4",
+      "model_id": "e0355773a18fc61224d795aabf4bd88",
+      "obj_id": "e0355773a18fc61224d795aabf4bd88",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/e0355773a18fc61224d795aabf4bd88/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/e0355773a18fc61224d795aabf4bd88/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/e0355773a18fc61224d795aabf4bd88/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/e0355773a18fc61224d795aabf4bd88/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/e0355773a18fc61224d795aabf4bd88/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/e0355773a18fc61224d795aabf4bd88/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/e0355773a18fc61224d795aabf4bd88/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/e0355773a18fc61224d795aabf4bd88/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_telephone_5",
+      "model_id": "fca7558e383a8200a1a64f95774cf79d",
+      "obj_id": "fca7558e383a8200a1a64f95774cf79d",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/fca7558e383a8200a1a64f95774cf79d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/fca7558e383a8200a1a64f95774cf79d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/fca7558e383a8200a1a64f95774cf79d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/fca7558e383a8200a1a64f95774cf79d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/fca7558e383a8200a1a64f95774cf79d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/fca7558e383a8200a1a64f95774cf79d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/fca7558e383a8200a1a64f95774cf79d/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/fca7558e383a8200a1a64f95774cf79d/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_telephone_6",
+      "model_id": "ff9e8c139527c8b85f16c469ffeb982e",
+      "obj_id": "ff9e8c139527c8b85f16c469ffeb982e",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/ff9e8c139527c8b85f16c469ffeb982e/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/ff9e8c139527c8b85f16c469ffeb982e/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/ff9e8c139527c8b85f16c469ffeb982e/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/ff9e8c139527c8b85f16c469ffeb982e/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/ff9e8c139527c8b85f16c469ffeb982e/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/ff9e8c139527c8b85f16c469ffeb982e/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/ff9e8c139527c8b85f16c469ffeb982e/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/ff9e8c139527c8b85f16c469ffeb982e/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_telephone_7",
+      "model_id": "e11ff7bea65e8545c3f912172873d52f",
+      "obj_id": "e11ff7bea65e8545c3f912172873d52f",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/e11ff7bea65e8545c3f912172873d52f/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/e11ff7bea65e8545c3f912172873d52f/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/e11ff7bea65e8545c3f912172873d52f/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/e11ff7bea65e8545c3f912172873d52f/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/e11ff7bea65e8545c3f912172873d52f/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/e11ff7bea65e8545c3f912172873d52f/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/e11ff7bea65e8545c3f912172873d52f/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/e11ff7bea65e8545c3f912172873d52f/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_telephone_8",
+      "model_id": "db89fa13b1c3c53afff0e9d5e9e3da5b",
+      "obj_id": "db89fa13b1c3c53afff0e9d5e9e3da5b",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/db89fa13b1c3c53afff0e9d5e9e3da5b/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/db89fa13b1c3c53afff0e9d5e9e3da5b/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/db89fa13b1c3c53afff0e9d5e9e3da5b/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/db89fa13b1c3c53afff0e9d5e9e3da5b/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/db89fa13b1c3c53afff0e9d5e9e3da5b/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/db89fa13b1c3c53afff0e9d5e9e3da5b/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/db89fa13b1c3c53afff0e9d5e9e3da5b/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/db89fa13b1c3c53afff0e9d5e9e3da5b/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_telephone_9",
+      "model_id": "d9d06d2772ecc526c0dc3ed657ab97f0",
+      "obj_id": "d9d06d2772ecc526c0dc3ed657ab97f0",
+      "category": "telephone",
+      "synset": "04401088",
+      "image": "data/evolve/shapenet/04401088/d9d06d2772ecc526c0dc3ed657ab97f0/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04401088/d9d06d2772ecc526c0dc3ed657ab97f0/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04401088/d9d06d2772ecc526c0dc3ed657ab97f0/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04401088/d9d06d2772ecc526c0dc3ed657ab97f0/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04401088/d9d06d2772ecc526c0dc3ed657ab97f0/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04401088/d9d06d2772ecc526c0dc3ed657ab97f0/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04401088/d9d06d2772ecc526c0dc3ed657ab97f0/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04401088/d9d06d2772ecc526c0dc3ed657ab97f0/points.npz",
+      "order_index": 9
+    },
+    {
+      "key": "sf_watercraft_0",
+      "model_id": "cdb70178e2562e7a80ac63732535bbcc",
+      "obj_id": "cdb70178e2562e7a80ac63732535bbcc",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/cdb70178e2562e7a80ac63732535bbcc/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/cdb70178e2562e7a80ac63732535bbcc/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/cdb70178e2562e7a80ac63732535bbcc/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/cdb70178e2562e7a80ac63732535bbcc/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/cdb70178e2562e7a80ac63732535bbcc/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/cdb70178e2562e7a80ac63732535bbcc/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/cdb70178e2562e7a80ac63732535bbcc/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/cdb70178e2562e7a80ac63732535bbcc/points.npz",
+      "order_index": 0
+    },
+    {
+      "key": "sf_watercraft_1",
+      "model_id": "d25531bd6b7b8274ceb0dd441125df3e",
+      "obj_id": "d25531bd6b7b8274ceb0dd441125df3e",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/d25531bd6b7b8274ceb0dd441125df3e/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/d25531bd6b7b8274ceb0dd441125df3e/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/d25531bd6b7b8274ceb0dd441125df3e/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/d25531bd6b7b8274ceb0dd441125df3e/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/d25531bd6b7b8274ceb0dd441125df3e/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/d25531bd6b7b8274ceb0dd441125df3e/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/d25531bd6b7b8274ceb0dd441125df3e/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/d25531bd6b7b8274ceb0dd441125df3e/points.npz",
+      "order_index": 1
+    },
+    {
+      "key": "sf_watercraft_2",
+      "model_id": "dcb390b2e8e5093def84f4e0accfb14e",
+      "obj_id": "dcb390b2e8e5093def84f4e0accfb14e",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/dcb390b2e8e5093def84f4e0accfb14e/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/dcb390b2e8e5093def84f4e0accfb14e/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/dcb390b2e8e5093def84f4e0accfb14e/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/dcb390b2e8e5093def84f4e0accfb14e/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/dcb390b2e8e5093def84f4e0accfb14e/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/dcb390b2e8e5093def84f4e0accfb14e/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/dcb390b2e8e5093def84f4e0accfb14e/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/dcb390b2e8e5093def84f4e0accfb14e/points.npz",
+      "order_index": 2
+    },
+    {
+      "key": "sf_watercraft_3",
+      "model_id": "f6288a9297948fdc67383adf153b22c5",
+      "obj_id": "f6288a9297948fdc67383adf153b22c5",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/f6288a9297948fdc67383adf153b22c5/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/f6288a9297948fdc67383adf153b22c5/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/f6288a9297948fdc67383adf153b22c5/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/f6288a9297948fdc67383adf153b22c5/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/f6288a9297948fdc67383adf153b22c5/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/f6288a9297948fdc67383adf153b22c5/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/f6288a9297948fdc67383adf153b22c5/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/f6288a9297948fdc67383adf153b22c5/points.npz",
+      "order_index": 3
+    },
+    {
+      "key": "sf_watercraft_4",
+      "model_id": "fc252e6ab475cfd6882046e7e9998f89",
+      "obj_id": "fc252e6ab475cfd6882046e7e9998f89",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/fc252e6ab475cfd6882046e7e9998f89/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/fc252e6ab475cfd6882046e7e9998f89/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/fc252e6ab475cfd6882046e7e9998f89/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/fc252e6ab475cfd6882046e7e9998f89/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/fc252e6ab475cfd6882046e7e9998f89/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/fc252e6ab475cfd6882046e7e9998f89/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/fc252e6ab475cfd6882046e7e9998f89/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/fc252e6ab475cfd6882046e7e9998f89/points.npz",
+      "order_index": 4
+    },
+    {
+      "key": "sf_watercraft_5",
+      "model_id": "fc71778c7daf92e49786591d9b03a096",
+      "obj_id": "fc71778c7daf92e49786591d9b03a096",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/fc71778c7daf92e49786591d9b03a096/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/fc71778c7daf92e49786591d9b03a096/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/fc71778c7daf92e49786591d9b03a096/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/fc71778c7daf92e49786591d9b03a096/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/fc71778c7daf92e49786591d9b03a096/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/fc71778c7daf92e49786591d9b03a096/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/fc71778c7daf92e49786591d9b03a096/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/fc71778c7daf92e49786591d9b03a096/points.npz",
+      "order_index": 5
+    },
+    {
+      "key": "sf_watercraft_6",
+      "model_id": "de010f7468ceefc6fcfb3ae2df2f7efd",
+      "obj_id": "de010f7468ceefc6fcfb3ae2df2f7efd",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/de010f7468ceefc6fcfb3ae2df2f7efd/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/de010f7468ceefc6fcfb3ae2df2f7efd/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/de010f7468ceefc6fcfb3ae2df2f7efd/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/de010f7468ceefc6fcfb3ae2df2f7efd/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/de010f7468ceefc6fcfb3ae2df2f7efd/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/de010f7468ceefc6fcfb3ae2df2f7efd/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/de010f7468ceefc6fcfb3ae2df2f7efd/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/de010f7468ceefc6fcfb3ae2df2f7efd/points.npz",
+      "order_index": 6
+    },
+    {
+      "key": "sf_watercraft_7",
+      "model_id": "e6fa4d02d2df5a9b1bb46d2556ba67d",
+      "obj_id": "e6fa4d02d2df5a9b1bb46d2556ba67d",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/e6fa4d02d2df5a9b1bb46d2556ba67d/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/e6fa4d02d2df5a9b1bb46d2556ba67d/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/e6fa4d02d2df5a9b1bb46d2556ba67d/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/e6fa4d02d2df5a9b1bb46d2556ba67d/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/e6fa4d02d2df5a9b1bb46d2556ba67d/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/e6fa4d02d2df5a9b1bb46d2556ba67d/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/e6fa4d02d2df5a9b1bb46d2556ba67d/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/e6fa4d02d2df5a9b1bb46d2556ba67d/points.npz",
+      "order_index": 7
+    },
+    {
+      "key": "sf_watercraft_8",
+      "model_id": "f83474c31e7bb6bc1022decd5ff96217",
+      "obj_id": "f83474c31e7bb6bc1022decd5ff96217",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/f83474c31e7bb6bc1022decd5ff96217/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/f83474c31e7bb6bc1022decd5ff96217/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/f83474c31e7bb6bc1022decd5ff96217/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/f83474c31e7bb6bc1022decd5ff96217/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/f83474c31e7bb6bc1022decd5ff96217/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/f83474c31e7bb6bc1022decd5ff96217/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/f83474c31e7bb6bc1022decd5ff96217/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/f83474c31e7bb6bc1022decd5ff96217/points.npz",
+      "order_index": 8
+    },
+    {
+      "key": "sf_watercraft_9",
+      "model_id": "e9da320a14afc7098031a892cba81629",
+      "obj_id": "e9da320a14afc7098031a892cba81629",
+      "category": "watercraft",
+      "synset": "04530566",
+      "image": "data/evolve/shapenet/04530566/e9da320a14afc7098031a892cba81629/img_choy2016/000.jpg",
+      "views": [
+        "data/evolve/shapenet/04530566/e9da320a14afc7098031a892cba81629/img_choy2016/000.jpg",
+        "data/evolve/shapenet/04530566/e9da320a14afc7098031a892cba81629/img_choy2016/001.jpg",
+        "data/evolve/shapenet/04530566/e9da320a14afc7098031a892cba81629/img_choy2016/002.jpg",
+        "data/evolve/shapenet/04530566/e9da320a14afc7098031a892cba81629/img_choy2016/003.jpg"
+      ],
+      "cameras": "data/evolve/shapenet/04530566/e9da320a14afc7098031a892cba81629/img_choy2016/cameras.npz",
+      "npz": "data/evolve/shapenet/04530566/e9da320a14afc7098031a892cba81629/pointcloud.npz",
+      "split": "test",
+      "occupancy": "data/evolve/shapenet/04530566/e9da320a14afc7098031a892cba81629/points.npz",
+      "order_index": 9
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "note": "Per-question status of the VLM judge. Everything is feedback_only until calibration shows >= 90% accuracy on the teacher's own mistakes.",
+  "questions": {
+    "orientation_consistent": "feedback_only",
+    "missing_parts": "feedback_only",
+    "extra_part_colors": "feedback_only",
+    "material_mismatch_colors": "feedback_only",
+    "on_ground": "feedback_only"
+  },
+  "calibration": {
+    "model": "claude-sonnet-5-5",
+    "samples": 200,
+    "round0": true,
+    "per_question": {
+      "orientation_consistent": {
+        "artificial_n": 30,
+        "artificial_recall": 0.16666666666666666,
+        "natural_errors": 1,
+        "natural_recall": 0.0,
+        "natural_clean": 38,
+        "false_alarm": 0.0,
+        "status": "feedback_only",
+        "why": "only 1 natural errors (< 5)"
+      },
+      "missing_parts": {
+        "artificial_n": 30,
+        "artificial_recall": 0.7333333333333333,
+        "natural_errors": 14,
+        "natural_recall": 0.21428571428571427,
+        "natural_clean": 96,
+        "false_alarm": 0.2604166666666667,
+        "status": "feedback_only",
+        "why": "natural recall or false alarms out of bounds"
+      },
+      "extra_part_colors": {
+        "artificial_n": 0,
+        "artificial_recall": null,
+        "natural_errors": 5,
+        "natural_recall": 0.0,
+        "natural_clean": 90,
+        "false_alarm": 0.1,
+        "status": "feedback_only",
+        "why": "natural recall or false alarms out of bounds"
+      },
+      "material_mismatch_colors": {
+        "artificial_n": 30,
+        "artificial_recall": 0.8333333333333334,
+        "natural_errors": 1,
+        "natural_recall": 0.0,
+        "natural_clean": 19,
+        "false_alarm": 0.0,
+        "artificial_localised": 0.8,
+        "status": "feedback_only",
+        "why": "only 1 natural errors (< 5)"
+      },
+      "on_ground": {
+        "artificial_n": 0,
+        "artificial_recall": null,
+        "natural_errors": 24,
+        "natural_recall": 0.041666666666666664,
+        "natural_clean": 86,
+        "false_alarm": 0.06976744186046512,
+        "status": "feedback_only",
+        "why": "natural recall or false alarms out of bounds"
+      }
+    }
+  }
+}

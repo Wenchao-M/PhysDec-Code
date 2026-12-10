@@ -1,0 +1,812 @@
+[
+ {
+  "obj_id": "10953ef61c72aacccd14781dae25affc",
+  "category": "display",
+  "flipped": false,
+  "tilt_deg": 4.0,
+  "margin": 1.86,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "12ae9aa6900536aaf24f0645d0949356",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 6.0,
+  "margin": 1.254,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "1566915c8a69d58812de5317fe5b354f",
+  "category": "cabinet",
+  "flipped": false,
+  "tilt_deg": 0.8,
+  "margin": 1.038,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "17ba1ba8f935f2bbdb01c957364e77d0",
+  "category": "table",
+  "flipped": true,
+  "tilt_deg": 0.1,
+  "margin": 1.017,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "18371c836b01c024b41d52ced3f83dc3",
+  "category": "display",
+  "flipped": true,
+  "tilt_deg": 0.2,
+  "margin": 1.006,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "188621bbfc7d9477ce27281f3b76d1f5",
+  "category": "car",
+  "flipped": true,
+  "tilt_deg": 1.7,
+  "margin": 1.03,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "1955e341a77661a749684afbca35f3c6",
+  "category": "table",
+  "flipped": false,
+  "tilt_deg": 1.7,
+  "margin": 1.136,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "1a15dff06b073d7282a2d03a8c21b1d6",
+  "category": "car",
+  "flipped": false,
+  "tilt_deg": 0.8,
+  "margin": 1.251,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "1e7c8833d231178fdcddd0cba5e9fbec",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 0.1,
+  "margin": 1.014,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "20e65777d2ce327035ae67400a94a6fe",
+  "category": "table",
+  "flipped": false,
+  "tilt_deg": 0.2,
+  "margin": 1.006,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "24223e3bbba442ffd19c4e0cc3eb15dd",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 3.0,
+  "margin": 1.398,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "25c3964cf7a607b1f51fa0238791f5dc",
+  "category": "cabinet",
+  "flipped": false,
+  "tilt_deg": 178.7,
+  "margin": 1.009,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "28bd3151d50a4d78c59350d819542ec7",
+  "category": "cabinet",
+  "flipped": true,
+  "tilt_deg": 170.6,
+  "margin": 1.173,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "2fcec17ab09a42782a9eb0f146e94477",
+  "category": "car",
+  "flipped": false,
+  "tilt_deg": 0.5,
+  "margin": 1.289,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "308bd35d5f52de4e57b8f616df7adf9a",
+  "category": "lamp",
+  "flipped": true,
+  "tilt_deg": 1.8,
+  "margin": 1.001,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "3167991b1c87967ac59350d819542ec7",
+  "category": "cabinet",
+  "flipped": false,
+  "tilt_deg": 179.4,
+  "margin": 1.056,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "346419b6e2131dda5785f58f071c8c43",
+  "category": "cabinet",
+  "flipped": false,
+  "tilt_deg": 3.5,
+  "margin": 1.124,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "35c611ddda81b9941206ff076758ec85",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 0.9,
+  "margin": 2.927,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "360d4f846b37b7fb5b9049c85f69b9b4",
+  "category": "bench",
+  "flipped": false,
+  "tilt_deg": 6.3,
+  "margin": 3.809,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "3946ab8df54210ef1789afaa92d90146",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 10.3,
+  "margin": 1.258,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "3948782a95f084b92336765b86c93d9",
+  "category": "watercraft",
+  "flipped": false,
+  "tilt_deg": 2.2,
+  "margin": 1.065,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "39db396f57ec698cc59350d819542ec7",
+  "category": "cabinet",
+  "flipped": true,
+  "tilt_deg": 0.5,
+  "margin": 1.0,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "3aee103b0bde9cd7c16bf14ed6ef2f6",
+  "category": "display",
+  "flipped": true,
+  "tilt_deg": 4.5,
+  "margin": 1.086,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "3b15a4be5e248d114cc30865d6337b9c",
+  "category": "lamp",
+  "flipped": true,
+  "tilt_deg": 0.2,
+  "margin": 1.001,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "3e2375ff9e7af8002861ed753d5b88a1",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 1.2,
+  "margin": 3.087,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "4242398ccded25abd3ba76930e17ffc8",
+  "category": "lamp",
+  "flipped": false,
+  "tilt_deg": 1.1,
+  "margin": 0.993,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "441726d957d718a137b2bb75885cfc44",
+  "category": "lamp",
+  "flipped": true,
+  "tilt_deg": 0.1,
+  "margin": 1.002,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "4476577ff4776f5fa3ca88ef9e9610f4",
+  "category": "display",
+  "flipped": true,
+  "tilt_deg": 0.4,
+  "margin": 1.003,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "4539b185db32eb4a533276a8c0b1c862",
+  "category": "cabinet",
+  "flipped": false,
+  "tilt_deg": 1.4,
+  "margin": 1.457,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "47c45ac7187a9674421b433358248213",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 2.4,
+  "margin": 2.026,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "47f477a8b67d28028f1735145fdf5c5c",
+  "category": "cabinet",
+  "flipped": false,
+  "tilt_deg": 5.0,
+  "margin": 1.086,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "481885f3ffe14c40665f42dc26fed092",
+  "category": "bench",
+  "flipped": false,
+  "tilt_deg": 5.7,
+  "margin": 1.599,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "4822076e48b366371f0d59cde6139796",
+  "category": "car",
+  "flipped": true,
+  "tilt_deg": 1.9,
+  "margin": 1.068,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "4bd85ce20325ba7442c20743f866e1a6",
+  "category": "watercraft",
+  "flipped": false,
+  "tilt_deg": 0.1,
+  "margin": 1.011,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "4cabc64d91668d76890992ddacc04113",
+  "category": "table",
+  "flipped": false,
+  "tilt_deg": 0.4,
+  "margin": 1.076,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "522bc10920249e67141c66e2b49d221",
+  "category": "lamp",
+  "flipped": false,
+  "tilt_deg": 6.8,
+  "margin": 5.354,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "555152a8e9cdbbe41afedc87fe387fe",
+  "category": "lamp",
+  "flipped": true,
+  "tilt_deg": 0.1,
+  "margin": 1.005,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "56388e6da162d2b67c3b854f77474018",
+  "category": "car",
+  "flipped": true,
+  "tilt_deg": 1.8,
+  "margin": 1.092,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "568050037ad958625ea33df4b8846880",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 1.1,
+  "margin": 2.264,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "56c8c9cfb9e6b1b9fdef1c01cbd4ae0c",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 0.2,
+  "margin": 2.698,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "57b3fb45b6c484c8cd9052ebaae01826",
+  "category": "watercraft",
+  "flipped": false,
+  "tilt_deg": 6.8,
+  "margin": 1.077,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "5bf10196a11a166466ebaa8e9b491151",
+  "category": "display",
+  "flipped": false,
+  "tilt_deg": 7.6,
+  "margin": 1.403,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "5f06664b4eb0af4c352fc7e973ba7787",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 0.6,
+  "margin": 2.527,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "5ff47fe4724d0c9320768660cf080d12",
+  "category": "cabinet",
+  "flipped": true,
+  "tilt_deg": 170.8,
+  "margin": 1.043,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "60066a5369f1354e631a23fef2ba638b",
+  "category": "car",
+  "flipped": false,
+  "tilt_deg": 2.2,
+  "margin": 1.085,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "60757e398b7d51c5c143e86eb74c3988",
+  "category": "bench",
+  "flipped": false,
+  "tilt_deg": 10.3,
+  "margin": 4.273,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "6512b58401c7ea51ad5067eac75a07f7",
+  "category": "bench",
+  "flipped": false,
+  "tilt_deg": 11.8,
+  "margin": 1.229,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "660cad84e71a5f67a74931688d634d2",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 3.1,
+  "margin": 1.312,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "67017c046fee2900d09b414c3d8c49bc",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 174.8,
+  "margin": 1.327,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "67b312f1ecd5e4a9810b5070d24f8934",
+  "category": "watercraft",
+  "flipped": false,
+  "tilt_deg": 74.4,
+  "margin": 1.168,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "68925483ebc30618698ab31ac670e62f",
+  "category": "watercraft",
+  "flipped": true,
+  "tilt_deg": 5.5,
+  "margin": 1.946,
+  "verdict": true,
+  "why": ""
+ },
+ {
+  "obj_id": "697cb70c54a483f1f80ff10f4838c137",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 2.9,
+  "margin": 2.432,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "698a0a47dd9bba797ddb7abd4c043364",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 0.8,
+  "margin": 2.107,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "6acb045fe11f7a81f771b7c5ceefa9be",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 1.2,
+  "margin": 3.283,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "6adbd040ec2f9fb53f07ca1042ba5dfc",
+  "category": "cabinet",
+  "flipped": true,
+  "tilt_deg": 179.0,
+  "margin": 1.065,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "6f0f6571f173bd90f9883d2fd957d60f",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 6.6,
+  "margin": 1.263,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "700b11e2ea3e941faffa8ecba9b9d6f4",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 2.0,
+  "margin": 1.456,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "71539c627eda703490ad276cd2af3a4",
+  "category": "chair",
+  "flipped": false,
+  "tilt_deg": 5.8,
+  "margin": 1.11,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "722df1da5778d45b1e43523279c7f09f",
+  "category": "display",
+  "flipped": false,
+  "tilt_deg": 5.9,
+  "margin": 1.049,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "7540e6df58bf00ff13eaf3e3f6d466d9",
+  "category": "bench",
+  "flipped": true,
+  "tilt_deg": 67.7,
+  "margin": 2.261,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "75d76c87ee1066ae7ca0c2077c3e38e0",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 1.3,
+  "margin": 1.248,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "7611c8605cb47d74b11647ffa4306609",
+  "category": "car",
+  "flipped": false,
+  "tilt_deg": 1.6,
+  "margin": 1.112,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "791885fd798b1981c1006ed55bc1a3fc",
+  "category": "car",
+  "flipped": false,
+  "tilt_deg": 2.6,
+  "margin": 1.264,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "79803d0a02bbdc93ff790997f2048517",
+  "category": "watercraft",
+  "flipped": false,
+  "tilt_deg": 0.5,
+  "margin": 1.635,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "79bea3f7c72e0aae490ad276cd2af3a4",
+  "category": "sofa",
+  "flipped": false,
+  "tilt_deg": 0.2,
+  "margin": 1.347,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "7b2dcc7c4c879e9116f7ad0d1093bd39",
+  "category": "car",
+  "flipped": false,
+  "tilt_deg": 0.8,
+  "margin": 1.075,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "7ba457477629beb8888d5ca4abf8aff",
+  "category": "watercraft",
+  "flipped": true,
+  "tilt_deg": 179.3,
+  "margin": 1.364,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "7cf500d15ff839e92f35bf9c34b31609",
+  "category": "watercraft",
+  "flipped": false,
+  "tilt_deg": 178.8,
+  "margin": 1.229,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "7f71383698c24d4f43dbb6421d614c0d",
+  "category": "table",
+  "flipped": false,
+  "tilt_deg": 0.1,
+  "margin": 1.113,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "7fbb5bb76b0058be972398ea2df8e7c2",
+  "category": "display",
+  "flipped": false,
+  "tilt_deg": 1.8,
+  "margin": 1.294,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "813b3e438a8fcb189d9f3b4d1ec94c69",
+  "category": "display",
+  "flipped": false,
+  "tilt_deg": 178.7,
+  "margin": 1.024,
+  "verdict": null,
+  "why": "alignment tipped the object over"
+ },
+ {
+  "obj_id": "81a7b820899ccbf15ddefb7321dceac0",
+  "category": "watercraft",
+  "flipped": false,
+  "tilt_deg": 1.4,
+  "margin": 1.284,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "8261f96cc33ddb264a7f20ad39e7a642",
+  "category": "lamp",
+  "flipped": false,
+  "tilt_deg": 0.1,
+  "margin": 1.0,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "87f68a979aece6f71f29de30ec1bf6a3",
+  "category": "watercraft",
+  "flipped": false,
+  "tilt_deg": 1.3,
+  "margin": 1.049,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "89cc879f005dcf50f1f50f6a678fb494",
+  "category": "table",
+  "flipped": false,
+  "tilt_deg": 3.6,
+  "margin": 1.249,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "89ed63af13b79f3ef42a90fe4baf4591",
+  "category": "lamp",
+  "flipped": true,
+  "tilt_deg": 0.7,
+  "margin": 1.002,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "8b7ee8229a579ee135836c728d324152",
+  "category": "lamp",
+  "flipped": false,
+  "tilt_deg": 2.6,
+  "margin": 0.999,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "8d35df98a26e8317a193550461f84122",
+  "category": "table",
+  "flipped": true,
+  "tilt_deg": 1.8,
+  "margin": 1.01,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "8d608e1a1a1f34adf4b6538438a0b930",
+  "category": "table",
+  "flipped": true,
+  "tilt_deg": 0.2,
+  "margin": 1.015,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "961d59d3ba6c7e1bf174129a51bed83",
+  "category": "bench",
+  "flipped": false,
+  "tilt_deg": 7.8,
+  "margin": 1.537,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "9698be0fd3516f01fbeda5389ab05f5f",
+  "category": "car",
+  "flipped": false,
+  "tilt_deg": 0.9,
+  "margin": 1.097,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "96d87da2fecf81ddd2b12aa6a0f050b3",
+  "category": "bench",
+  "flipped": false,
+  "tilt_deg": 4.6,
+  "margin": 1.73,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "9aafd6c69c331aef535e3a87e2212e35",
+  "category": "bench",
+  "flipped": false,
+  "tilt_deg": 0.2,
+  "margin": 1.372,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "9e087d56d1264f0bae8d825afe55a6fb",
+  "category": "display",
+  "flipped": false,
+  "tilt_deg": 11.3,
+  "margin": 1.213,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "9ec420c3155ef5af707cdefe012d0353",
+  "category": "table",
+  "flipped": false,
+  "tilt_deg": 0.4,
+  "margin": 1.0,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "9f4b472b57e4eb76376135b28de9dd8b",
+  "category": "lamp",
+  "flipped": false,
+  "tilt_deg": 2.5,
+  "margin": 3.023,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "a5af3ca6791da8292c48d6b905457dcf",
+  "category": "table",
+  "flipped": false,
+  "tilt_deg": 0.3,
+  "margin": 1.003,
+  "verdict": null,
+  "why": "fits about as well turned around"
+ },
+ {
+  "obj_id": "a7588e794de38fd055a60d8737d1c0e9",
+  "category": "bench",
+  "flipped": true,
+  "tilt_deg": 0.3,
+  "margin": 1.851,
+  "verdict": true,
+  "why": ""
+ },
+ {
+  "obj_id": "a9432163d01a99f1d38b9064784c4b38",
+  "category": "display",
+  "flipped": false,
+  "tilt_deg": 1.2,
+  "margin": 2.575,
+  "verdict": false,
+  "why": ""
+ },
+ {
+  "obj_id": "ab131feec69007a42250bf58700b4d8f",
+  "category": "bench",
+  "flipped": false,
+  "tilt_deg": 2.5,
+  "margin": 3.076,
+  "verdict": false,
+  "why": ""
+ }
+]

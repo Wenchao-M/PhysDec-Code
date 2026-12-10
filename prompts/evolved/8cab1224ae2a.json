@@ -1,0 +1,57 @@
+{
+ "components": {
+  "analyse": "Study the photo. Work out how the object is oriented relative to the camera, then inventory its parts in the canonical object frame.\n\nDecide which way the object FACES before anything else: the azimuth you report is what lets the next step place parts correctly. If the object is bilaterally symmetric, front-left and rear-left views can look alike. Settle it HERE, because nothing downstream can correct it. Decide on evidence that survives mirroring -- which way seats face, where an engine intake or a handle sits, which end tapers, how the object would be used -- rather than on the outline.\n\nList every part you would need to rebuild the object, including ones hidden in this view, and merge parts a single primitive can cover.\n\nTreat the photo as a PERSPECTIVE image with a moderate field of view, not an orthographic projection. Near parts are foreshortened less than far ones, so a near leg genuinely projects longer than its identical far twin. Do not read that difference as a real size difference, and do not solve for the pose as if the projection were parallel -- it will overestimate elevation badly.\n\nNumbers: degrees to the nearest 5, proportions to 2 decimals. Do not invent precision you cannot see.",
+  "propose.selfcheck": "Before you commit, check three things. That every mirrored pair negates y, negates rx and rz, and keeps ry. That no primitive is twice the size it should be -- halve every dimension you measured. And that any part which is a tube about the object's X or Y axis carries the 90 deg rotation that puts its local Z along that axis.",
+  "propose.structure": "Structure rules (apply before writing any primitive):\n1. One piece. Every part must touch the main body, directly or through a chain of\n   touching parts. A part that floats even a hair away counts as a separate piece\n   and is penalized. Faces that only meet and edges that only kiss do not count.\n   Give every joint a real overlap of roughly 10-30% of the thinner part's size,\n   and keep it after slimming a connector to match the silhouette. A mounted part\n   (lid, knob, cap, shade, sight, ring on a rod) must sink a little into its host.\n2. One ground plane. For free-standing objects, every part meant to touch the\n   floor (legs, base, plinth, wheels, side boards, runners) must reach the same\n   lowest z. Sibling parts with the same cross-section (a set of legs, a pair of\n   panels) share one bottom height. The ground check also flags any part whose\n   footprint matches a floor-reaching part but stops short, such as a bottom board\n   between floor-length sides, or a back panel spanning the width above a base.\n   Either extend that part to the shared lowest z or clearly change its footprint.\n   For leaning, splayed or rotated parts, check the lowest corner, not the centre.\n3. Weight over the footprint. First choose the real material and form: a cover or\n   housing is usually a thin shell, and a pole or rod is a tube. Then adjust the\n   geometry so the centre of mass sits well inside the support area, with a clear\n   margin and not near its edge. For a long cantilever, widen the base, move the\n   base under the heavy end, or keep a solid mass behind the pivot. Never pick a\n   material just to make the object stand.\n4. Thin structures stay thin. Build long, slender or branching structures (arms,\n   frames, rails, rods, struts) as thin parts, never as one thick block. A curved\n   slender part is ONE tube along its path. A straight one is a single thin\n   primitive. Each must overlap what it joins at both ends. Put a tube's first\n   spine point inside the part it grows from and its last inside the part it\n   reaches.\n5. Radial repeats. Parts repeated evenly around a central stem are ONE written\n   part with a repeat, in the real number of copies. Start each copy inside the\n   stem so every copy overlaps it. Never leave the axis empty where they meet.\n6. Rotations. For a rotated primitive, work out which object axis each local axis\n   lands on. Give each size, a panel's thickness above all, to the local axis that\n   lands on that direction. After rotating, recheck the overlaps with neighbours\n   and, where needed, floor contact.\n7. No hidden parts. Leave out any primitive that would sit almost entirely inside\n   another. Every part must show some outer surface of its own.\n8. Model only the object. A person, hand, wall, water or other reference shown for\n   scale or context gets no primitive.\n9. Other supports. For wall-mounted, handheld, hanging, lying-flat or afloat\n   objects, the floor and drop tests are skipped, but rule 1 still applies in\n   full. Keep every part connected and the object in its natural pose.\n10. Final pass. List each part's lowest z and its contact partner with the overlap\n   amount. Estimate the centre of mass against the footprint. Then fix any gap,\n   any floor part short of the shared lowest z, any part not linked to the main\n   body, and any balance that sits near tipping.",
+  "propose.construction": "Reproduce the object's shape with as few primitives as possible. SuperDec scores the trade-off between accuracy and compactness.\n- Use one primitive per functional part. Never tile a flat surface with several boxes, and never stack primitives on the same volume. Let parts overlap only at real joints, such as a leg top inside the seat.\n- Build every part listed in the analysis, with its count, including hidden parts. Add nothing the object lacks.\n- Scale is the biggest error source, and outputs tend to come out too small. Set the longest axis first. Then size every other axis so that the union of all parts spans the stated extents ratio exactly. Before output, add up the min and max positions plus sizes along each axis and fix any shortfall.\n- Do not let vertical stacks come out squat. The supports, base or cage must run from the floor all the way to the part they carry.\n- Follow the fractions given in the descriptions, such as \"0.41 wide\" or \"rear 40%\". Keep part-to-part scale right: a rim stated as wide must be wider than a cap above it, and a cab stated as long must not be shortened. Never shrink small details. Place each part at the stated height. Elements described as \"slightly below mid-height\" must not drift lower.\n- Keep feet and supports inside the footprint of the body they carry, slightly inset from its corners.\n- For sharp boxes, use the lowest exponents, 0.1 or less. Values of 0.15 to 0.3 already read as rounded. Round edges only when the description says soft or rounded.\n- Use \"taper\" for tapers and \"bend_deg\" for curves, matching the direction and depth described. Keep a shallow cone shallow and broad: rim at full width, low height, near-linear sides, not a steep rounded bowl.\n- Give handles and loops that bow away from a surface real curvature and clearance.\n- Model wheels as their own rubber discs or cylinders, never as fender blocks.\n- At a moulded shell transition, split at the point of maximum curvature and let the two primitives overlap through the fillet.\n- Identity features justify extra primitives. These include windows and windshields, as dark thin glass panels on the cab faces. They also include separate cushions or slats with gaps, paired tabs, flared feet and button grids. For a button grid, a few row strips read better than one flat slab.\n- When a part has a face of a different colour or material, add a thin cap primitive for that face.\n- Mirror symmetric pairs exactly."
+ },
+ "candidate_index": 9,
+ "final_val_means": {
+  "9": -0.7579604554329249,
+  "6": -0.7861342010019268,
+  "2": -0.7852631711913008
+ },
+ "final_val_rep_means": {
+  "9": [
+   -0.717702715718623,
+   -0.7686462783802782,
+   -0.7875323721998728
+  ],
+  "6": [
+   -0.8098828031309465,
+   -0.773789859281028,
+   -0.7747299405938061
+  ],
+  "2": [
+   -0.7684293803211512,
+   -0.7673332132216646,
+   -0.8200269200310865
+  ]
+ },
+ "final_val_rubric": {
+  "9": 73.82692307692308,
+  "6": 73.88141025641026,
+  "2": 73.83141025641027
+ },
+ "holdout": {
+  "judge": "claude-sonnet-5-5",
+  "objects": 26,
+  "claude-sonnet-5-5": {
+   "candidate": 72.68205128205128,
+   "seed": 70.80192307692307,
+   "mean_diff": 1.8801282051282067,
+   "p": 0.0993349552154541
+  },
+  "gpt-6.1-sol": {
+   "candidate": 73.82692307692308,
+   "seed": 71.28076923076922,
+   "mean_diff": 2.5461538461538455,
+   "p": 0.5591012144344623
+  }
+ },
+ "round": 2,
+ "variant": "serving_ext",
+ "gepa_run": "runs/evolve/l1_round2",
+ "library": "5364a739af5d",
+ "seed_components": "a6c6d7c05ed2870b1128cd8802ab12302026ea91696eaf5a68108c4ac1933efa"
+}

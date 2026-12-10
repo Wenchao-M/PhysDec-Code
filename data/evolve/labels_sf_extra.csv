@@ -1,0 +1,586 @@
+key,obj_id,category,support,confidence,reason,model,human_checked
+sf_airplane_10,f7f915160c0e1f6f42bc0eea174f82b,airplane,airborne_or_afloat,0.93,"The object is a large airliner, which normally flies through the air.",claude-sonnet-5-5,0
+sf_airplane_11,ed1d51ac367d0fa5f830b2dc9bf63133,airplane,airborne_or_afloat,0.85,"Looks like a sleek spacecraft or aircraft with swept wings, designed to fly.",claude-sonnet-5-5,0
+sf_airplane_12,f9209166fc259d8885e96081cfe0563b,airplane,airborne_or_afloat,0.93,"The object is an aircraft with wings and a fuselage, designed to fly.",claude-sonnet-5-5,0
+sf_airplane_13,fbebcde2d8fbf81ee7cf320ab5761d45,airplane,airborne_or_afloat,0.95,"The object is a propeller airplane, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_14,e899c19c87245ac94c3a35cee92bb95b,airplane,airborne_or_afloat,0.95,"The object is an airliner, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_15,ef0d51f895cee0e04485f82d9fa383bf,airplane,airborne_or_afloat,0.95,"The object is a small private jet, an aircraft that flies.",claude-sonnet-5-5,0
+sf_airplane_16,e005d8b297850d483a99ba0078ef7bd1,airplane,airborne_or_afloat,0.97,"Object is an airliner, which flies through the air in normal operation.",claude-sonnet-5-5,0
+sf_airplane_17,d8e8540acddacf98c1006ed55bc1a3fc,airplane,airborne_or_afloat,0.95,"The object is a fighter jet, an aircraft that normally flies.",claude-sonnet-5-5,0
+sf_airplane_18,d7a2512d9d8ad4c8a18e0889038e4fb6,airplane,airborne_or_afloat,0.93,"Object is a military jet (Harrier-like) aircraft, which normally flies.",claude-sonnet-5-5,0
+sf_airplane_19,f4453381943f6039eba96cf317eae721,airplane,airborne_or_afloat,0.90,"Object is a propeller airliner, which normally flies, though it rests on landing gear when parked.",claude-sonnet-5-5,0
+sf_bench_10,f8a1b4d4b7813afe55cb90b2d132a49c,bench,free_standing,0.97,It is a wooden bench with metal legs that rests on the ground.,claude-sonnet-5-5,0
+sf_bench_11,d0c64a8b3fed1ba113736977841a6b9b,bench,free_standing,0.98,A park bench stands on the ground on its own legs.,claude-sonnet-5-5,0
+sf_bench_12,f5f8c8e5d2de751f63b2acb037dfbcde,bench,free_standing,0.95,"Row of connected seats on pedestal legs resting on the floor, like public waiting-area seating.",claude-sonnet-5-5,0
+sf_bench_13,d0bce054a35f030b98b88952043d6eb3,bench,lies_flat,0.50,Flat wooden slab or plank resting on its broad side.,claude-sonnet-5-5,0
+sf_bench_14,f343599b3eb41ae3f155d75bbf62b80,bench,free_standing,0.93,"Metal slatted chair on a pedestal base plate, resting on the ground.",claude-sonnet-5-5,0
+sf_bench_15,e2f79a5d9126b25aed98cca8f0ccd5f7,bench,free_standing,0.98,A park bench with cast-iron legs rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_16,d7025b55fe15337ed7c5502d4a22edf5,bench,free_standing,0.98,A wooden bench with legs and a backrest rests on the floor.,claude-sonnet-5-5,0
+sf_bench_17,f72eddac559ca6a6a51c26819f8dbb51,bench,free_standing,0.98,Adirondack-style garden bench rests on the floor or ground on its own legs.,claude-sonnet-5-5,0
+sf_bench_18,eb9938d81ec9005882db9fca4b68095,bench,free_standing,0.98,A bench with wooden legs that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_bench_19,fa1ab735efa7255c81553c4a57179bef,bench,free_standing,0.97,It is a slatted park bench with legs that rests on the ground.,claude-sonnet-5-5,0
+sf_cabinet_10,bf4aed04442c31e4f759a9b042055cc,cabinet,free_standing,0.93,A large bookcase/shelving cabinet that stands on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_11,d7fe9a6bf2c5ad924c62bee40dcdc539,cabinet,free_standing,0.80,"Looks like a narrow base cabinet with a toe-kick notch, standing on the floor.",claude-sonnet-5-5,0
+sf_cabinet_12,c4d17b681e7f3d8a1e1f137e13140387,cabinet,free_standing,0.97,A hutch-style cabinet with a glass-door top that stands on the floor.,claude-sonnet-5-5,0
+sf_cabinet_13,e05be650930e7eadab9ab77fc8888129,cabinet,free_standing,0.97,Large wardrobe/shelving cabinet that stands on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_14,d4e6002f0114461df879b7d55192442a,cabinet,free_standing,0.98,A chest of drawers stands on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_15,d3759f1bd6dc9652f51f77a6d7299806,cabinet,free_standing,0.97,It is a cabinet or dresser that rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_cabinet_16,bb5c331b32e39d0d3ec45bd2bc895504,cabinet,free_standing,0.97,A tall wardrobe or cabinet that stands on the floor on its own base.,claude-sonnet-5-5,0
+sf_cabinet_17,ce9c5aa7a4016f138c2f9e4176bfe555,cabinet,free_standing,0.97,A tall wardrobe-style cabinet that rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_cabinet_18,c11449b64486b4df4240b2500b599345,cabinet,free_standing,0.95,A shoe cabinet with small legs that stands on the floor.,claude-sonnet-5-5,0
+sf_cabinet_19,e0c8d4f4c31b26f6d295b24579cf55b8,cabinet,wall_mounted,0.55,"Flat thick panel with textured grid face, likely a decorative wall panel or art piece.",claude-sonnet-5-5,0
+sf_car_10,e4be3f3bc271ff71c805dfe4ca9f2fdb,car,free_standing,0.97,A car (muscle car model) rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_11,decabb9e7a948cb858dbdf2b5c6acfca,car,free_standing,0.97,A utility van/truck rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_12,de7180cc191e882648679ba9046143a4,car,free_standing,0.98,An ambulance van is a road vehicle that rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_13,e4539580b15c5b5563f2c3a55558a78f,car,free_standing,0.97,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_14,e8659ea413521dbecf71e2e014ff6f,car,free_standing,0.97,An SUV/car rests on the ground on its own wheels.,claude-sonnet-5-5,0
+sf_car_15,d54eed426476828cd5433169f15e2a35,car,free_standing,0.95,A sports car rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_16,dfc2f4f3d019a3fe5edbd1f636c8378,car,free_standing,0.97,A pickup truck rests on its wheels on the ground by itself.,claude-sonnet-5-5,0
+sf_car_17,f7ef98cae9f1073f21a66e8dfcce514a,car,free_standing,0.97,A pickup truck rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_18,cc0c058e2eca523051fb05589f6b0d0e,car,free_standing,0.98,A limousine is a car that rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_19,f92aab09a6a1c6556c23793d085f1519,car,free_standing,0.97,A red hatchback car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_chair_10,e1623d4ae16bb17989e686021e3387cd,chair,free_standing,0.97,A bench with legs rests on the ground by itself.,claude-sonnet-5-5,0
+sf_chair_11,cec74855ee27972040a35da25154231f,chair,free_standing,0.98,"Wrought-iron bistro chair with legs, rests on the floor by itself.",claude-sonnet-5-5,0
+sf_chair_12,f3fa7bd00b76f6a87a8a6b9421844d96,chair,free_standing,0.99,A chair stands on the floor on its own four legs.,claude-sonnet-5-5,0
+sf_chair_13,f913501826c588e89753496ba23f2183,chair,free_standing,0.98,It is a lounge armchair with legs that rests on the floor.,claude-sonnet-5-5,0
+sf_chair_14,f4268a28d2a837a1167c009da6daa010,chair,free_standing,0.98,"It is a chair with four legs and a rounded backrest, resting on the floor.",claude-sonnet-5-5,0
+sf_chair_15,fd43278c60023763d4da89766e80607a,chair,free_standing,0.98,It is an armchair that rests on its four legs on the floor.,claude-sonnet-5-5,0
+sf_chair_16,cee5c4ec2b284e7317b431cae0dd70ed,chair,free_standing,0.40,"Bowl-like object with a flat base, most likely rests on a surface by itself.",claude-sonnet-5-5,0
+sf_chair_17,f7b52f9c95ebaf3ff91663a74ccd2338,chair,free_standing,0.98,Drafting chair with wheeled base and footring rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_18,e0a0d5c2ba6fdca215b55266697a17be,chair,free_standing,0.98,A red swivel chair with a round pedestal base rests on the floor.,claude-sonnet-5-5,0
+sf_chair_19,d283b1073ceae03f35836c728d324152,chair,free_standing,0.99,A chair with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_display_10,f480ab303b2b595eb9f9e1b0ade9a295,display,free_standing,0.95,A computer monitor with a round base stands on a desk by itself.,claude-sonnet-5-5,0
+sf_display_11,f6722edbe92ed28f37b2bb75885cfc44,display,free_standing,0.95,A computer monitor on a round stand base rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_12,fc0b4809f5a1a613496b87cefd345586,display,free_standing,0.95,A desktop monitor with a stand base rests on a table by itself.,claude-sonnet-5-5,0
+sf_display_13,f3f21d06ff78f426aa444c25b73bbf6,display,free_standing,0.95,A computer monitor with a base stand rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_14,e3201a9e4ac0a8a9e255d96ab3987a,display,free_standing,0.95,"A monitor with a green frame on a stand and flat base, resting on a desk.",claude-sonnet-5-5,0
+sf_display_15,f2f41913123a7a7e4b87db09ac4cfa73,display,wall_mounted,0.70,"Flat panel screen with no stand visible, likely a wall-hung TV.",claude-sonnet-5-5,0
+sf_display_16,e52ef251efe783ab9475cee1777b2299,display,free_standing,0.95,A computer monitor with a round base stand rests on a desk or table.,claude-sonnet-5-5,0
+sf_display_17,ecb3d57cc0e8018f3f6b4923416758fd,display,free_standing,0.95,A computer monitor on a stand with a base rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_18,df624231ef05b83d54c7ab6aa5674ccc,display,free_standing,0.55,Laptop rests on a table by its base with screen upright.,claude-sonnet-5-5,0
+sf_display_19,e65ace5f42977a75cae346657a37ed71,display,free_standing,0.95,"A computer monitor on a round stand base sits on a desk, with a mouse beside it.",claude-sonnet-5-5,0
+sf_lamp_10,fa3b05deceeddc26fcb8d8c6d4df8143,lamp,wall_mounted,0.80,"Dish-shaped fixture on a short arm with flat wall plate, like a wall sconce.",claude-sonnet-5-5,0
+sf_lamp_11,d190d56a1e6213e420ebca9c2a65e97d,lamp,free_standing,0.97,A street lamp post with multiple lanterns stands upright on its own base on the ground.,claude-sonnet-5-5,0
+sf_lamp_12,efc262f7c8bc9fe66b1291e0cfc0c93d,lamp,ceiling_hung,,"Stage spotlight on a C-clamp, hung from an overhead pipe or truss; was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.80)",claude
+sf_lamp_13,f4da1907ed935101ad5d0d05865f4466,lamp,free_standing,0.98,Floor torchiere lamp with a round base standing upright on the floor.,claude-sonnet-5-5,0
+sf_lamp_14,ec639d4850ba9aa6fcb8d8c6d4df8143,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.96)",claude
+sf_lamp_15,ff08713d837d87edf2098a9f7fc86999,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.80)",claude
+sf_lamp_16,dce4bd10d499b2f24b3c42e318f3affc,lamp,free_standing,0.95,A table lamp with a square base and arched arm holding a drum shade rests on a surface.,claude-sonnet-5-5,0
+sf_lamp_17,d526a340408764d8ec0f2eef0b7e551e,lamp,free_standing,0.98,Floor lamp with a base and tall pole stands on the floor by itself.,claude-sonnet-5-5,0
+sf_lamp_18,eeffd79536a7ab3e597ff152ef65c9c3,lamp,free_standing,0.97,Banker's desk lamp with a round base that rests on a table.,claude-sonnet-5-5,0
+sf_lamp_19,f10af3d00a4c3e89f51f77a6d7299806,lamp,free_standing,0.97,Table lamp with a base and black shade rests on a table or surface.,claude-sonnet-5-5,0
+sf_loudspeaker_10,e911bf2418eae6241574d21c0c95092f,loudspeaker,free_standing,0.95,Floorstanding tower speaker with base/feet rests on the floor by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_11,ef720d2b2de59184e775d184845c9f5f,loudspeaker,free_standing,0.85,"Box-shaped cabinet or storage unit with small cutout handle, rests on floor.",claude-sonnet-5-5,0
+sf_loudspeaker_12,e8dd60afd061fb273ad55e05c29c23ee,loudspeaker,free_standing,0.85,"Lamp-like object with a pole and weighted base, resting on a surface.",claude-sonnet-5-5,0
+sf_loudspeaker_13,e30bfb0ab456101cc0b5947ffe18a468,loudspeaker,free_standing,0.90,A subwoofer speaker cube normally sits on the floor or a table by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_14,e919c7102fd63d88696c83b526f751d,loudspeaker,free_standing,0.70,"Tall rectangular box shape, like a cabinet or speaker, resting upright on a floor.",claude-sonnet-5-5,0
+sf_loudspeaker_15,dd3f884d9b5b3c0de7b7e97e5332a9cf,loudspeaker,free_standing,0.80,"Loudspeaker cabinet with woofer and tweeter, typically placed on a floor, shelf, or stand.",claude-sonnet-5-5,0
+sf_loudspeaker_16,f4ecacfd4fd61afceb34db531a289b8e,loudspeaker,free_standing,0.85,Box-shaped safe with a lock; sits on a floor or shelf by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_17,fd11b075bb1df4b01f1c09aefb59ebea,loudspeaker,free_standing,0.72,"Looks like a compact speaker cabinet that rests on a floor, stand, or shelf.",claude-sonnet-5-5,0
+sf_loudspeaker_18,d088d0b4cbf1d8447b041fd2144f3532,loudspeaker,wall_mounted,0.70,"Round flanged housing with screw holes, resembling a wall or ceiling light fixture or junction box.",claude-sonnet-5-5,0
+sf_loudspeaker_19,f5c62c89e8fbb245ce6c2bd14b4c7ba4,loudspeaker,free_standing,0.60,"U-shaped gray block, like a stand, bracket or base, rests on a surface by itself.",claude-sonnet-5-5,0
+sf_rifle_10,f30464cf9aef3abea7f9996575f1f5f7,rifle,handheld,0.95,"The object is a rifle (M16-style), carried and held in the hands when used.",claude-sonnet-5-5,0
+sf_rifle_11,df0c9cef42873e71d2888692adb4769e,rifle,handheld,0.93,"The object is a rifle-like firearm, which is held and carried in the hands.",claude-sonnet-5-5,0
+sf_rifle_12,ea2d9117c341df9377b7d0d4764c121d,rifle,handheld,0.95,A rifle-style firearm is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_13,dcf9d53ebe90d9a85f14a92a8b55f317,rifle,handheld,0.96,"The object is a handgun, which is gripped and held in the hand when used.",claude-sonnet-5-5,0
+sf_rifle_14,cf36df80bbcbc74a6f8398adde24f538,rifle,handheld,0.95,A rifle with scope and magazine is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_15,fbc88753c7697b825e4f1f524019c,rifle,handheld,0.95,"It is a toy or game rifle-style gun, held and aimed by hand.",claude-sonnet-5-5,0
+sf_rifle_16,f7f945288a571090202be79d8b285c1e,rifle,handheld,0.95,"The object is a pistol-style handgun, which is gripped and held in the hand when used.",claude-sonnet-5-5,0
+sf_rifle_17,d33c5c2a6d3c4c64d730d5e13144e77a,rifle,handheld,0.95,An AK-style rifle with a scope is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_18,fee4130baaca04225516c1e9dd717741,rifle,handheld,0.95,A rifle-style firearm is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_19,ff46f3fdaba78638aa7cb0651220ba4,rifle,handheld,0.80,Looks like a rifle bolt/action; firearms are carried and held in hands.,claude-sonnet-5-5,0
+sf_sofa_10,dcb434ec43228c7e98621bfaa41dc79c,sofa,free_standing,0.97,"The object is a sofa or armchair, which rests on the floor by itself.",claude-sonnet-5-5,0
+sf_sofa_11,dd370ef3f3e8097abb9760cf9cd1a953,sofa,free_standing,0.40,Red L-shaped piece resembles a corner sofa or sectional section resting on the floor.,claude-sonnet-5-5,0
+sf_sofa_12,ea295fb4335e3499f51fa0238791f5dc,sofa,free_standing,0.98,A two-seat outdoor sofa with wooden legs that rests on the floor.,claude-sonnet-5-5,0
+sf_sofa_13,d8a60e70bde76669e484a3178a372c3,sofa,free_standing,0.97,It is a sofa or couch that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_14,f13ce2c21e2ebba4b40f0ac0fb9a650d,sofa,free_standing,0.98,A sofa or armchair rests on its own legs on the floor.,claude-sonnet-5-5,0
+sf_sofa_15,de55a935ca4af29649a92ce7de587886,sofa,free_standing,0.97,Sectional sofa with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_16,e51d445efd61b1e4e1296b473bec7902,sofa,free_standing,0.97,L-shaped sectional sofa rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_17,cd10e95d1501ed6719fb4103277a6b93,sofa,free_standing,0.99,An armchair with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_18,d0e419a11fd8f4bce589b08489d157d,sofa,free_standing,0.97,Modular corner sofa/armchair unit that rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_sofa_19,e817922063c3b24ca296c91af58589c8,sofa,free_standing,0.93,"It is a curved bench or sofa with a small cushion, resting on the floor.",claude-sonnet-5-5,0
+sf_table_10,e3b7fbed310c2c397c8d78b9aede742,table,free_standing,0.97,A table with a boat-shaped top and legs rests on the floor.,claude-sonnet-5-5,0
+sf_table_11,ff60e4b29c5cc38fceda3ac62a593e9c,table,free_standing,0.98,It is a side table with legs that rests on the floor.,claude-sonnet-5-5,0
+sf_table_12,fcc0737ae08a9cfb63eca8f941f00cca,table,free_standing,0.98,A round table with thin legs that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_13,e97546c24cad95ee9eea323f522c6486,table,free_standing,0.99,A wooden dining table with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_14,cdb0bd21fd5d075bbd1f60c111786ed,table,free_standing,0.98,A round marble-top coffee table with metal legs rests on the floor.,claude-sonnet-5-5,0
+sf_table_15,decb34ff7d69d024e6c5cd45aa112726,table,free_standing,0.98,A table with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_16,e6da3e780a427429791f2019e8710746,table,free_standing,0.98,A wooden table with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_17,ed30f840756baab042678d21fbad4632,table,free_standing,0.99,A round pedestal table with a tripod base rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_18,dd9782826dda1284b3104e94482ea9ce,table,free_standing,0.98,Oval wooden coffee table with legs and lower shelf rests on the floor.,claude-sonnet-5-5,0
+sf_table_19,f5d87f88bd9b31ad2f0ebd444c10bd0c,table,free_standing,0.97,L-shaped office desk with drawer pedestal and leg rests on the floor.,claude-sonnet-5-5,0
+sf_telephone_10,ecbb1c53e881c2b25f4e4793ed432bc1,telephone,lies_flat,0.55,A smartphone normally rests flat on its back on a surface when not held.,claude-sonnet-5-5,0
+sf_telephone_11,ff8ba237ee9164c8ff86292618094648,telephone,lies_flat,0.55,A Nokia slider phone normally rests on its back on a surface when not held.,claude-sonnet-5-5,0
+sf_telephone_12,ffd186dcf855e13e26479a182158bae5,telephone,lies_flat,0.60,Smartphone-like object; the listed example for lies_flat is a phone.,claude-sonnet-5-5,0
+sf_telephone_13,f022d7789de219e1fb7ad0eb0a148aa8,telephone,handheld,0.60,"Smartphone is held in the hand during use, though it often rests flat when idle.",claude-sonnet-5-5,0
+sf_telephone_14,ef2472e661320b03e324fbf60278e45a,telephone,lies_flat,0.60,A mobile phone normally rests on its back on a surface when not in use.,claude-sonnet-5-5,0
+sf_telephone_15,ed9149921b734b2941edb96d309c9a23,telephone,lies_flat,0.50,"Thin slab with screen and keypad panels resembles a phone, which rests on its back.",claude-sonnet-5-5,0
+sf_telephone_16,d3dcafb368c1defaa2c7c5886f4bbc93,telephone,lies_flat,0.30,"Thin rectangular slab with rounded corners, like a phone or plate that rests flat.",claude-sonnet-5-5,0
+sf_telephone_17,d62ebc23fe1a7e6a985b19765176f4ab,telephone,lies_flat,0.55,"Thin rounded slab resembling a smartphone, which normally rests flat on its back.",claude-sonnet-5-5,0
+sf_telephone_18,dafeda191170938ad33f96248c28a3a9,telephone,lies_flat,0.40,"Thin rounded-corner slab resembling a phone, which normally rests flat on its back.",claude-sonnet-5-5,0
+sf_telephone_19,d4a038b20b1250d7241d076ab53023c1,telephone,lies_flat,0.60,Flip phone; the category list names phones as resting on their side or back.,claude-sonnet-5-5,0
+sf_watercraft_10,e5c3835b9f3ae3634a27b0b4657ac8b5,watercraft,airborne_or_afloat,0.95,"It is a naval warship, which floats on water in normal use.",claude-sonnet-5-5,0
+sf_watercraft_11,e28a79fa4880c3c5b0df8f7e348f816a,watercraft,airborne_or_afloat,0.93,"The object is a boat (speedboat hull), which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_12,ea940968d0ba131e7b66b8fe985fb060,watercraft,airborne_or_afloat,0.50,Flat hull-like platform with two rear cylindrical engines resembles a hovercraft or small boat.,claude-sonnet-5-5,0
+sf_watercraft_13,e93d2ab44861bbd32a4947824596dce3,watercraft,airborne_or_afloat,0.97,"The object is a naval warship, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_14,f8ec76f3861f7c68b76982957f05710f,watercraft,airborne_or_afloat,0.85,Pointed bow hull shape resembles a speedboat that floats on water.,claude-sonnet-5-5,0
+sf_watercraft_15,df15e931e12c32c38a5d92735846f6c,watercraft,airborne_or_afloat,0.95,"The object is an ocean liner, a ship that floats on water.",claude-sonnet-5-5,0
+sf_watercraft_16,d04816fe3c531b66f647317afa6ffdd4,watercraft,airborne_or_afloat,0.96,Inflatable rigid boat with outboard motor; floats on water in normal use.,claude-sonnet-5-5,0
+sf_watercraft_17,f5812d814e114a185c8b6bf3197caaf6,watercraft,airborne_or_afloat,0.95,"The object is a ship with a hull and deck, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_18,f39ff9453d6247fd5ad805579cc24068,watercraft,airborne_or_afloat,0.97,"The object is a warship, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_19,e02d395707464e692ef42ab47be9662,watercraft,airborne_or_afloat,0.97,"The object is a ship with a hull and bridge, so it floats on water.",claude-sonnet-5-5,0
+sf_airplane_20,e332fb3eb2c4016ec1f9d235878ff0a9,airplane,airborne_or_afloat,0.95,"The object is an aircraft with long wings, a type that normally flies.",claude-sonnet-5-5,0
+sf_airplane_21,e6d6e9544e353f9f75e49fe23848bbe5,airplane,airborne_or_afloat,0.93,"The object is a four-engine cargo aircraft, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_22,e3473fc8fffca7d4d972c9dd75ed77d4,airplane,airborne_or_afloat,0.93,"It is a jumbo jet airliner, which flies in normal operation.",claude-sonnet-5-5,0
+sf_airplane_23,e00b89bc338348caa42c49797afd1f5c,airplane,airborne_or_afloat,0.93,"The object is a passenger jet airliner, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_24,d1b28579fde95f19e1873a3963e0d14,airplane,airborne_or_afloat,0.93,"The object is a large jet airliner, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_25,f1b3408a3ba452d0c1ccec171a275967,airplane,airborne_or_afloat,0.90,"Object is a twin-propeller airplane, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_26,f134306ace70df3ac1006ed55bc1a3fc,airplane,airborne_or_afloat,0.95,"A stealth fighter jet, which flies through the air in normal use.",claude-sonnet-5-5,0
+sf_airplane_27,eae958f99bad7dcb18b14db3b83de9ff,airplane,airborne_or_afloat,0.93,"The object is an airplane, which normally flies through the air.",claude-sonnet-5-5,0
+sf_airplane_28,d59d75f52ac9b241ae0d772a1c85134a,airplane,airborne_or_afloat,0.93,"It is a fighter jet aircraft, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_29,d1e3bba19cb9447dcf6c095014f481a4,airplane,airborne_or_afloat,0.93,"The object is a twin-propeller airliner, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_30,e79e9e1c8dae48888ee1ba57de3d34e0,airplane,airborne_or_afloat,0.95,Delta-wing jet aircraft model that flies in normal use.,claude-sonnet-5-5,0
+sf_airplane_31,fc6decc887f6d8a0bbf3143b1cb6076a,airplane,airborne_or_afloat,0.95,"The object is a commercial passenger airplane, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_32,f73a8fa9c2859211f2b0736dd4d8afe0,airplane,airborne_or_afloat,0.90,"The object is a commercial airliner, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_33,d984822941e7a768c231d70e1e0cc567,airplane,airborne_or_afloat,0.95,"The object is an airplane, which flies through the air in normal use.",claude-sonnet-5-5,0
+sf_airplane_34,e110c699f2ed6511b53a02c8ab03ad65,airplane,airborne_or_afloat,0.80,"Winged, bird- or glider-like shape that flies, so it is airborne in normal use.",claude-sonnet-5-5,0
+sf_airplane_35,fa9d933674352c3711a50c43722a30cb,airplane,airborne_or_afloat,0.80,"Looks like a spacecraft or aircraft with long wings, built to fly.",claude-sonnet-5-5,0
+sf_airplane_36,e0bb0ddf67462f4a8b686f76be476fe0,airplane,airborne_or_afloat,0.95,"It is a passenger airliner, which flies in normal operation.",claude-sonnet-5-5,0
+sf_airplane_37,fe0c4db38fb6399990b1d6deb98feec6,airplane,airborne_or_afloat,0.95,"The object is an airliner, which flies in normal operation.",claude-sonnet-5-5,0
+sf_airplane_38,f8bc6483dd3c87085df50a69f2f8e096,airplane,airborne_or_afloat,0.70,It is an airliner (shown as a metal model); aircraft normally fly.,claude-sonnet-5-5,0
+sf_airplane_39,e27229a5f83b0ac96ece6611a5309fa2,airplane,airborne_or_afloat,0.90,"Four-engine turboprop military transport aircraft, designed to fly in normal use.",claude-sonnet-5-5,0
+sf_bench_20,ec4733130fe285d03d23022ce06f940d,bench,free_standing,0.98,A bench with metal legs and wooden slats rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_21,dc286270b2256b94d2b12aa6a0f050b3,bench,free_standing,0.97,A park bench stands on its own legs on the ground.,claude-sonnet-5-5,0
+sf_bench_22,f5d370e9fe5b7452dbbc9440457e303e,bench,free_standing,0.99,A bench or sofa with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_bench_23,dbb5cc73da4780feed98cca8f0ccd5f7,bench,free_standing,0.98,A park bench with metal legs rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_24,cca18c7f8636606f51f77a6d7299806,bench,free_standing,0.99,A wooden bench with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_bench_25,f4b6526b744290ee5459024571014ce6,bench,free_standing,0.97,A bench with metal legs and mounting plates rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_26,f1515c5d78429613e80dd430e11432ff,bench,free_standing,0.97,A wooden park bench with metal legs rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_27,ef207b78de8277ec42fc59644ef58e22,bench,free_standing,0.97,A bench with raised arms rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_bench_28,eb7cc5c0c5f8a289d2b12aa6a0f050b3,bench,free_standing,0.99,A bench rests on the ground on its own legs.,claude-sonnet-5-5,0
+sf_bench_29,e5b1626359c609a59d297e74104d3ac3,bench,free_standing,0.98,An upholstered bench with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_bench_30,fb2627957d4cda1bda31ead4cf13511a,bench,free_standing,0.85,"Long bench or shelf with legs and a lower rack, rests on the floor.",claude-sonnet-5-5,0
+sf_bench_31,f713433b5702975aad5067eac75a07f7,bench,free_standing,0.80,"A slatted bench seat on two post legs with round bases, standing on the ground.",claude-sonnet-5-5,0
+sf_bench_32,fd38474cc1c62274f155d75bbf62b80,bench,free_standing,0.98,A park bench with metal legs rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_33,d1f9f40f8f58394c91cb0beedee33fd,bench,free_standing,0.97,A bench with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_bench_34,d3b644f9eb32ec9cbe1fb1bc0addfcca,bench,free_standing,0.97,"A yellow bench or workbench with legs and a lower shelf, standing on the floor.",claude-sonnet-5-5,0
+sf_bench_35,f8ff2310c6b130d38aaa31e538081318,bench,free_standing,0.98,A two-seat bench with metal legs that rests on the floor.,claude-sonnet-5-5,0
+sf_bench_36,d1d433ab6a289a568e95e8a3bb5a538a,bench,free_standing,0.97,A bench with a side table that rests on the ground on its own legs.,claude-sonnet-5-5,0
+sf_bench_37,c96afd58ad067a6871b66f80cfaa9877,bench,free_standing,0.97,A bench with a pedestal base rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_38,e31212e9f9f5888effd5817f210f277d,bench,free_standing,0.98,A wooden bench with a high back rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_bench_39,e8ed5a53c78744aa600895f6141c10ae,bench,free_standing,0.98,A wooden bench with legs rests on the floor or ground by itself.,claude-sonnet-5-5,0
+sf_cabinet_20,c9ead211b387ce0c5c59c6146ff01de4,cabinet,free_standing,0.90,Tall cabinet or wardrobe-like furniture that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_21,cafb0ae07b0e2fb055f46d55537192b6,cabinet,free_standing,0.98,A wooden dresser with legs that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_22,b74f87f4d4c7da7343638dabe1eb5336,cabinet,free_standing,0.98,A tall wooden wardrobe/dresser cabinet that stands on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_23,d08027b0f50619ef5c2f6ec7d4720d0b,cabinet,free_standing,0.97,A sideboard or dresser with small feet that rests on the floor.,claude-sonnet-5-5,0
+sf_cabinet_24,e1ff64e53154ccfaf51f77a6d7299806,cabinet,free_standing,0.97,Tall wooden cabinet or bookcase that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_25,c6e91d50e1bb3351a8851b4eb6161973,cabinet,free_standing,0.97,A desk with a hutch rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_26,cb70b087e5bc5e9522e46d8e163c0f81,cabinet,free_standing,0.98,A wooden dresser with drawers that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_27,ba5e1671d26af2763c6c38b12db4d8f3,cabinet,free_standing,0.95,A tall chest of drawers or filing cabinet that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_28,bcceb065b8c433b99a87002a4eeaf610,cabinet,free_standing,0.97,A bedside table or stool with a metal base that rests on the floor.,claude-sonnet-5-5,0
+sf_cabinet_29,c129e7434b33f3cf1b17743c18fb63dc,cabinet,free_standing,0.98,A chest of drawers stands on its own legs on the floor.,claude-sonnet-5-5,0
+sf_cabinet_30,fc3bb2eda6e061e9b50d0c6a0c254040,cabinet,free_standing,0.97,A cabinet or sideboard with legs that rests on the floor.,claude-sonnet-5-5,0
+sf_cabinet_31,ce85ce0eb106d409b8a453d61eaf046c,cabinet,free_standing,0.97,A small cabinet or nightstand on four legs that rests on the floor.,claude-sonnet-5-5,0
+sf_cabinet_32,c55498c03c913177d200faae04ce3f8,cabinet,free_standing,0.80,"Box-shaped appliance or cabinet with burner-like panels, rests on a floor or counter.",claude-sonnet-5-5,0
+sf_cabinet_33,d22fae260519b9cc52051c3ad59857ed,cabinet,free_standing,0.97,A sideboard or cabinet that rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_cabinet_34,c01ecf4426f58beec3c7482d23c2379,cabinet,free_standing,0.95,"Red chest of drawers/cabinet with small feet or casters, stands on the floor.",claude-sonnet-5-5,0
+sf_cabinet_35,c3dd5d3f16f231c7cb0c0d433974e32b,cabinet,free_standing,0.97,A wooden cabinet or sideboard with small feet that rests on the floor.,claude-sonnet-5-5,0
+sf_cabinet_36,d4be807e568ae84d7b386db5665a1b3,cabinet,free_standing,0.95,A bookcase or shelving unit that stands on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_37,f0ebc33311b55d6b4e7d60def15dcb8b,cabinet,free_standing,0.93,A bathroom vanity cabinet with a countertop that rests on the floor.,claude-sonnet-5-5,0
+sf_cabinet_38,b9fd0cb66675dcc87c9ecef5753df626,cabinet,free_standing,0.97,A tall wooden cabinet/wardrobe that stands on the floor on its own base.,claude-sonnet-5-5,0
+sf_cabinet_39,c00edc704ff4b133da27ece6ae88fff,cabinet,free_standing,0.70,"Tall cabinet with deep body and double doors, likely rests on the floor.",claude-sonnet-5-5,0
+sf_car_20,ded68cb3b5318425bb164ad50a9faee3,car,free_standing,0.97,"It is a car, which rests on its wheels on the ground.",claude-sonnet-5-5,0
+sf_car_21,ef75ccb6e77154cf6436916a86a90ed7,car,free_standing,0.97,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_22,e07608ddf2b0bfeec726c061bf976915,car,free_standing,0.97,A red SUV-style car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_23,de5970056977750f6ca2b6e5474aad11,car,free_standing,0.98,A flatbed pickup truck rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_24,e656a57935c5c51c50e29966ca8e42f,car,free_standing,0.97,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_25,da82455c4e2c16aa7da0b78a60aead56,car,free_standing,0.90,A toy pickup truck police car rests on its wheels on a floor or table.,claude-sonnet-5-5,0
+sf_car_26,d69bd1234b8c7f3980cf2dd25c203e73,car,free_standing,0.98,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_27,eeada90edf0db7809f198c54fd8089fb,car,free_standing,0.98,It is a car (emergency wagon) that rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_28,e885df5686133eeef43db49cede9f847,car,free_standing,0.97,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_29,d6def3a1a90ff22bbecf71e2e014ff6f,car,free_standing,0.95,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_30,eb56379e243b0e2090da6b3e2ed8b49d,car,free_standing,0.97,A red convertible car rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_31,f2422eb6b55e8fb0ef3ecc8551d2c1fa,car,free_standing,0.98,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_32,dc8aef6a8c88997a582e5e3e7771ea25,car,free_standing,0.97,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_33,fcbf9e1dd55ab172ce27281f3b76d1f5,car,free_standing,0.97,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_34,f9c2bc7b4ef896e7146ff63b4c7525d9,car,free_standing,0.97,A Humvee-style military vehicle rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_35,db91e70ebe09d5edf446f92b52bbd82a,car,free_standing,0.97,A station wagon car rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_36,d1a88677ad6de569d53c4fc534077a03,car,free_standing,0.97,A convertible sports car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_37,e61e8113e9b5ed894a09828e3e3dc0c6,car,free_standing,0.98,A red sports car rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_38,d679b2dd7a7d6b1da71ed5958a35c6,car,free_standing,0.97,A police car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_39,f454a8bb64916be7e58e1f96ef8bdd7a,car,free_standing,0.95,"It is a car, which rests on its wheels on the ground.",claude-sonnet-5-5,0
+sf_chair_20,dfdc94c658a98c79627fec6651ed13bb,chair,free_standing,0.98,It is a chair with metal legs that rests on the floor.,claude-sonnet-5-5,0
+sf_chair_21,d2771921272ad1536a69760cb58e50e8,chair,free_standing,0.98,It is a chair with metal legs and wooden slats that rests on the floor.,claude-sonnet-5-5,0
+sf_chair_22,e3bc0a03103cf84e7a471a654ffbc436,chair,free_standing,0.99,A chair with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_23,f619416ed17ca24a5dc688388b7d266,chair,free_standing,0.98,It is a chair with legs that rests on the floor.,claude-sonnet-5-5,0
+sf_chair_24,fc369b19cfb50322492d9da2668ec34c,chair,free_standing,0.98,A cantilever chair with armrests rests on the floor on its own sled base.,claude-sonnet-5-5,0
+sf_chair_25,ed47d02d4518fb5d9cc2d4308810279e,chair,free_standing,0.99,A wooden chair with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_26,d7867d215f52107ba5e8cf3aa1686d66,chair,free_standing,0.97,A low chair or stool with green wire legs that rests on the floor.,claude-sonnet-5-5,0
+sf_chair_27,fb633f298fd5a44a9a8ef44e1d2c5b75,chair,free_standing,0.98,A folding wooden chair rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_chair_28,eab859ac65d47f4e6412cccabcef91eb,chair,free_standing,0.98,A lounge chair with a sled metal base rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_29,fad907934656c52ba1abaa6eee3840a6,chair,free_standing,0.95,"A chair with a seat, backrest, and tubular base rests on the floor.",claude-sonnet-5-5,0
+sf_chair_30,fa33e83563fc2765e238f87ef5154562,chair,free_standing,0.98,Cantilever chair with tubular steel frame rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_31,dd0eecbd7ad89b2563e7eea06f1f07c8,chair,free_standing,0.99,A wooden ladder-back chair rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_chair_32,ea572cc193b804399c66df0f068d2a36,chair,free_standing,0.99,"It is an armchair, which rests on the floor on its own legs.",claude-sonnet-5-5,0
+sf_chair_33,fa041b0276dcaaaf98e0d1738edd4f19,chair,free_standing,0.98,A wooden armchair rests on its four legs on the floor.,claude-sonnet-5-5,0
+sf_chair_34,e159d82f67a5953b1fb41007d56c0ca1,chair,free_standing,0.98,Office chair with five-star base and casters rests on the floor.,claude-sonnet-5-5,0
+sf_chair_35,e8788e6f0292f503f4b6538438a0b930,chair,free_standing,0.98,A wooden chair rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_chair_36,ce50c6235cf3ad8855afe589a9f09982,chair,free_standing,0.98,A chair with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_37,ed953e5d1ce7a4bee7697d561711bd2b,chair,free_standing,0.98,It is an armchair that rests on the floor on its own.,claude-sonnet-5-5,0
+sf_chair_38,f68b7c3a1ed7506bedd9ab1253e1a9c4,chair,free_standing,0.97,It is a boxy armchair with four legs that rests on the floor.,claude-sonnet-5-5,0
+sf_chair_39,cc6840207c0cf55db30e42459dcb06f,chair,free_standing,0.98,It is a chair that rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_display_20,eaad54605e6dfee6d862787d0e1b892b,display,free_standing,0.95,A monitor on a round base stand rests by itself on a desk.,claude-sonnet-5-5,0
+sf_display_21,d9960f7455676e94a0a7b8ecc42036d5,display,free_standing,0.93,A computer monitor with a stand base rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_22,e38a7ba01d45953ccb7547c95fbdff26,display,wall_mounted,0.55,"Thin flat panel without a base, likely a wall-hung screen, board, or picture.",claude-sonnet-5-5,0
+sf_display_23,fe75bacab7594206ab0b172d4dea80cd,display,lies_flat,0.60,"Looks like a smartphone, which normally rests flat on a surface when not held.",claude-sonnet-5-5,0
+sf_display_24,f5fc954736b06be15fd06491ae919ea3,display,free_standing,0.60,"L-shaped object with flat base and upright panel, like an open laptop, resting on a surface.",claude-sonnet-5-5,0
+sf_display_25,f8c22e6011567f655dee408cc1ce3ebd,display,free_standing,0.90,"Looks like a monitor with a round base stand, resting on a desk.",claude-sonnet-5-5,0
+sf_display_26,db4de4095a962680c951cf8670bfff6,display,free_standing,0.85,"A flat-screen TV on a low stand with floor speakers, resting on the floor.",claude-sonnet-5-5,0
+sf_display_27,ed00d5a47a7ddbd5e464ff83d36486e8,display,free_standing,0.95,A monitor or TV with a stand base that rests on a desk or table.,claude-sonnet-5-5,0
+sf_display_28,e6585f8ce05ee27cf8bee374511267d3,display,free_standing,0.95,Computer monitor on a pedestal stand rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_29,eedbd3126dad6abe5de04aad18bd94c3,display,free_standing,0.90,A flat-screen TV with side speakers and a base stand rests on a table or floor.,claude-sonnet-5-5,0
+sf_display_30,f6a08ec163a037c310b3ff08c68acccf,display,free_standing,0.90,A flat-screen TV with a base stand rests on a table or floor.,claude-sonnet-5-5,0
+sf_display_31,fe3e7a35b8a1c06d3bb4a1304fe504d3,display,free_standing,0.95,A monitor on a pedestal stand with a base rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_32,ff8418d110a5fd5211ab369e12343c13,display,free_standing,0.96,A computer monitor with a round base and stand rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_33,f35e818eba233a7734bb689093b9bebf,display,free_standing,0.93,A flat-screen TV with a base stand rests on a table or floor.,claude-sonnet-5-5,0
+sf_display_34,dba7ecbb12fffaebbf61576316934f86,display,free_standing,0.95,A computer monitor with a round base stand rests by itself on a desk.,claude-sonnet-5-5,0
+sf_display_35,f7effbc133537f0aa5d0c95600bf54cb,display,free_standing,0.60,"Flat-panel TV with a small base strip underneath, normally set on a table or stand.",claude-sonnet-5-5,0
+sf_display_36,ecb96d46eca5724fef0411fcb48f0299,display,free_standing,0.95,A computer monitor with a base and stand rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_37,f82e94964e06f23fd6d49cce41472b6e,display,wall_mounted,0.60,"Thin flat panel with bezel and no stand, like a wall-hung TV or picture.",claude-sonnet-5-5,0
+sf_display_38,d9c951f1008183e69755c35f0639c9f5,display,wall_mounted,0.60,Large flat panel with small mounting bracket suggests a wall-fixed light or panel.,claude-sonnet-5-5,0
+sf_display_39,e80b420abf6c590c3841abb8f4ea69aa,display,free_standing,0.95,A monitor-like panel on a flat base stands on a desk by itself.,claude-sonnet-5-5,0
+sf_lamp_20,e13a855926f25ffc5285aeabe3f6e218,lamp,free_standing,0.85,"Looks like a table lamp with a ring-shaped base and cylindrical shade, resting on a surface.",claude-sonnet-5-5,0
+sf_lamp_21,d779977c2417752b815c6de5374a8dd2,lamp,free_standing,0.96,"Table lamp with a round base and conical shade, resting on a table by itself.",claude-sonnet-5-5,0
+sf_lamp_22,fd5f6ab819910a66dc7f95a5a82e36f7,lamp,free_standing,0.97,A desk lamp with a round base that rests on a table by itself.,claude-sonnet-5-5,0
+sf_lamp_23,e062fc06dd5e0e01469ef73f4f6c51df,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.97)",claude
+sf_lamp_24,f274cbff23bda61a85024815e816c655,lamp,free_standing,0.97,A floor lamp with a round base stands upright on the floor by itself.,claude-sonnet-5-5,0
+sf_lamp_25,ef40f27470d99d6fcb8d8c6d4df8143,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.95)",claude
+sf_lamp_26,f4e1a4032b1686cec35131da26f8061a,lamp,free_standing,0.97,Floor lamp with tripod legs stands on the floor by itself.,claude-sonnet-5-5,0
+sf_lamp_27,e0577be012414515fcb8d8c6d4df8143,lamp,free_standing,0.80,A bowl-shaped object that rests on a table or surface by itself.,claude-sonnet-5-5,0
+sf_lamp_28,eaca02e8f065925dbaf5b49ad7809302,lamp,free_standing,0.97,Desk lamp with a round base rests on a table by itself.,claude-sonnet-5-5,0
+sf_lamp_29,e293003f297e155624d1b7c6bfe44fcc,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.93)",claude
+sf_lamp_30,f36cab1570442a83466f97f37dccbde,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.85)",claude
+sf_lamp_31,ed57181b9e7644a3f51f77a6d7299806,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.96)",claude
+sf_lamp_32,dc6c499e71d04971d22730b0728b2fc9,lamp,free_standing,0.95,Arc floor lamp with heavy marble base rests on the floor by itself.,claude-sonnet-5-5,0
+sf_lamp_33,e487374a244b5f03b428462f49e66329,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.90)",claude
+sf_lamp_34,f228f6cd86162beb659dda512294c744,lamp,free_standing,0.93,A table lamp with a drum shade and a wooden base rests on a table.,claude-sonnet-5-5,0
+sf_lamp_35,e6c64600128ca2c176e9713f57a5fcb6,lamp,free_standing,0.97,"Table lamp with a flat metal base and a shade, resting on a table.",claude-sonnet-5-5,0
+sf_lamp_36,e0aa085dfdb0ac03ef3a2c64cef919d0,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or chandelier); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.97)",claude
+sf_lamp_37,d98c3d6304228f36d3cb982c5a53c2d2,lamp,free_standing,0.90,Table lamp with a wide base and a shade rests on a surface.,claude-sonnet-5-5,0
+sf_lamp_38,f8ca4809b68d1ad6157d629c9921fc15,lamp,free_standing,0.97,Banker's desk lamp with a round base rests on a table.,claude-sonnet-5-5,0
+sf_lamp_39,fa9dc903c8324b85e3d605ae370b7c5c,lamp,free_standing,0.80,"Lantern with a base at the bottom, meant to sit on a surface.",claude-sonnet-5-5,0
+sf_loudspeaker_20,f0d27525fa81798d982acd4b5c0a58b0,loudspeaker,free_standing,0.80,Boxy radio or appliance-like object with a knob; normally rests on a table or shelf.,claude-sonnet-5-5,0
+sf_loudspeaker_21,e0c6692e0af5dda1459a1795a6d0c69f,loudspeaker,lies_flat,,"A bare speaker driver (basket, cone, magnet), not an LED bulb; loose, it rests on its magnet or its rim.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.60)",claude
+sf_loudspeaker_22,ec9938becbd706dc8dcc38f589890f0,loudspeaker,free_standing,0.50,Upright gray slab with a flat yellow base looks like a stand resting on a surface.,claude-sonnet-5-5,0
+sf_loudspeaker_23,ccffe9befaec2d1c4ffa46d1fcb77f51,loudspeaker,free_standing,0.90,Boxy speaker/subwoofer enclosure sits on the floor by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_24,f75f60a086094c27e5096e2c6dd4fe11,loudspeaker,free_standing,0.93,A speaker/subwoofer cabinet that sits on a floor or table by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_25,dbfcda5d40ebc2148bbd829479b32606,loudspeaker,free_standing,0.90,Cube-shaped subwoofer speaker cabinet that sits on the floor by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_26,fe13f67712bc5e4a1b02cde7e81f0fc3,loudspeaker,free_standing,0.90,A box-shaped speaker that normally rests on a floor or shelf by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_27,f0629a8139a9ba04f398d0c5832df00e,loudspeaker,free_standing,0.93,A tall floor speaker cabinet stands upright on the floor by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_28,e5012f54d03b863ecfd43bf63e641a70,loudspeaker,free_standing,0.93,Tall floor-standing speaker cabinet that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_29,e3a37b904381c61a46407779dbd69b2d,loudspeaker,free_standing,0.80,"Wooden box-like object, resembling a cajon or small cabinet, rests on the floor.",claude-sonnet-5-5,0
+sf_loudspeaker_30,f529e7d74d5ec3d9a1bb636e72c59b32,loudspeaker,free_standing,0.85,A wooden rectangular block like a pedestal or stool rests upright on the floor by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_31,fae47d104b9111aafd949ebbd292d47,loudspeaker,free_standing,0.70,"Tall pillar-like block with a light-like circle near the top, resembling a bollard or column standing on the ground.",claude-sonnet-5-5,0
+sf_loudspeaker_32,e2d6a0851b9357141574d21c0c95092f,loudspeaker,free_standing,0.97,Tall floorstanding speaker tower rests on the floor on its base or feet.,claude-sonnet-5-5,0
+sf_loudspeaker_33,fb2755146e61262fd50505ee01b106d8,loudspeaker,free_standing,0.93,A wooden speaker cabinet that normally sits on a floor or table by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_34,cefdbfba01e3128920363e2561dd589a,loudspeaker,free_standing,0.93,A speaker/subwoofer boombox unit that rests on a floor or table by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_35,f57b269b91e369f07b646fca2237eb6,loudspeaker,free_standing,0.96,Tower floor-standing speaker with a base plinth rests on the floor by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_36,f6cccbb93c35fcaed49b96b9f2811c7d,loudspeaker,free_standing,0.93,A floor-standing speaker cabinet with wood veneer finish rests on the floor by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_37,f4308c030df7d027ced68ac20944148,loudspeaker,free_standing,0.93,"Home audio system with speakers and a low cabinet, rests on floor or table.",claude-sonnet-5-5,0
+sf_loudspeaker_38,cc88df1c3cfac12a99db62650613bd48,loudspeaker,lies_flat,,"A bare speaker driver with no cabinet; it cannot stand on its edge, and loose it rests on its magnet or its rim.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was free_standing (claude-sonnet-5-5, 0.40)",claude
+sf_loudspeaker_39,d5e77992b28da2729c90f715a36a51dd,loudspeaker,free_standing,0.96,Guitar amplifier speaker cabinet sits upright on the floor by itself.,claude-sonnet-5-5,0
+sf_rifle_20,e24570b7293756b7cc34b900bb2492e,rifle,handheld,0.80,A sniper rifle is carried and aimed by hand; the bipod is only an occasional rest.,claude-sonnet-5-5,0
+sf_rifle_21,e3dae8ffcbcc498c935777dcb8deec2d,rifle,handheld,0.93,"The object is a rifle-like firearm, which is held and carried in the hands.",claude-sonnet-5-5,0
+sf_rifle_22,fef082ee4cbfecc4a65322353bdd17ff,rifle,handheld,0.90,"A sniper rifle is carried and held by hand, shouldered when fired; bipod is only auxiliary.",claude-sonnet-5-5,0
+sf_rifle_23,f54a04aa65598c3cbd32f07d6724eb4,rifle,handheld,0.93,A rifle with scope is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_24,d0f3ee45d483cd659f433921788191f3,rifle,handheld,0.95,A rifle with a suppressor and optic is held and carried in the hands.,claude-sonnet-5-5,0
+sf_rifle_25,fe9777c5bc60bc393554ccf8c30febe7,rifle,handheld,0.93,"Object is a rifle-like firearm with grip, magazine and barrel, carried and held in hands.",claude-sonnet-5-5,0
+sf_rifle_26,e57dab2d63693b0280c2e60c312b0f09,rifle,handheld,0.95,A suppressed assault rifle with a folding stock is held and aimed by hand.,claude-sonnet-5-5,0
+sf_rifle_27,ff5319e43471e9294b49cd65dfcc3a9a,rifle,handheld,0.95,"A submachine gun-like firearm with grip and magazine, held and fired in the hands.",claude-sonnet-5-5,0
+sf_rifle_28,e4ddaed36daa1742fa9ff575e691c052,rifle,handheld,0.97,"Submachine gun with suppressor and folding stock, held and fired in the hands.",claude-sonnet-5-5,0
+sf_rifle_29,d2aef97be32d8118433d7c8e9cebd7c2,rifle,handheld,0.95,"The object is a rifle, which is carried and held in the hands when used.",claude-sonnet-5-5,0
+sf_rifle_30,ed1e56bac79b13df0e1c0df18936d05,rifle,handheld,0.95,A rifle is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_31,ffe08785458e09666314c3b6a3a65519,rifle,handheld,0.95,"It is a rifle-type firearm, which is held and carried by the user.",claude-sonnet-5-5,0
+sf_rifle_32,f8aedbd628e010a64033826da8c9e89d,rifle,handheld,0.93,"The object is a rifle, which is carried and held in the hands when used.",claude-sonnet-5-5,0
+sf_rifle_33,d0062058d4eeaafe494dcb92319db1d8,rifle,handheld,0.95,"The object is an AK-style rifle, which is carried and held in the hands when used.",claude-sonnet-5-5,0
+sf_rifle_34,ca8c360dd014910ccc34b900bb2492e,rifle,handheld,0.93,A firearm (machine gun/rifle) is held and aimed by hand.,claude-sonnet-5-5,0
+sf_rifle_35,d9aea67e3209d6aa1153b2cafc57da88,rifle,handheld,0.96,"It is a rifle-style firearm with grip and foregrip, held and aimed by hand.",claude-sonnet-5-5,0
+sf_rifle_36,ebd426ae34b743f4a50ef3fc203c6ba0,rifle,handheld,0.95,"Pistol-grip device with a barrel and rail, designed to be held and aimed by hand.",claude-sonnet-5-5,0
+sf_rifle_37,d96e0f2fdcdfc47cf1cb19f636b1c2bd,rifle,handheld,0.90,"It is a rifle-like firearm with a stock and bipod, carried and held when used.",claude-sonnet-5-5,0
+sf_rifle_38,da6a91e6557973ba78dd5400499d0e7a,rifle,handheld,0.85,"Looks like a rifle with scope and barrel, held in hands when used.",claude-sonnet-5-5,0
+sf_rifle_39,f06f841de5e202e5a50ef3fc203c6ba0,rifle,handheld,0.93,"It is a rifle-like firearm model, carried and held in the hands when used.",claude-sonnet-5-5,0
+sf_sofa_20,e2ea1cd546d6cb4b94db33559ec0df30,sofa,free_standing,0.97,"It is a sofa, which rests on the floor by itself.",claude-sonnet-5-5,0
+sf_sofa_21,e9821fb7af7db92b26f6c8b5b75f0ee9,sofa,free_standing,0.98,An armchair rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_sofa_22,fd2449fd2aa8b142febad4f49b26ec52,sofa,free_standing,0.98,A sofa rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_sofa_23,f96f7bc4d005a88db38d1ee17ad4a4a1,sofa,free_standing,0.98,"It is a sofa, which rests on the floor on its own base.",claude-sonnet-5-5,0
+sf_sofa_24,cc7b690e4d86b471397aad305ec14786,sofa,free_standing,0.80,Looks like a bench or sofa with curved backrest that rests on the floor.,claude-sonnet-5-5,0
+sf_sofa_25,e9ffbfa88c9bf2662f3a69b1a6aa6812,sofa,free_standing,0.70,Low box-shaped cabinet or shelf unit that rests on the floor.,claude-sonnet-5-5,0
+sf_sofa_26,eaeaa6879cb8f5193a9b2e04441ce376,sofa,free_standing,0.95,A low armchair or sofa with metal legs that rests on the floor.,claude-sonnet-5-5,0
+sf_sofa_27,e5b0d8cabce54f524b3c42e318f3affc,sofa,free_standing,0.97,It is a sectional sofa that rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_sofa_28,db8c451f7b01ae88f91663a74ccd2338,sofa,free_standing,0.95,"It looks like a sofa or chaise with a gray cushion, resting on the floor.",claude-sonnet-5-5,0
+sf_sofa_29,f7efea85176f8cd01f274b4885739ec6,sofa,free_standing,0.99,A sofa rests on the floor on its own base or legs.,claude-sonnet-5-5,0
+sf_sofa_30,d6f7727a3e5736437b9c6deef486a7d8,sofa,free_standing,0.97,It is a sofa or loveseat with a wooden frame that rests on the floor.,claude-sonnet-5-5,0
+sf_sofa_31,e233f53558015ba4f05a611b5fe35f32,sofa,free_standing,0.98,L-shaped sectional sofa rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_sofa_32,dc6308addc91fd9eb9e8bdc9c4a49aa2,sofa,free_standing,0.97,The object is a sofa/couch that rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_sofa_33,dd375d24e534101b33f2b52ebeafcf18,sofa,free_standing,0.95,Striped bench or sofa seat that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_34,cc906e84c1a985fe80db6871fa4b6f35,sofa,free_standing,0.99,A sofa rests on the floor on its own base or legs.,claude-sonnet-5-5,0
+sf_sofa_35,f644e0ae72dbe83d72ff9ec64cb596d,sofa,free_standing,0.98,L-shaped sectional sofa rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_36,f551048075b5042d7d6d37ceb4807b31,sofa,free_standing,0.98,A sofa rests on the floor on its own legs or base.,claude-sonnet-5-5,0
+sf_sofa_37,df7cced6f0e5e65c26e55d59015dabc6,sofa,free_standing,0.98,A sofa rests on the floor on its own base or legs.,claude-sonnet-5-5,0
+sf_sofa_38,e922a4ef330ad87ca37f3fc191551700,sofa,free_standing,0.93,L-shaped sectional sofa that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_39,d7af346415eebe008f36404f302c9440,sofa,free_standing,0.99,A green sofa with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_20,db32d69c5b2c77ba51b5726fdf67f095,table,free_standing,0.98,A wooden table or stool with four legs that rests on the floor.,claude-sonnet-5-5,0
+sf_table_21,dc6f030d9ee566a5dcfcef693e7ec696,table,free_standing,0.98,A two-tier work table with legs (some with casters) rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_22,d073f58c96c17aca95786b1c8687acc,table,free_standing,0.98,A wooden coffee table with legs that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_23,e97089561bcb8e85833c6c72c4b62a4d,table,free_standing,0.99,A wooden table with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_24,e407b3cb5cbd7d4fe0f0631862fa9bfa,table,free_standing,0.98,A wooden coffee table with four legs that rests on the floor.,claude-sonnet-5-5,0
+sf_table_25,dc956d4dc6982188febad4f49b26ec52,table,free_standing,0.98,A round coffee table with a metal base stands on the floor by itself.,claude-sonnet-5-5,0
+sf_table_26,f7449ab20f45bcbab1b6b0c5ddacb607,table,free_standing,0.90,A table with a wooden top and a central pedestal base rests on the floor.,claude-sonnet-5-5,0
+sf_table_27,d1b34fc25b5ed4e42fa77440dcb93214,table,free_standing,0.98,A round coffee table with a wire frame base that rests on the floor.,claude-sonnet-5-5,0
+sf_table_28,ed59907918516bbb4c24aa998833ed98,table,free_standing,0.98,A four-legged table that stands on the floor by itself.,claude-sonnet-5-5,0
+sf_table_29,ce88f6aa0e43bf8811099baf02792d0b,table,free_standing,0.97,It is a low wooden desk or table with drawers that rests on the floor.,claude-sonnet-5-5,0
+sf_table_30,d6410c33772aa719dcafa176d8811639,table,free_standing,0.98,A coffee table with a lower shelf rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_table_31,d14bcc93169f80d9b2d5d82056287083,table,free_standing,0.97,A workshop machine table with cabinet and casters rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_32,ea89750a67ae2335b9315f9098d51eae,table,free_standing,0.93,"Low coffee table or cabinet with drawer, rests on the floor by itself.",claude-sonnet-5-5,0
+sf_table_33,d064b468c3cf683cedf48f9fa39262b,table,free_standing,0.98,A desk with four legs that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_34,e78e481200b9c01323720b60324690f9,table,free_standing,0.98,A table with four wooden legs that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_35,eb6ded7c35e0a3f69856fa70a578baeb,table,free_standing,0.98,Console table with four legs and cross brace rests on the floor.,claude-sonnet-5-5,0
+sf_table_36,e6cb8965b985b8a07eec403e4de3e723,table,free_standing,0.98,A table with four legs and a lower shelf rests on the floor.,claude-sonnet-5-5,0
+sf_table_37,ffb7b155cea1159a3a8e4d3441f2dd18,table,free_standing,0.97,A bent-plywood coffee table that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_38,fd8cffbc99f7388e4f2b9e837678be87,table,free_standing,0.97,Low coffee table with a frame base rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_39,d6dbb647d85df780615b3e12f53b391d,table,free_standing,0.97,A small table or console with four legs that rests on the floor.,claude-sonnet-5-5,0
+sf_telephone_20,fd3c1ac6cd1f94bd3982f71b09380baa,telephone,handheld,0.80,"A thin tablet-like device with a screen, normally held in the hand.",claude-sonnet-5-5,0
+sf_telephone_21,e9352850a60bbee4975308da62ab2e39,telephone,lies_flat,0.60,"Thin rectangular slab resembling a smartphone, which normally rests on its back.",claude-sonnet-5-5,0
+sf_telephone_22,d51e5d7eae216c9ef1cb19f636b1c2bd,telephone,lies_flat,0.60,"Thin slab resembling a smartphone, which normally rests flat on its back.",claude-sonnet-5-5,0
+sf_telephone_23,f973c91a4c239da9dd14866f469b6370,telephone,lies_flat,0.50,"Looks like a keypad mobile phone, which normally rests flat on its back when not held.",claude-sonnet-5-5,0
+sf_telephone_24,f9bc179b45d2e5ffc55273be8e22f2c,telephone,lies_flat,,"A curved phone handset; it rests on its back, it does not stand upright.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was free_standing (claude-sonnet-5-5, 0.40)",claude
+sf_telephone_25,d7b2a9546b6f68bfd0659574aaccef0b,telephone,lies_flat,0.60,"A mobile phone normally rests on its back on a surface, per the category example.",claude-sonnet-5-5,0
+sf_telephone_26,efed528241cd773fa2c7c5886f4bbc93,telephone,lies_flat,0.40,"Thin rounded rectangular slab with phone-like proportions, normally resting on its back.",claude-sonnet-5-5,0
+sf_telephone_27,e9ef88d72ead910b8b431083b6191e2,telephone,lies_flat,,"A plain slab phone with a rounded top; it rests on its back, it does not stand upright.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was free_standing (claude-sonnet-5-5, 0.35)",claude
+sf_telephone_28,d61ddb57397143e38d03482ac0270137,telephone,lies_flat,0.60,Coffin-shaped slab normally rests horizontally on its back.,claude-sonnet-5-5,0
+sf_telephone_29,e1a4ea72b1f98e92d265c94f4d41d924,telephone,lies_flat,0.60,"Looks like a candy-bar mobile phone with keypad, which normally rests flat.",claude-sonnet-5-5,0
+sf_telephone_30,f760cdb0f8cbc6fa3c28e819722231b4,telephone,lies_flat,0.55,Mobile phone; the category list names phones as resting on their back.,claude-sonnet-5-5,0
+sf_telephone_31,e4d794e92cd098d740dec81c6722f67f,telephone,lies_flat,0.40,"Slim slab resembling a phone or remote, which usually rests flat when not in use.",claude-sonnet-5-5,0
+sf_telephone_32,fd1dd7c841cd9cf51f05b3da5aad55f7,telephone,handheld,0.50,Thin rounded slab resembling a tablet or small device held in the hand.,claude-sonnet-5-5,0
+sf_telephone_33,da24f27173874672ed7485a1aa598365,telephone,lies_flat,0.55,Keypad mobile phone; a phone normally rests on its back when not in use.,claude-sonnet-5-5,0
+sf_telephone_34,dca3f5a8ab0b850c8c8e7e9e3310fb01,telephone,lies_flat,0.55,Flip mobile phone; the category list names phones as resting on their back.,claude-sonnet-5-5,0
+sf_telephone_35,e870d160aab8a55f1a696e9ae9fac3ba,telephone,lies_flat,0.50,"Black rounded slab resembling a phone, which normally rests on its back.",claude-sonnet-5-5,0
+sf_telephone_36,d4407c240737b0c73455cac94a339dea,telephone,lies_flat,,"A slider phone shown half open (screen over keyboard), not a wall-mounted screen; it rests on its back.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-01; was wall_mounted (claude-sonnet-5-5, 0.40)",claude
+sf_telephone_37,fa21f65c051ea2577500d68c500fdb4b,telephone,lies_flat,0.55,"A phone with a screen and keypad, normally resting on its back when not in use.",claude-sonnet-5-5,0
+sf_telephone_38,d41b332b9e6efddaa0eb5a85db887292,telephone,lies_flat,0.60,A smartphone normally rests flat on its back on a table when not held.,claude-sonnet-5-5,0
+sf_telephone_39,e8c4ef4c74c631e83628c1e9941a8ab9,telephone,lies_flat,0.50,Slim rounded-rectangle slab resembling a phone; normally rests on its back.,claude-sonnet-5-5,0
+sf_watercraft_20,da675d2149827fe56ba3edb0853a984f,watercraft,airborne_or_afloat,0.97,"It is a sailboat, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_21,e2f4c0d1c8b6e26549e3c7e37819c26e,watercraft,airborne_or_afloat,0.97,"The object is a motorboat, which floats on water in normal use.",claude-sonnet-5-5,0
+sf_watercraft_22,fda1e57da58ec9bee88464b900e0eced,watercraft,airborne_or_afloat,0.85,"Looks like a kayak with paddle, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_23,d49066858c55d7b021d7ca6ede0e9373,watercraft,airborne_or_afloat,0.80,"Looks like a red speedboat hull with a windshield, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_24,e1a43edb6152a3726e23bf72aec61fd1,watercraft,airborne_or_afloat,0.93,"The object is a ship with a hull and mast, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_25,dcaf4238da8ef379106f24d0bacaba69,watercraft,airborne_or_afloat,0.97,"The object is a cargo ship, which floats on water in normal use.",claude-sonnet-5-5,0
+sf_watercraft_26,e951df8d8d2f6ebc96f165bae5f0d61a,watercraft,airborne_or_afloat,0.90,Aircraft carrier model with flat deck and island; ships float on water.,claude-sonnet-5-5,0
+sf_watercraft_27,fdddf0bea9cc33ae81d9d9b1473043a2,watercraft,airborne_or_afloat,0.85,Looks like a ship hull with pointed bow and superstructure; ships float.,claude-sonnet-5-5,0
+sf_watercraft_28,ee09bd0664e0a02292b9fcc49a614e2b,watercraft,airborne_or_afloat,0.97,"The object is a ship, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_29,e0fc9177fe0aab2fb50d0c6a0c254040,watercraft,airborne_or_afloat,0.60,"A sailboat floats on water; this one looks like a model, but the object class is a boat.",claude-sonnet-5-5,0
+sf_watercraft_30,f8b80289dbba94bdb7002bddf0942f8e,watercraft,airborne_or_afloat,0.93,A sailing ship with masts and sails floats on water.,claude-sonnet-5-5,0
+sf_watercraft_31,db3a31bb1fb188c727ca48a52046110e,watercraft,airborne_or_afloat,0.97,"The object is a ship or ferry, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_32,daa1781b81a74852bddd6eea3463dff0,watercraft,airborne_or_afloat,0.97,"The object is a ferry or catamaran boat, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_33,e1e3c053f4b4f1405e45696ec6d1a105,watercraft,airborne_or_afloat,0.97,A sailboat with hull and sail floats on water.,claude-sonnet-5-5,0
+sf_watercraft_34,d3043fff20dad5c41dc762869682f4f,watercraft,airborne_or_afloat,0.95,The object is a yacht or cruise ship that floats on water.,claude-sonnet-5-5,0
+sf_watercraft_35,d45f39e14c365801892294bafc22e040,watercraft,airborne_or_afloat,0.97,"The object is a motor boat, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_36,d608bdcd8a87f3af7d2dc2b4ad06dc44,watercraft,airborne_or_afloat,0.97,"It is a sailing ship with masts and rigging, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_37,e0845c8579c5d4acc3e7754d5a998758,watercraft,airborne_or_afloat,0.40,"Elongated, pointed, smooth hull-like shape resembles a boat or canoe hull.",claude-sonnet-5-5,0
+sf_watercraft_38,e2446b9f4b9fb179f525bb02d30fbbfe,watercraft,airborne_or_afloat,0.93,"A catamaran-style boat with twin hulls and a mast, designed to float on water.",claude-sonnet-5-5,0
+sf_watercraft_39,cdfe819679f7c2e2916576b265053633,watercraft,airborne_or_afloat,0.95,The object is a yacht or ship hull that floats on water.,claude-sonnet-5-5,0
+sf_airplane_40,df6aae66a8c378ae9029a69fa5fc9ad,airplane,airborne_or_afloat,0.93,"The object is an airliner, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_41,dc3bfc83bc2d1db643afdb9c81ff2967,airplane,airborne_or_afloat,0.90,"It is an airplane, a turboprop aircraft that flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_42,f998bb1b62da4d06d3a1a47fb9b678,airplane,airborne_or_afloat,0.95,"The object is a passenger jet airplane, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_43,e41bbd12896cdc724d210d9468aedaf2,airplane,airborne_or_afloat,0.95,"The object is a commercial airliner, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_44,e452189bb7bd6617ef7cbef6334698fc,airplane,airborne_or_afloat,0.95,"A twin-engine jet fighter aircraft, like a Me 262, is designed to fly.",claude-sonnet-5-5,0
+sf_airplane_45,e31da3ac74fa3c0c23db3adbb2f1dce,airplane,airborne_or_afloat,0.93,"The object is an airliner, which normally flies through the air.",claude-sonnet-5-5,0
+sf_airplane_46,e416ba617d5388401b0d75a1d7e2d58,airplane,airborne_or_afloat,0.85,"Resembles a spacecraft or aircraft with fuselage, wings, and tail fin.",claude-sonnet-5-5,0
+sf_airplane_47,da5fda29d2415fb09d92b4de623f5639,airplane,airborne_or_afloat,0.93,"The object is a commercial airliner, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_48,e60b86c7a4015490e5a760ec65004efd,airplane,airborne_or_afloat,0.90,"It is a passenger airplane, which normally flies through the air.",claude-sonnet-5-5,0
+sf_airplane_49,da7354a90e6596e6139336f03eb955d2,airplane,airborne_or_afloat,0.90,"It is a propeller aircraft (a P-51 Mustang-style plane), which normally operates by flying.",claude-sonnet-5-5,0
+sf_airplane_50,e3dd7fd80f9e53be6ec2a8147a044691,airplane,airborne_or_afloat,0.93,"The object is a fighter jet aircraft, which flies.",claude-sonnet-5-5,0
+sf_airplane_51,f26ea1a00455f44fb88e2a19106395c2,airplane,airborne_or_afloat,0.93,"It is a small jet aircraft, which flies in normal use.",claude-sonnet-5-5,0
+sf_airplane_52,e52f08852429e6117dc01d89d8a05b74,airplane,airborne_or_afloat,0.95,"It is a commercial airliner, which flies through the air in normal use.",claude-sonnet-5-5,0
+sf_airplane_53,f562ff06e51e573e42979ff355194f16,airplane,airborne_or_afloat,0.93,"It is a fighter jet, an aircraft that flies.",claude-sonnet-5-5,0
+sf_airplane_54,e4e98f8654d29536dc858dada15498d2,airplane,airborne_or_afloat,0.95,"The object is a commercial airliner, which flies through the air in normal use.",claude-sonnet-5-5,0
+sf_bench_40,f1102a11687f3451f4fb4dee5181bee,bench,free_standing,0.97,A backless slatted metal bench stands on its own legs on the ground.,claude-sonnet-5-5,0
+sf_bench_41,e60121b8e4ef137bad5067eac75a07f7,bench,free_standing,0.90,A bench with two post legs stands on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_42,e66730e74570d0016e90d42867af9dbd,bench,free_standing,0.97,A bench with legs and armrests rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_43,eb06da40812adaa9542357877f3143f8,bench,free_standing,0.98,A wooden bench rests on the ground on its own legs.,claude-sonnet-5-5,0
+sf_bench_44,cb30a5a8df3007f6f4fb4dee5181bee,bench,free_standing,0.97,A backless park bench with armrests that rests on the ground on its own legs.,claude-sonnet-5-5,0
+sf_bench_45,cff15ed24c45878b3567b82c74e275b4,bench,free_standing,0.98,A wooden bench with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_bench_46,f1fe8c6c1f9f28321739c3c7bfb786a5,bench,free_standing,0.98,A park bench with wooden slats and concrete supports rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_47,d23ca8dad2064c4ad5067eac75a07f7,bench,free_standing,0.93,A perforated-seat bench with end supports that rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_48,f95f1121136052bcd4d8765e3910f617,bench,free_standing,0.98,A park bench with cast-iron legs rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_49,ff7a08ac16701dcec0277fc71766d822,bench,free_standing,0.98,A wooden bench with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_bench_50,d8fe288f137ccddc1c57d18f89ad9dc3,bench,free_standing,0.98,A bench with legs rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_51,d94b57d9a5d0b3732056b4bd5d870b47,bench,free_standing,0.97,A park bench with legs that rests on the ground by itself.,claude-sonnet-5-5,0
+sf_bench_52,f5ca026c6cb2b06b56be5749887a17a3,bench,free_standing,0.97,"A bench with wooden slat seat, backrest, armrests and metal legs rests on the ground.",claude-sonnet-5-5,0
+sf_bench_53,c9ca9b7317ac41b82168e5dee0d7f21,bench,free_standing,0.97,"A two-seat bench with a side table and legs, standing on the floor.",claude-sonnet-5-5,0
+sf_bench_54,e8ff891162fa20607572046550aace88,bench,free_standing,0.98,A bench rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_cabinet_40,b50c25e6b5447714e90f8ac2c1271ce3,cabinet,free_standing,0.97,A wooden chest of drawers that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_41,c9576be714b6cf2d219113a79b8c092d,cabinet,free_standing,0.85,Tall glass-fronted cabinet or display case that stands on the floor on its own base.,claude-sonnet-5-5,0
+sf_cabinet_42,bb9ac4b110f7ed3815dd7d7985e749c1,cabinet,free_standing,0.98,Tall chest of drawers that stands on the floor on its own legs.,claude-sonnet-5-5,0
+sf_cabinet_43,c09fe6e32490f4511b17743c18fb63dc,cabinet,free_standing,0.97,A white storage chest or toy box that rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_cabinet_44,c55eef8d5b4d3db563b3c67777442463,cabinet,free_standing,0.93,A drawer cabinet or base unit that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_45,cb506ccfb07faa60f51f77a6d7299806,cabinet,free_standing,0.98,"A bombe-style chest of drawers with legs, standing on the floor.",claude-sonnet-5-5,0
+sf_cabinet_46,b4e35d962847fb8e86d53ab0fe94e911,cabinet,free_standing,0.95,A cabinet or sideboard that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_47,df74daf1f96515bf9b849da658b46825,cabinet,free_standing,0.96,Tall bookcase cabinet with shelves and doors rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_48,b6b378a05bf6982b70c33714b19283df,cabinet,free_standing,0.93,"Tall cabinet/shelving unit with drawers and doors, stands on the floor by itself.",claude-sonnet-5-5,0
+sf_cabinet_49,d9e69e6cd318d34380d6227ff9b21190,cabinet,free_standing,0.90,"Tall rectangular cabinet-like object with flat top, stands on the floor by itself.",claude-sonnet-5-5,0
+sf_cabinet_50,c4fd6d64caa1e371c59350d819542ec7,cabinet,free_standing,0.95,A cabinet or sideboard with shelves that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_cabinet_51,ca15dd33a276b636d1fef881bd33f613,cabinet,free_standing,0.93,A tall wardrobe or cabinet with sliding doors that stands on the floor.,claude-sonnet-5-5,0
+sf_cabinet_52,d77dd358b31497aae2f840a8b8c7384c,cabinet,free_standing,0.82,"Tall glass-door cabinet with shelves, resting on the floor like a bookcase or pantry.",claude-sonnet-5-5,0
+sf_cabinet_53,bde4addb689c2ba55841240ed5c62c36,cabinet,free_standing,0.95,A tall dresser or cabinet with drawers that rests on the floor.,claude-sonnet-5-5,0
+sf_cabinet_54,c184edddd3530a8161e1dc6d433ab6c3,cabinet,free_standing,0.97,Bookcase with drawers; stands on the floor by itself.,claude-sonnet-5-5,0
+sf_car_40,d6847a8f61428cbee587ba80eb5e6fe7,car,free_standing,0.97,A pickup truck rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_41,f802338f4fe10a8111282fa9a1fee011,car,free_standing,0.97,A car (SUV) rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_42,d4ba7f5260cc3c555a354e9c4c05993b,car,free_standing,0.97,A truck rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_43,f7cca46c4c8efdc6fa5eb13ccb8cd2c6,car,free_standing,0.97,A race car rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_44,ec337bacb5a1e60640c0ef79c47276fa,car,free_standing,0.95,It is a toy-like sports car that rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_45,f1c277f7fc421492fbe59dad8284dc0,car,free_standing,0.97,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_46,d40be55005dd4cb884ccdf529614144,car,free_standing,0.97,A car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_47,eb1d1ac801d6bafbf949c235bf4afe6e,car,free_standing,0.97,A pickup truck rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_48,fcd6225c3965d7b42a84c9dfab949065,car,free_standing,0.97,A small car rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_49,faa4966b6ec2ecb7a0466428c12ec98a,car,free_standing,0.97,A pickup truck is a car that rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_50,ddd348f39b8bb87884b1aa0ed7e58be1,car,free_standing,0.98,A pickup truck rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_51,eeac3253fc4c0b429092ea6b09901598,car,free_standing,0.97,"The object is a station wagon car, which rests on its wheels on the ground.",claude-sonnet-5-5,0
+sf_car_52,e09c2528f56f04d03e241901f2025878,car,free_standing,0.98,A pickup truck rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_car_53,f1b928427f5a3a7fc6d5ebddbbbc39f,car,free_standing,0.97,It is a sports car that rests on its wheels on the ground.,claude-sonnet-5-5,0
+sf_car_54,d832626f2bee7407290fad8e3fdaf4fe,car,free_standing,0.97,A pickup truck rests on its own wheels on the ground.,claude-sonnet-5-5,0
+sf_chair_40,e63546037077f0847dee16617fd6925f,chair,free_standing,0.98,It is a chair that rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_chair_41,eeef39917dd113e053624ac0db0f7e5b,chair,free_standing,0.98,Office lounge chair with a swivel base rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_42,d64b2ba9f1f35362cffd61677456447e,chair,free_standing,0.99,A director's chair rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_chair_43,e9651bd689ba5c14713decb1a0563b12,chair,free_standing,0.98,It is a chair that rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_chair_44,e158f7ba6828db5c654ea6737b0d3597,chair,free_standing,0.99,It is a chair with four legs that rests on the floor.,claude-sonnet-5-5,0
+sf_chair_45,eadb3d38d02343ba4d2a756b9ed2c425,chair,free_standing,0.99,A chair stands on its own legs on the floor.,claude-sonnet-5-5,0
+sf_chair_46,ff546450fb0bd81f6e7c5546c1dbd220,chair,free_standing,0.98,It is a rattan armchair that rests on the floor by its own legs.,claude-sonnet-5-5,0
+sf_chair_47,d661b52c3763eec020768660cf080d12,chair,free_standing,0.99,It is a wooden armchair that rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_chair_48,e1092c9dfe55273876f83644d71a31ee,chair,free_standing,0.99,A wooden armchair rests on the floor on its own four legs.,claude-sonnet-5-5,0
+sf_chair_49,e052eaa1d5bbe795ded10515704c9720,chair,free_standing,0.98,A chair with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_50,cc2639f8c584001a922dfe32810651d0,chair,free_standing,0.98,"It is a chair, which rests on the floor on its own legs.",claude-sonnet-5-5,0
+sf_chair_51,f2c1f929f451753de4ee93147efa8cb1,chair,free_standing,0.99,It is a chair with four legs that rests on the floor.,claude-sonnet-5-5,0
+sf_chair_52,ce474d7c415941acfebad4f49b26ec52,chair,free_standing,0.98,A sofa or armchair rests on the floor by itself.,claude-sonnet-5-5,0
+sf_chair_53,d9aa42439dc6f1b1c63608961819b578,chair,free_standing,0.40,Oval ring base with a raised back fin resembles an abstract chair or stool resting on the floor.,claude-sonnet-5-5,0
+sf_chair_54,cc665438c4f7baab137d9700e13a503f,chair,free_standing,0.98,Armchair with a metal frame rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_display_40,dbc61cbed5f7f2b33c1abb78f1519c49,display,free_standing,,"An open laptop resting on its base, as the laptops among the earlier test objects are labelled.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was handheld (claude-sonnet-5-5, 0.50)",claude
+sf_display_41,e2e40536be6daf7615000ab5e56184f5,display,free_standing,0.97,Upright arcade cabinet that stands on the floor by itself.,claude-sonnet-5-5,0
+sf_display_42,dab9064d7c98acaec5aa65dab0a56ab7,display,ceiling_hung,,"A screen hanging from a ceiling mount (pole and top plate); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.60)",claude
+sf_display_43,f5f5e872bf70f59983f551e0fd7d32ac,display,free_standing,0.96,Computer monitor on a round pedestal base rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_44,fdf3953c665c36fdeb47c06d7d8c2d65,display,free_standing,0.95,A computer monitor with a flat base stand rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_45,df81df82811b2b2fe2d8a7cb76d59615,display,free_standing,0.93,A TV stand or entertainment unit with shelves that rests on the floor.,claude-sonnet-5-5,0
+sf_display_46,e477ab5ea25f171172249e3f2c8f56f7,display,free_standing,0.95,A monitor or TV on a round base stand rests on a desk or table.,claude-sonnet-5-5,0
+sf_display_47,f06cab8286ad4f7cecb44abbf263be08,display,free_standing,0.93,A computer monitor with a round base stand sits on a desk by itself.,claude-sonnet-5-5,0
+sf_display_48,fdf5375eea4c3858498a04ba00344041,display,free_standing,0.80,"A flat panel held upright by a small base, like a monitor or screen on a stand.",claude-sonnet-5-5,0
+sf_display_49,de66399eb8aaaad44913c6e8e05bb2fb,display,free_standing,0.85,"A flat screen on an oval base, like a monitor on a stand, rests on a desk.",claude-sonnet-5-5,0
+sf_display_50,f2a27af5dba2217a38a57abd4646e319,display,free_standing,0.90,Block-shaped stool or ottoman-like furniture that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_display_51,df8e098d4dbcb5b2ccc4d915989bc424,display,free_standing,0.95,A monitor or TV on a base stand rests on a desk or table.,claude-sonnet-5-5,0
+sf_display_52,dbff3b6424b743f6ec7770a2628afd7b,display,free_standing,0.96,A computer monitor on a round base stand rests on a desk by itself.,claude-sonnet-5-5,0
+sf_display_53,ea58a7f6955d740fd18c7d7f7c43f51,display,free_standing,0.85,Screen mounted on a low box-like base that rests on the floor.,claude-sonnet-5-5,0
+sf_display_54,fc314f1e3325a47af287ec53a469521,display,wall_mounted,0.80,"Thin flat panel with no stand or base, resembling a wall-hung screen or panel.",claude-sonnet-5-5,0
+sf_lamp_40,e5fa327c14553b11e589b08489d157d,lamp,free_standing,0.93,"Table lamp with a base and tilted reflector shade, rests on a table.",claude-sonnet-5-5,0
+sf_lamp_41,d8b33b356591441f23d2ff62625c9fe7,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or lantern); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.90)",claude
+sf_lamp_42,fff6acd5b543ae02a9bdc22a1e02e82,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or lantern); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.97)",claude
+sf_lamp_43,e0e365a2927a7a73bafad60030e6ab60,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or lantern); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.95)",claude
+sf_lamp_44,fc03629860dfd3608ecdcdc5181b3655,lamp,free_standing,0.90,Looks like a chair or stool with a wide hourglass base resting on the floor.,claude-sonnet-5-5,0
+sf_lamp_45,d385523f0cd93d48d6084fb53091249,lamp,free_standing,0.93,A desk lamp with a round base and a curved red arm rests on a table.,claude-sonnet-5-5,0
+sf_lamp_46,d59202f9d1504c8cc65f1ed6a348c8a9,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or lantern); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.95)",claude
+sf_lamp_47,ffc3e351b9ae77b0d42b9650f19dd425,lamp,wall_mounted,0.72,"Rounded shade on a short arm with a circular wall plate, like a sconce.",claude-sonnet-5-5,0
+sf_lamp_48,f8d4e335655da8855e1d47baa7986b2b,lamp,free_standing,0.93,"Table lamp with a faceted base and shade, rests on a table by itself.",claude-sonnet-5-5,0
+sf_lamp_49,dbe5479ef7f6c752eb1f13e2de7cd7d8,lamp,free_standing,0.50,Tall narrow slab or pillar shape that would stand upright on the ground.,claude-sonnet-5-5,0
+sf_lamp_50,d982697f8c20b769aec118775e1a3eb4,lamp,ceiling_hung,,"Hangs from the ceiling (pendant or lantern); was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.95)",claude
+sf_lamp_51,e44408513c20d08f37aef4415914e1d0,lamp,free_standing,0.93,A table lamp with a round base and an arm holding the shade rests on a surface.,claude-sonnet-5-5,0
+sf_lamp_52,d2d645ce6ad43434d42b9650f19dd425,lamp,wall_mounted,0.93,A wall sconce: a round backplate with an arm extending out to a bowl-shaped light shade.,claude-sonnet-5-5,0
+sf_lamp_53,ed2f272286506a5786e8e92cc08146,lamp,ceiling_hung,,"A flush ceiling light: a sunburst disc seen lying horizontal, not a mirror or clock; was wall_mounted, the nearest of the five options the question offered.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.50)",claude
+sf_lamp_54,dda91a2215130be16035905876bb696,lamp,wall_mounted,0.85,"Lantern-style lamp with wall plate bracket and hanging chain, mounted to a wall or ceiling.",claude-sonnet-5-5,0
+sf_loudspeaker_40,dc9f8240a57b7be77fd9594c37158b0,loudspeaker,free_standing,0.85,"A box-shaped speaker cabinet that normally rests on a floor, shelf, or table.",claude-sonnet-5-5,0
+sf_loudspeaker_41,df8afdea84c72cd5c3dcb7e0e318dce1,loudspeaker,free_standing,0.85,A boombox or stereo speaker unit that sits on a floor or table.,claude-sonnet-5-5,0
+sf_loudspeaker_42,f9e6e10cdb3066929a3fe7e437a02206,loudspeaker,free_standing,0.90,Boxy speaker/subwoofer cabinet that sits on a floor or table by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_43,f142707a0f0acab4cd229b7f28637ecd,loudspeaker,free_standing,0.70,"Black box with a pitched top, like a chest or speaker, resting on a surface.",claude-sonnet-5-5,0
+sf_loudspeaker_44,e767a0e8df4e41f4b3b44ad99a214777,loudspeaker,free_standing,0.85,A PA loudspeaker cabinet normally rests on the floor or a stand; it can also be flown but this is less typical.,claude-sonnet-5-5,0
+sf_loudspeaker_45,cb356bbfb74abea2c6573f6ede3fd543,loudspeaker,free_standing,0.72,"Box loudspeaker typically rests on a floor, shelf, or stand by itself.",claude-sonnet-5-5,0
+sf_loudspeaker_46,f98620e647a77e1f8b5ea808b63cd2a6,loudspeaker,lies_flat,,"A bare speaker driver with no cabinet; loose, it rests on its magnet or its rim.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was free_standing (claude-sonnet-5-5, 0.40)",claude
+sf_loudspeaker_47,dc9c9ce6dc9a771f500158c23c4c5a8e,loudspeaker,free_standing,0.93,"Tall floor-standing tower speaker with three drivers, rests on the floor by itself.",claude-sonnet-5-5,0
+sf_loudspeaker_48,ea1b716cdf033bc4bb844bb01fa51c1f,loudspeaker,free_standing,0.80,Boxy projector/speaker-like device rests on a table or shelf by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_49,cb320fd1f48f60d347e20662b9cc792d,loudspeaker,free_standing,0.90,"Boxy speaker or appliance cabinet with feet, resting on the floor by itself.",claude-sonnet-5-5,0
+sf_loudspeaker_50,c91f926711d5e8261d485f425cc21556,loudspeaker,free_standing,0.80,"A solid block-like prism shape that sits on a floor or table, like a bench or cabinet.",claude-sonnet-5-5,0
+sf_loudspeaker_51,ed0c530e245dfdb269d48411e34c9daa,loudspeaker,wall_mounted,0.80,"Flat rectangular backplate with screw holes and a protruding cylindrical part, like a wall sconce or fixture.",claude-sonnet-5-5,0
+sf_loudspeaker_52,d8023575778364b035cd53a06b1d2317,loudspeaker,free_standing,0.93,Wooden speaker cabinet that sits on a floor or table by itself.,claude-sonnet-5-5,0
+sf_loudspeaker_53,d4562a410244eca8823eead1c8e7b3b4,loudspeaker,free_standing,0.70,Flat-screen TV with a base or soundbar stand that rests on a surface.,claude-sonnet-5-5,0
+sf_loudspeaker_54,cb904746fddde134b9e8bdc9c4a49aa2,loudspeaker,free_standing,0.90,Box-shaped speaker cabinet with two round drivers stands on the floor by itself.,claude-sonnet-5-5,0
+sf_rifle_40,e0c6be7a5b560f3af13eed41b64dddca,rifle,handheld,0.60,A machine gun is carried and fired by a person; the bipod only steadies it.,claude-sonnet-5-5,0
+sf_rifle_41,ca2bafb1ba4b97a1683e3750b53385d5,rifle,handheld,0.95,"The object is a rifle-style firearm with a grip and stock, held and aimed by hand.",claude-sonnet-5-5,0
+sf_rifle_42,ed5cba88deccbeb5a0431d1f46615221,rifle,handheld,0.95,"A bullpup rifle with optic, carried and held in the hands when used.",claude-sonnet-5-5,0
+sf_rifle_43,e1ba58d83c23c6d1fd4f49e0598b199b,rifle,handheld,0.93,A rifle with a scope is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_44,d601235af9b5e93e49f0e3dd7767881,rifle,handheld,0.95,A rifle with a scope is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_45,eca3075b0b976054f471dd2a9b3b53b1,rifle,handheld,0.85,"Looks like a rifle or gun with a barrel and grip, held in the hands.",claude-sonnet-5-5,0
+sf_rifle_46,fcbfd6863b56c882dda5b2729f8f3c68,rifle,handheld,0.90,"A sniper rifle is carried and held by hand, shouldered when used.",claude-sonnet-5-5,0
+sf_rifle_47,eae96ddf483e896c805d3d8e378d155e,rifle,handheld,0.93,"The object is a rifle, which is carried and held in the hands when used.",claude-sonnet-5-5,0
+sf_rifle_48,fb686ac45c8e545c8d1265a14954deda,rifle,handheld,0.80,"A machine gun is carried and fired by hand, though its bipod can rest it on the ground.",claude-sonnet-5-5,0
+sf_rifle_49,ea4247ef739736199f433921788191f3,rifle,handheld,0.95,"A rifle with stock, optic and suppressor is carried and held in the hands when used.",claude-sonnet-5-5,0
+sf_rifle_50,fddbba55cea838b9b2d09bc8d348e46b,rifle,handheld,0.93,"It is a rifle-like gun with a stock, grip, and scope, held and aimed by hand.",claude-sonnet-5-5,0
+sf_rifle_51,e57483ce26ca69b08f70fa6e7b12c70,rifle,handheld,0.50,Rifle scope mounted on a firearm that is carried and held in hands.,claude-sonnet-5-5,0
+sf_rifle_52,f5ab909cc5813c7ebe8eb764bcb3c31e,rifle,handheld,0.93,A rifle is carried and held in the hands when used.,claude-sonnet-5-5,0
+sf_rifle_53,da421715af11fdb4beac07ad11d3663a,rifle,handheld,0.90,A sniper rifle with scope is carried and held by the shooter.,claude-sonnet-5-5,0
+sf_rifle_54,d747c1f677349e78803b54e9738b20a6,rifle,handheld,0.95,A pistol is gripped and held in the hand when used.,claude-sonnet-5-5,0
+sf_sofa_40,f43414acdca3878674c5bf7a74b1b6df,sofa,free_standing,0.93,"Looks like a sofa or bench with armrests, resting on the floor by itself.",claude-sonnet-5-5,0
+sf_sofa_41,d3cc9f995b1f2b2dffcd08faf4fccd0f,sofa,free_standing,0.98,A sofa with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_42,d5aefefca08da17819fb4103277a6b93,sofa,free_standing,0.98,A sofa rests on its own legs on the floor.,claude-sonnet-5-5,0
+sf_sofa_43,d8751c7d4156c98ef09df371fae9d63d,sofa,free_standing,0.98,A sofa with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_44,dbe7fa11097535bae7c7920f6a65a54d,sofa,free_standing,0.98,A sectional sofa with chaise rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_sofa_45,debcadc4067158674ab1b242068f86fb,sofa,free_standing,0.93,A curved sofa or bench-like seat that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_46,d1f68ceddaa3b0bcfebad4f49b26ec52,sofa,free_standing,0.98,A sofa with cushions rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_47,ce99ea72f222e7d58bf939d21e50c410,sofa,free_standing,0.97,It is a curved sofa or bench that rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_48,d5931526b56b157cab610b0c94236463,sofa,free_standing,0.98,A sofa rests on the floor on its own legs.,claude-sonnet-5-5,0
+sf_sofa_49,e1a653600512eaccc862eec8232fff1e,sofa,free_standing,0.97,"It is a sofa or bench with small feet, resting on the floor.",claude-sonnet-5-5,0
+sf_sofa_50,dd8de6dddffe302f84633b41c8a09fa0,sofa,free_standing,0.97,A sectional sofa with cushions rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_51,d8142324c33dfe7595bea7c29e873d16,sofa,free_standing,0.97,"It is a sofa/couch, which rests on the floor by itself.",claude-sonnet-5-5,0
+sf_sofa_52,e70fb6dca41fc8bdfebad4f49b26ec52,sofa,free_standing,0.98,A sofa rests on the floor by itself.,claude-sonnet-5-5,0
+sf_sofa_53,cf571875efbd60fd3d2617f9171b5ccb,sofa,free_standing,0.98,A sofa or couch rests on the floor on its own frame.,claude-sonnet-5-5,0
+sf_sofa_54,ec77376330a7975214e726c15c7dc200,sofa,free_standing,0.98,A two-seat sofa rests on the floor on its own base.,claude-sonnet-5-5,0
+sf_table_40,d14752f7aa2f7ed5d684faddec3c0090,table,free_standing,0.99,A square table with a central pedestal base rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_41,dbf4aeb1d6c8b77a30bbd4cddd04c77b,table,free_standing,0.50,Flat plate with curled feet resembles a laptop stand resting on a table.,claude-sonnet-5-5,0
+sf_table_42,d058b63b957076771d6ac856ecde9eb2,table,free_standing,0.97,Reception desk counter rests on the floor by its own base.,claude-sonnet-5-5,0
+sf_table_43,e14f505926399396b5997278ed74fcb5,table,free_standing,0.98,A computer desk with legs stands on the floor by itself.,claude-sonnet-5-5,0
+sf_table_44,f6e14672ef1ca30130aad3a2f98e3b63,table,free_standing,0.97,A table with a wooden top and legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_45,f472e9e63984b443f155d75bbf62b80,table,free_standing,0.98,A square pedestal table with a base rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_46,e7eec2839ea91f07df6cfab91d65bb91,table,free_standing,0.95,"A stool or side table with thin legs and a round top, resting on the floor.",claude-sonnet-5-5,0
+sf_table_47,ff1c8d1e157f3b74b0ceed2c36e897b8,table,free_standing,0.98,A low coffee table with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_48,ddbcb5a22a0c3aab35de8f8daf95ff3e,table,free_standing,0.80,"Round blue tabletop on a small base, like a small table that sits on the floor.",claude-sonnet-5-5,0
+sf_table_49,dd24fcb1ceb67ded3d937a346d1565b,table,free_standing,0.98,An office desk with C-shaped legs stands on the floor by itself.,claude-sonnet-5-5,0
+sf_table_50,ec8efc59f0e8c0fa97b2fb14fbcb9c20,table,free_standing,0.99,A wooden table with four legs that stands on the floor by itself.,claude-sonnet-5-5,0
+sf_table_51,d5d8632e5a2a286bea46bea76c64cc3d,table,free_standing,0.98,A low wooden coffee table with four legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_52,d6ef0aa7b674c171fb4f26e87f6a6814,table,free_standing,0.98,Folding table with legs rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_53,ea98f80f4a663d7bdadcd309a90928c9,table,free_standing,0.97,A low coffee table with a frame base rests on the floor by itself.,claude-sonnet-5-5,0
+sf_table_54,f856245a7a9485deeb2d738c3fe5867f,table,free_standing,0.98,A round pedestal table rests on the floor by itself.,claude-sonnet-5-5,0
+sf_telephone_40,f18dbf3cbc7d3822de764ca2f457c756,telephone,wall_mounted,0.60,Looks like a wall-hung sink or fixture with a spout and mounting disc.,claude-sonnet-5-5,0
+sf_telephone_41,ebb6035bab99c3e221844676433a0aca,telephone,lies_flat,0.60,Slim phone-like device that typically rests on its back on a surface.,claude-sonnet-5-5,0
+sf_telephone_42,effeac02fe96f769146071e83265f12e,telephone,lies_flat,,A slab phone with a large screen and buttons below it; it rests on its back.,"corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.80)",claude
+sf_telephone_43,f5eb39c7d2e7452ee7ef9fff09638f8e,telephone,free_standing,0.85,"A box-shaped device with indicator lights sits on a conical pedestal base, resting on a table or floor.",claude-sonnet-5-5,0
+sf_telephone_44,e513675ffb2da709a060e584e7409aab,telephone,lies_flat,0.55,A smartphone normally rests flat on its back on a table when not held.,claude-sonnet-5-5,0
+sf_telephone_45,fa9b007a326be6975c8fa950032e0987,telephone,handheld,0.70,Thin tablet-like slab with camera; carried and held in hand during use.,claude-sonnet-5-5,0
+sf_telephone_46,d7ed512f7a7daf63772afc88105fa679,telephone,handheld,0.60,"Flip phone, held in hand during use and carried around.",claude-sonnet-5-5,0
+sf_telephone_47,f3aac8f54f5f2a2f983ec12a2b33f18b,telephone,lies_flat,0.55,Slider mobile phone; the category definition lists phones as resting on their side or back.,claude-sonnet-5-5,0
+sf_telephone_48,ef2b505068cf120efe48f52a0ccc160d,telephone,lies_flat,,"A thin slab phone with a screen and keypad, not an intercom panel; it rests on its back.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.70)",claude
+sf_telephone_49,f9023b680f219f7c363111a4e20c10d0,telephone,lies_flat,0.50,A smartphone normally rests flat on its back on a surface when not held.,claude-sonnet-5-5,0
+sf_telephone_50,e85bac837e951f3780ed245d94a6a268,telephone,lies_flat,,"A slab phone with a screen outline and keypad, not a door; it rests on its back.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was wall_mounted (claude-sonnet-5-5, 0.50)",claude
+sf_telephone_51,fa3f5a6c21c56ef7e85fd905d1f6c116,telephone,lies_flat,,"A slab phone seen from the back, not an appliance; it rests on its back.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was free_standing (claude-sonnet-5-5, 0.80)",claude
+sf_telephone_52,d37afdca0c48251044b992023e0d3ef0,telephone,lies_flat,0.55,Candybar mobile phone with keypad; phones normally rest flat on their back.,claude-sonnet-5-5,0
+sf_telephone_53,fe02978cb3b6fcc4cec837e48e8de67,telephone,lies_flat,,"A candy-bar phone with a blue screen, not a floor kiosk; it rests on its back.","corrected by Claude Code (claude-opus-5-5) from the four photos, 2026-11-02; was free_standing (claude-sonnet-5-5, 0.90)",claude
+sf_telephone_54,e30f2d19e9f44f6ab0cb879d4613195c,telephone,lies_flat,0.40,"Slim purple rounded slab resembling a phone or case, which typically rests on its back.",claude-sonnet-5-5,0
+sf_watercraft_40,f2ad53e569f8ea255b9ed5fa79e9ec30,watercraft,airborne_or_afloat,0.93,"The object is a sailing ship, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_41,ff54247b18f676d9129032621d548b11,watercraft,airborne_or_afloat,0.50,Slender pointed wedge with flat hull and cockpit-like cutouts resembles a spacecraft or aircraft.,claude-sonnet-5-5,0
+sf_watercraft_42,ec3e0694850f1a923b7cda02ebfc1f62,watercraft,airborne_or_afloat,0.90,"The object is a sailing ship, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_43,f193688fa17197f7798832e32e32aae6,watercraft,airborne_or_afloat,0.90,"The object is a small boat with a pointed bow and open hull, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_44,f2db3a2fa09b459a91001ec6a6afb362,watercraft,airborne_or_afloat,0.97,"The object is a motorboat, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_45,f90a485c72b6047b102edba1bfa321c4,watercraft,airborne_or_afloat,0.95,"The object is a cargo ship, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_46,cfb7ca78b0b65c4f2d615e80824301ca,watercraft,airborne_or_afloat,0.95,"It is an inflatable boat, which floats on water in normal use.",claude-sonnet-5-5,0
+sf_watercraft_47,cde9d2f6302fda60cd8d9984f3ad2fd7,watercraft,airborne_or_afloat,0.90,Resembles an aircraft carrier ship with flat deck and island; floats on water.,claude-sonnet-5-5,0
+sf_watercraft_48,fa2580f6b9a29f5454f886603823eb9,watercraft,airborne_or_afloat,0.97,Inflatable rigid boat (RIB) that floats on water in normal use.,claude-sonnet-5-5,0
+sf_watercraft_49,eb00c722894c3d70c40386bdd72f9a0,watercraft,airborne_or_afloat,0.97,"The object is a boat, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_50,e3f81331fa00c5f893375feb9c1d5577,watercraft,airborne_or_afloat,0.93,"It is a sailing boat with a mast and sail, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_51,f91e712b124915514b6c44ccda750d2e,watercraft,airborne_or_afloat,0.80,"Elongated hull with conning tower resembles a submarine, which floats in water.",claude-sonnet-5-5,0
+sf_watercraft_52,e11279543f1e3ea015ebc00dd3588bef,watercraft,airborne_or_afloat,0.93,Sailing ship with hull and masts with sails; floats on water.,claude-sonnet-5-5,0
+sf_watercraft_53,f2192f3c34a877f1d01eaac447e2e9b,watercraft,airborne_or_afloat,0.95,"The object is a warship model, which floats on water.",claude-sonnet-5-5,0
+sf_watercraft_54,d77beeb2abffd0818a6b641df8a0d183,watercraft,airborne_or_afloat,0.90,A sailing ship with masts and sails floats on water.,claude-sonnet-5-5,0

@@ -1,0 +1,444 @@
+{
+ "airplane": {
+  "engine": {
+   "metal/shell": 22,
+   "metal/solid": 3
+  },
+  "fuselage": {
+   "metal/shell": 17
+  },
+  "hull": {
+   "metal/shell": 4
+  },
+  "pole": {
+   "metal/solid": 1
+  },
+  "tail": {
+   "metal/shell": 38,
+   "metal/solid": 1
+  },
+  "wing": {
+   "metal/shell": 32,
+   "metal/solid": 2
+  }
+ },
+ "bench": {
+  "arm": {
+   "metal/solid": 2,
+   "metal/tube": 4
+  },
+  "armrest": {
+   "metal/tube": 14,
+   "plastic/solid": 2,
+   "wood/solid": 4
+  },
+  "back": {
+   "metal/shell": 6,
+   "metal/solid": 1,
+   "metal/tube": 7,
+   "wood/solid": 8
+  },
+  "base": {
+   "metal/solid": 4
+  },
+  "frame": {
+   "metal/tube": 8,
+   "wood/solid": 3
+  },
+  "leg": {
+   "metal/solid": 7,
+   "metal/tube": 33,
+   "wood/solid": 8
+  },
+  "pole": {
+   "metal/solid": 3,
+   "metal/tube": 8,
+   "plastic/solid": 3,
+   "wood/solid": 4
+  },
+  "seat": {
+   "metal/shell": 11,
+   "metal/solid": 3,
+   "metal/tube": 6,
+   "wood/solid": 15
+  }
+ },
+ "cabinet": {
+  "back": {
+   "rubber/solid": 2,
+   "wood/solid": 4
+  },
+  "base": {
+   "metal/solid": 1,
+   "wood/solid": 3
+  },
+  "body": {
+   "metal/shell": 4,
+   "wood/shell": 2
+  },
+  "door": {
+   "glass/solid": 1,
+   "metal/shell": 2,
+   "wood/solid": 6
+  },
+  "drawer": {
+   "wood/shell": 1,
+   "wood/solid": 6
+  },
+  "frame": {
+   "metal/shell": 1
+  },
+  "pole": {
+   "wood/solid": 4
+  },
+  "screen": {
+   "glass/solid": 1
+  },
+  "shelf": {
+   "wood/solid": 13
+  },
+  "top": {
+   "wood/solid": 4
+  },
+  "wheel": {
+   "rubber/solid": 2
+  }
+ },
+ "car": {
+  "body": {
+   "metal/shell": 3
+  },
+  "engine": {
+   "metal/shell": 1
+  },
+  "hull": {
+   "metal/shell": 1
+  },
+  "tail": {
+   "metal/shell": 1
+  },
+  "wheel": {
+   "rubber/shell": 15
+  },
+  "wing": {
+   "metal/solid": 2
+  }
+ },
+ "chair": {
+  "arm": {
+   "plastic/solid": 2,
+   "upholstery/solid": 4
+  },
+  "armrest": {
+   "plastic/solid": 2,
+   "upholstery/solid": 2
+  },
+  "back": {
+   "leather/solid": 1,
+   "metal/tube": 7,
+   "plastic/shell": 3,
+   "upholstery/solid": 7,
+   "wood/solid": 5
+  },
+  "base": {
+   "metal/solid": 1,
+   "upholstery/solid": 3
+  },
+  "frame": {
+   "metal/tube": 5,
+   "wood/solid": 9
+  },
+  "leg": {
+   "metal/tube": 22,
+   "plastic/solid": 1,
+   "wood/solid": 16
+  },
+  "pole": {
+   "metal/solid": 1,
+   "metal/tube": 5,
+   "wood/solid": 4
+  },
+  "seat": {
+   "leather/solid": 1,
+   "metal/shell": 1,
+   "metal/solid": 1,
+   "plastic/shell": 3,
+   "plastic/solid": 1,
+   "upholstery/solid": 5,
+   "wood/solid": 5
+  },
+  "wheel": {
+   "plastic/solid": 1,
+   "rubber/solid": 4
+  },
+  "wing": {
+   "upholstery/solid": 2
+  }
+ },
+ "display": {
+  "arm": {
+   "metal/solid": 1,
+   "metal/tube": 1,
+   "plastic/solid": 1
+  },
+  "back": {
+   "plastic/shell": 3,
+   "plastic/solid": 1
+  },
+  "base": {
+   "metal/shell": 1,
+   "metal/solid": 7,
+   "plastic/solid": 2
+  },
+  "body": {
+   "plastic/shell": 3
+  },
+  "frame": {
+   "metal/tube": 1
+  },
+  "leg": {
+   "metal/tube": 2
+  },
+  "pole": {
+   "metal/solid": 1,
+   "metal/tube": 4,
+   "plastic/shell": 1,
+   "plastic/solid": 5
+  },
+  "screen": {
+   "plastic/shell": 12
+  },
+  "shelf": {
+   "plastic/solid": 1
+  }
+ },
+ "lamp": {
+  "arm": {
+   "metal/tube": 10,
+   "plastic/solid": 1
+  },
+  "base": {
+   "ceramic/shell": 1,
+   "ceramic/solid": 1,
+   "metal/solid": 6,
+   "plastic/shell": 2,
+   "stone/solid": 2
+  },
+  "body": {
+   "ceramic/shell": 2
+  },
+  "frame": {
+   "metal/tube": 1
+  },
+  "leg": {
+   "ceramic/solid": 1,
+   "metal/solid": 1
+  },
+  "pole": {
+   "ceramic/solid": 3,
+   "metal/shell": 1,
+   "metal/solid": 3,
+   "metal/tube": 11,
+   "stone/solid": 1
+  },
+  "shade": {
+   "fabric/shell": 6,
+   "glass/shell": 2,
+   "metal/shell": 5,
+   "metal/solid": 1,
+   "plastic/solid": 1
+  },
+  "top": {
+   "metal/solid": 1
+  }
+ },
+ "loudspeaker": {
+  "back": {
+   "plastic/shell": 2,
+   "plastic/solid": 1
+  },
+  "base": {
+   "metal/solid": 1
+  },
+  "body": {
+   "plastic/shell": 2
+  },
+  "driver": {
+   "plastic/shell": 1,
+   "plastic/solid": 3,
+   "wood/shell": 1
+  }
+ },
+ "rifle": {
+  "arm": {
+   "plastic/solid": 1
+  },
+  "barrel": {
+   "metal/solid": 6,
+   "metal/tube": 17
+  },
+  "body": {
+   "metal/shell": 1
+  },
+  "frame": {
+   "metal/solid": 1,
+   "plastic/solid": 1
+  },
+  "leg": {
+   "metal/tube": 2,
+   "plastic/solid": 2
+  },
+  "magazine": {
+   "metal/shell": 8,
+   "metal/solid": 4,
+   "plastic/shell": 1,
+   "plastic/solid": 1
+  },
+  "pole": {
+   "metal/tube": 1,
+   "plastic/solid": 2
+  },
+  "scope": {
+   "metal/shell": 1,
+   "metal/solid": 13,
+   "metal/tube": 7
+  },
+  "stock": {
+   "metal/shell": 1,
+   "metal/solid": 3,
+   "metal/tube": 8,
+   "plastic/shell": 1,
+   "plastic/solid": 2,
+   "wood/solid": 4
+  }
+ },
+ "sofa": {
+  "arm": {
+   "leather/solid": 8,
+   "metal/tube": 2,
+   "upholstery/solid": 30
+  },
+  "armrest": {
+   "leather/solid": 2,
+   "upholstery/solid": 1
+  },
+  "back": {
+   "leather/solid": 5,
+   "metal/tube": 3,
+   "upholstery/solid": 33,
+   "wood/solid": 2
+  },
+  "base": {
+   "leather/solid": 4,
+   "upholstery/solid": 20,
+   "wood/solid": 2
+  },
+  "leg": {
+   "metal/solid": 6,
+   "metal/tube": 17,
+   "wood/solid": 16
+  },
+  "seat": {
+   "leather/solid": 6,
+   "upholstery/solid": 23
+  }
+ },
+ "table": {
+  "back": {
+   "metal/tube": 5,
+   "wood/solid": 3
+  },
+  "base": {
+   "metal/shell": 3,
+   "metal/solid": 1,
+   "wood/shell": 2,
+   "wood/solid": 3
+  },
+  "drawer": {
+   "metal/shell": 4,
+   "plastic/solid": 4
+  },
+  "frame": {
+   "metal/shell": 2,
+   "metal/tube": 6,
+   "stone/solid": 1,
+   "wood/solid": 5
+  },
+  "leg": {
+   "metal/solid": 2,
+   "metal/tube": 9,
+   "stone/solid": 2,
+   "wood/solid": 18
+  },
+  "pole": {
+   "metal/tube": 1,
+   "wood/solid": 6
+  },
+  "seat": {
+   "wood/solid": 1
+  },
+  "shelf": {
+   "glass/solid": 2,
+   "wood/solid": 2
+  },
+  "top": {
+   "glass/solid": 3,
+   "plastic/shell": 1,
+   "plastic/solid": 1,
+   "wood/solid": 8
+  }
+ },
+ "telephone": {
+  "back": {
+   "plastic/solid": 1
+  },
+  "body": {
+   "metal/shell": 3,
+   "plastic/shell": 7
+  },
+  "keypad": {
+   "plastic/solid": 3
+  },
+  "screen": {
+   "glass/solid": 6
+  },
+  "top": {
+   "plastic/shell": 2
+  }
+ },
+ "watercraft": {
+  "arm": {
+   "plastic/solid": 1
+  },
+  "body": {
+   "metal/shell": 1,
+   "plastic/shell": 5,
+   "wood/shell": 1
+  },
+  "frame": {
+   "wood/solid": 1
+  },
+  "hull": {
+   "metal/shell": 8,
+   "metal/solid": 1,
+   "plastic/shell": 11,
+   "wood/shell": 1,
+   "wood/solid": 1
+  },
+  "mast": {
+   "fabric/shell": 3,
+   "metal/tube": 5,
+   "wood/solid": 2
+  },
+  "pole": {
+   "metal/tube": 2
+  },
+  "tail": {
+   "metal/solid": 2,
+   "wood/solid": 1
+  },
+  "top": {
+   "plastic/shell": 1
+  }
+ }
+}

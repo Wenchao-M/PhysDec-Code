@@ -1,0 +1,334 @@
+obj_id,split,category,support,parts_ref,materials_ref,human_checked,pieces_ref
+360d4f846b37b7fb5b9049c85f69b9b4,train,bench,free_standing,"{""arm"": 2, ""back"": 1, ""pole"": 2, ""seat"": 1}","{""arm"": ""metal/solid"", ""back"": ""metal/shell"", ""pole"": ""wood/solid"", ""seat"": ""metal/shell""}",0,1
+96d87da2fecf81ddd2b12aa6a0f050b3,train,bench,free_standing,"{""armrest"": 3, ""back"": 1, ""leg"": 6, ""seat"": 1}","{""armrest"": ""metal/tube"", ""back"": ""metal/shell"", ""leg"": ""metal/tube"", ""seat"": ""metal/shell""}",0,1
+ab131feec69007a42250bf58700b4d8f,train,bench,free_standing,"{""back"": 3, ""leg"": 2, ""pole"": 2, ""seat"": 5}","{""back"": ""metal/tube"", ""leg"": ""metal/tube"", ""pole"": ""metal/tube"", ""seat"": ""metal/tube""}",0,1
+a7588e794de38fd055a60d8737d1c0e9,train,bench,free_standing,"{""pole"": 4, ""seat"": 5}","{""pole"": ""metal/tube"", ""seat"": ""metal/shell""}",0,1
+60757e398b7d51c5c143e86eb74c3988,train,bench,free_standing,"{""armrest"": 2, ""back"": 4, ""leg"": 4, ""seat"": 3}","{""armrest"": ""metal/tube"", ""back"": ""metal/tube"", ""leg"": ""metal/tube"", ""seat"": ""metal/tube""}",0,1
+961d59d3ba6c7e1bf174129a51bed83,train,bench,free_standing,"{""armrest"": 2, ""back"": 2, ""leg"": 2, ""seat"": 2}","{""armrest"": ""wood/solid"", ""back"": ""wood/solid"", ""leg"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+6512b58401c7ea51ad5067eac75a07f7,train,bench,free_standing,"{""armrest"": 1, ""back"": 1, ""pole"": 3, ""seat"": 1}","{""armrest"": ""metal/tube"", ""back"": ""wood/solid"", ""pole"": ""metal/solid"", ""seat"": ""wood/solid""}",0,1
+9aafd6c69c331aef535e3a87e2212e35,train,bench,free_standing,"{""armrest"": 2, ""back"": 1, ""leg"": 2, ""seat"": 1}","{""armrest"": ""metal/tube"", ""back"": ""wood/solid"", ""leg"": ""metal/solid"", ""seat"": ""wood/solid""}",0,1
+481885f3ffe14c40665f42dc26fed092,train,bench,free_standing,"{""back"": 1, ""leg"": 3, ""pole"": 3, ""seat"": 1}","{""back"": ""wood/solid"", ""leg"": ""wood/solid"", ""pole"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+7540e6df58bf00ff13eaf3e3f6d466d9,train,bench,free_standing,"{""back"": 1, ""leg"": 2, ""pole"": 2, ""seat"": 3}","{""back"": ""wood/solid"", ""leg"": ""metal/tube"", ""pole"": ""metal/tube"", ""seat"": ""metal/tube""}",0,1
+25c3964cf7a607b1f51fa0238791f5dc,train,cabinet,free_standing,"{""body"": 1}","{""body"": ""wood/shell""}",0,1
+39db396f57ec698cc59350d819542ec7,train,cabinet,free_standing,"{""back"": 2, ""door"": 1, ""frame"": 1, ""shelf"": 1}","{""back"": ""wood/solid"", ""door"": ""wood/solid"", ""frame"": ""wood/solid"", ""shelf"": ""wood/solid""}",0,1
+3167991b1c87967ac59350d819542ec7,train,cabinet,free_standing,"{""back"": 2, ""door"": 1, ""frame"": 1}","{""back"": ""wood/solid"", ""door"": ""wood/solid"", ""frame"": ""wood/solid""}",0,1
+4539b185db32eb4a533276a8c0b1c862,train,cabinet,free_standing,"{""base"": 1, ""body"": 1, ""door"": 2}","{""base"": ""metal/solid"", ""body"": ""metal/shell"", ""door"": ""metal/shell""}",0,1
+6adbd040ec2f9fb53f07ca1042ba5dfc,train,cabinet,free_standing,"{""back"": 1, ""base"": 1, ""door"": 2, ""drawer"": 2, ""top"": 1}","{""back"": ""wood/solid"", ""base"": ""wood/solid"", ""door"": ""wood/solid"", ""drawer"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+47f477a8b67d28028f1735145fdf5c5c,train,cabinet,free_standing,"{""back"": 1, ""door"": 2, ""frame"": 1, ""shelf"": 1}","{""back"": ""wood/solid"", ""door"": ""wood/solid"", ""frame"": ""wood/solid"", ""shelf"": ""wood/solid""}",0,1
+28bd3151d50a4d78c59350d819542ec7,train,cabinet,free_standing,"{""body"": 1, ""door"": 3, ""drawer"": 4}","{""body"": ""wood/shell"", ""door"": ""wood/solid"", ""drawer"": ""wood/solid""}",1,1
+5ff47fe4724d0c9320768660cf080d12,train,cabinet,free_standing,"{""base"": 1, ""body"": 1, ""door"": 2, ""top"": 1}","{""base"": ""wood/solid"", ""body"": ""wood/shell"", ""door"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+346419b6e2131dda5785f58f071c8c43,train,cabinet,free_standing,"{""back"": 1, ""drawer"": 1, ""shelf"": 1, ""top"": 1}","{""back"": ""wood/solid"", ""drawer"": ""wood/shell"", ""shelf"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+1566915c8a69d58812de5317fe5b354f,train,cabinet,free_standing,"{""back"": 1, ""drawer"": 6}","{""back"": ""wood/solid"", ""drawer"": ""wood/solid""}",0,1
+188621bbfc7d9477ce27281f3b76d1f5,train,car,free_standing,"{""body"": 1, ""hull"": 1, ""wheel"": 4}","{""body"": ""metal/shell"", ""hull"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+60066a5369f1354e631a23fef2ba638b,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+4822076e48b366371f0d59cde6139796,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+9698be0fd3516f01fbeda5389ab05f5f,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+56388e6da162d2b67c3b854f77474018,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+7b2dcc7c4c879e9116f7ad0d1093bd39,train,car,free_standing,"{""body"": 1, ""hull"": 1, ""seat"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""hull"": ""metal/shell"", ""seat"": ""leather/solid"", ""wheel"": ""rubber/shell""}",0,1
+791885fd798b1981c1006ed55bc1a3fc,train,car,free_standing,"{""body"": 1, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+7611c8605cb47d74b11647ffa4306609,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+2fcec17ab09a42782a9eb0f146e94477,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+1a15dff06b073d7282a2d03a8c21b1d6,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+1e7c8833d231178fdcddd0cba5e9fbec,train,chair,free_standing,"{""frame"": 2, ""leg"": 4, ""seat"": 1}","{""frame"": ""metal/tube"", ""leg"": ""metal/tube"", ""seat"": ""upholstery/solid""}",0,1
+6acb045fe11f7a81f771b7c5ceefa9be,train,chair,free_standing,"{""back"": 4, ""leg"": 4, ""seat"": 1}","{""back"": ""metal/tube"", ""leg"": ""metal/tube"", ""seat"": ""upholstery/solid""}",0,1
+56c8c9cfb9e6b1b9fdef1c01cbd4ae0c,train,chair,free_standing,"{""back"": 3, ""frame"": 2, ""leg"": 2, ""pole"": 2, ""seat"": 1}","{""back"": ""metal/tube"", ""frame"": ""metal/tube"", ""leg"": ""metal/tube"", ""pole"": ""metal/tube"", ""seat"": ""plastic/solid""}",0,1
+700b11e2ea3e941faffa8ecba9b9d6f4,train,chair,free_standing,"{""back"": 1, ""seat"": 1}","{""back"": ""plastic/shell"", ""seat"": ""plastic/shell""}",0,1
+568050037ad958625ea33df4b8846880,train,chair,free_standing,"{""back"": 2, ""leg"": 4, ""seat"": 1}","{""back"": ""wood/solid"", ""leg"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+697cb70c54a483f1f80ff10f4838c137,train,chair,free_standing,"{""back"": 1, ""frame"": 3, ""leg"": 2, ""pole"": 2, ""seat"": 1}","{""back"": ""wood/solid"", ""frame"": ""wood/solid"", ""leg"": ""wood/solid"", ""pole"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+67017c046fee2900d09b414c3d8c49bc,train,chair,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid""}",0,1
+3e2375ff9e7af8002861ed753d5b88a1,train,chair,free_standing,"{""back"": 5, ""leg"": 2, ""pole"": 2, ""seat"": 2}","{""back"": ""wood/solid"", ""leg"": ""wood/solid"", ""pole"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+5f06664b4eb0af4c352fc7e973ba7787,train,chair,free_standing,"{""back"": 2, ""leg"": 4, ""seat"": 1}","{""back"": ""upholstery/solid"", ""leg"": ""wood/solid"", ""seat"": ""upholstery/solid""}",0,1
+71539c627eda703490ad276cd2af3a4,train,chair,free_standing,"{""back"": 1, ""seat"": 1}","{""back"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+722df1da5778d45b1e43523279c7f09f,train,display,free_standing,"{""base"": 1, ""pole"": 1, ""screen"": 1, ""speaker"": 2}","{""base"": ""plastic/solid"", ""pole"": ""plastic/solid"", ""screen"": ""plastic/shell"", ""speaker"": ""plastic/shell""}",0,3
+a9432163d01a99f1d38b9064784c4b38,train,display,free_standing,"{""back"": 1, ""base"": 1, ""pole"": 1, ""screen"": 1}","{""back"": ""plastic/shell"", ""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""screen"": ""plastic/shell""}",0,1
+4476577ff4776f5fa3ca88ef9e9610f4,train,display,wall_mounted,{},{},0,1
+9e087d56d1264f0bae8d825afe55a6fb,train,display,free_standing,"{""base"": 1, ""body"": 1, ""pole"": 1, ""screen"": 1}","{""base"": ""plastic/solid"", ""body"": ""plastic/shell"", ""pole"": ""plastic/solid"", ""screen"": ""plastic/shell""}",0,1
+3aee103b0bde9cd7c16bf14ed6ef2f6,train,display,free_standing,"{""leg"": 2, ""screen"": 2, ""shelf"": 1}","{""leg"": ""metal/tube"", ""screen"": ""plastic/shell"", ""shelf"": ""plastic/solid""}",0,1
+5bf10196a11a166466ebaa8e9b491151,train,display,free_standing,"{""base"": 1, ""pole"": 1, ""screen"": 1}","{""base"": ""plastic/solid"", ""pole"": ""plastic/solid"", ""screen"": ""plastic/shell""}",0,1
+18371c836b01c024b41d52ced3f83dc3,train,display,free_standing,"{""base"": 1, ""pole"": 1, ""screen"": 1}","{""base"": ""metal/solid"", ""pole"": ""metal/solid"", ""screen"": ""plastic/shell""}",0,1
+7fbb5bb76b0058be972398ea2df8e7c2,train,display,free_standing,"{""base"": 1, ""pole"": 1, ""screen"": 1}","{""base"": ""plastic/solid"", ""pole"": ""plastic/solid"", ""screen"": ""plastic/shell""}",0,1
+813b3e438a8fcb189d9f3b4d1ec94c69,train,display,wall_mounted,"{""back"": 1, ""screen"": 1}","{""back"": ""plastic/shell"", ""screen"": ""plastic/shell""}",0,1
+10953ef61c72aacccd14781dae25affc,train,display,free_standing,"{""arm"": 1, ""base"": 2, ""pole"": 1, ""screen"": 1}","{""arm"": ""metal/solid"", ""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""screen"": ""plastic/shell""}",0,1
+308bd35d5f52de4e57b8f616df7adf9a,train,lamp,free_standing,"{""base"": 1, ""shade"": 1, ""top"": 1}","{""base"": ""metal/solid"", ""shade"": ""fabric/shell"", ""top"": ""metal/solid""}",0,1
+3b15a4be5e248d114cc30865d6337b9c,train,lamp,free_standing,"{""body"": 1, ""leg"": 1, ""pole"": 2, ""shade"": 1}","{""body"": ""ceramic/shell"", ""leg"": ""ceramic/solid"", ""pole"": ""ceramic/solid"", ""shade"": ""fabric/shell""}",0,1
+4242398ccded25abd3ba76930e17ffc8,train,lamp,wall_mounted,"{""body"": 1, ""pole"": 2}","{""body"": ""metal/tube"", ""pole"": ""metal/tube""}",0,1
+441726d957d718a137b2bb75885cfc44,train,lamp,free_standing,"{""shade"": 1}","{""shade"": ""metal/shell""}",0,1
+9f4b472b57e4eb76376135b28de9dd8b,train,lamp,free_standing,"{""arm"": 1, ""base"": 1, ""pole"": 1, ""shade"": 2}","{""arm"": ""metal/tube"", ""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""shade"": ""glass/shell""}",0,1
+555152a8e9cdbbe41afedc87fe387fe,train,lamp,free_standing,"{""base"": 1, ""pole"": 1, ""shade"": 2}","{""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""shade"": ""glass/shell""}",0,1
+522bc10920249e67141c66e2b49d221,train,lamp,free_standing,"{""arm"": 1, ""base"": 1, ""pole"": 2, ""shade"": 1}","{""arm"": ""metal/tube"", ""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""shade"": ""metal/shell""}",0,1
+8261f96cc33ddb264a7f20ad39e7a642,train,lamp,free_standing,"{""base"": 1, ""pole"": 1, ""shade"": 2}","{""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""shade"": ""metal/shell""}",0,1
+8b7ee8229a579ee135836c728d324152,train,lamp,wall_mounted,"{""arm"": 2, ""pole"": 1}","{""arm"": ""metal/tube"", ""pole"": ""metal/solid""}",0,1
+89ed63af13b79f3ef42a90fe4baf4591,train,lamp,free_standing,"{""base"": 1, ""pole"": 1, ""shade"": 1}","{""base"": ""ceramic/shell"", ""pole"": ""metal/tube"", ""shade"": ""fabric/shell""}",0,1
+698a0a47dd9bba797ddb7abd4c043364,train,sofa,free_standing,"{""arm"": 1, ""back"": 1, ""base"": 1, ""leg"": 3, ""seat"": 2}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""leg"": ""metal/tube"", ""seat"": ""upholstery/solid""}",0,1
+660cad84e71a5f67a74931688d634d2,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 1, ""seat"": 3}","{""arm"": ""leather/solid"", ""back"": ""leather/solid"", ""base"": ""leather/solid"", ""seat"": ""leather/solid""}",0,1
+35c611ddda81b9941206ff076758ec85,train,sofa,free_standing,"{""armrest"": 1, ""back"": 3, ""base"": 1, ""leg"": 4}","{""armrest"": ""upholstery/solid"", ""back"": ""wood/solid"", ""base"": ""upholstery/solid"", ""leg"": ""wood/solid""}",0,1
+79bea3f7c72e0aae490ad276cd2af3a4,train,sofa,free_standing,"{""arm"": 4, ""back"": 2, ""base"": 1, ""seat"": 3}","{""arm"": ""leather/solid"", ""back"": ""leather/solid"", ""base"": ""leather/solid"", ""seat"": ""leather/solid""}",0,1
+75d76c87ee1066ae7ca0c2077c3e38e0,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 2, ""seat"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""seat"": ""upholstery/solid""}",0,1
+6f0f6571f173bd90f9883d2fd957d60f,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 1, ""leg"": 4, ""seat"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""leg"": ""wood/solid"", ""seat"": ""upholstery/solid""}",0,1
+24223e3bbba442ffd19c4e0cc3eb15dd,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 1, ""leg"": 4, ""seat"": 1}","{""arm"": ""leather/solid"", ""back"": ""leather/solid"", ""base"": ""wood/shell"", ""leg"": ""plastic/solid"", ""seat"": ""leather/solid""}",0,1
+12ae9aa6900536aaf24f0645d0949356,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 1, ""seat"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""seat"": ""upholstery/solid""}",0,1
+3946ab8df54210ef1789afaa92d90146,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 1, ""seat"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""wood/solid"", ""seat"": ""upholstery/solid""}",0,2
+47c45ac7187a9674421b433358248213,train,sofa,free_standing,"{""armrest"": 2, ""back"": 4, ""base"": 1, ""leg"": 6}","{""armrest"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""leg"": ""metal/solid""}",0,1
+8d35df98a26e8317a193550461f84122,train,table,free_standing,"{""back"": 1, ""frame"": 3, ""leg"": 4, ""top"": 1}","{""back"": ""metal/tube"", ""frame"": ""metal/tube"", ""leg"": ""metal/tube"", ""top"": ""plastic/shell""}",0,1
+9ec420c3155ef5af707cdefe012d0353,train,table,free_standing,"{""frame"": 1, ""leg"": 2, ""pole"": 2, ""top"": 1}","{""frame"": ""wood/solid"", ""leg"": ""wood/solid"", ""pole"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+4cabc64d91668d76890992ddacc04113,train,table,free_standing,"{""frame"": 1, ""leg"": 4, ""top"": 1}","{""frame"": ""wood/solid"", ""leg"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+1955e341a77661a749684afbca35f3c6,train,table,free_standing,"{""back"": 1, ""base"": 2, ""drawer"": 4, ""shelf"": 1, ""top"": 1}","{""back"": ""wood/solid"", ""base"": ""wood/shell"", ""drawer"": ""plastic/solid"", ""shelf"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+89cc879f005dcf50f1f50f6a678fb494,train,table,free_standing,"{""base"": 2, ""drawer"": 5, ""leg"": 2, ""top"": 1}","{""base"": ""metal/shell"", ""drawer"": ""metal/shell"", ""leg"": ""metal/solid"", ""top"": ""plastic/solid""}",0,1
+20e65777d2ce327035ae67400a94a6fe,train,table,free_standing,"{""leg"": 4, ""shelf"": 1, ""top"": 1}","{""leg"": ""wood/solid"", ""shelf"": ""glass/solid"", ""top"": ""glass/solid""}",0,1
+17ba1ba8f935f2bbdb01c957364e77d0,train,table,free_standing,"{""back"": 1, ""frame"": 3, ""leg"": 4, ""top"": 1}","{""back"": ""wood/solid"", ""frame"": ""wood/solid"", ""leg"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+a5af3ca6791da8292c48d6b905457dcf,train,table,free_standing,"{""back"": 1, ""pole"": 4, ""top"": 1}","{""back"": ""wood/solid"", ""pole"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+8d608e1a1a1f34adf4b6538438a0b930,train,table,free_standing,"{""frame"": 2, ""leg"": 4, ""top"": 1}","{""frame"": ""metal/tube"", ""leg"": ""metal/solid"", ""top"": ""wood/solid""}",0,1
+7f71383698c24d4f43dbb6421d614c0d,train,table,free_standing,"{""shelf"": 2, ""top"": 2}","{""shelf"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+4bd85ce20325ba7442c20743f866e1a6,train,watercraft,airborne_or_afloat,"{""hull"": 2}","{""hull"": ""plastic/shell""}",0,1
+81a7b820899ccbf15ddefb7321dceac0,train,watercraft,airborne_or_afloat,"{""body"": 1, ""hull"": 2}","{""body"": ""plastic/shell"", ""hull"": ""plastic/shell""}",0,1
+79803d0a02bbdc93ff790997f2048517,train,watercraft,airborne_or_afloat,"{""body"": 1, ""hull"": 3, ""mast"": 3}","{""body"": ""wood/shell"", ""hull"": ""wood/solid"", ""mast"": ""fabric/shell""}",0,1
+57b3fb45b6c484c8cd9052ebaae01826,train,watercraft,airborne_or_afloat,"{""frame"": 1, ""hull"": 2, ""mast"": 2}","{""frame"": ""metal/tube"", ""hull"": ""metal/shell"", ""mast"": ""metal/tube""}",0,1
+7cf500d15ff839e92f35bf9c34b31609,train,watercraft,airborne_or_afloat,"{""hull"": 2, ""leg"": 1, ""seat"": 2}","{""hull"": ""metal/shell"", ""leg"": ""metal/solid"", ""seat"": ""plastic/solid""}",0,1
+87f68a979aece6f71f29de30ec1bf6a3,train,watercraft,airborne_or_afloat,"{""hull"": 1, ""mast"": 2}","{""hull"": ""metal/shell"", ""mast"": ""metal/tube""}",0,1
+3948782a95f084b92336765b86c93d9,train,watercraft,airborne_or_afloat,"{""hull"": 2}","{""hull"": ""metal/shell""}",0,1
+7ba457477629beb8888d5ca4abf8aff,train,watercraft,airborne_or_afloat,{},{},1,1
+67b312f1ecd5e4a9810b5070d24f8934,train,watercraft,airborne_or_afloat,"{""hull"": 1, ""mast"": 1}","{""hull"": ""metal/shell"", ""mast"": ""metal/tube""}",0,1
+68925483ebc30618698ab31ac670e62f,train,watercraft,airborne_or_afloat,"{""hull"": 2, ""mast"": 2}","{""hull"": ""wood/shell"", ""mast"": ""wood/solid""}",0,1
+781eb96c0a6ef0b48a51001eb8d95d32,val,bench,free_standing,"{""back"": 1, ""leg"": 2, ""pole"": 2, ""seat"": 2}","{""back"": ""wood/solid"", ""leg"": ""wood/solid"", ""pole"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+8596664f3d7925cdfdeb515ad63cf4b0,val,bench,free_standing,"{""armrest"": 2, ""back"": 1, ""frame"": 3, ""leg"": 6, ""pole"": 1, ""seat"": 1}","{""armrest"": ""metal/tube"", ""back"": ""metal/shell"", ""frame"": ""metal/tube"", ""leg"": ""metal/tube"", ""pole"": ""metal/tube"", ""seat"": ""metal/shell""}",0,1
+84ef04bae77ca17d532e8683617554c4,val,cabinet,free_standing,"{""base"": 1, ""body"": 1}","{""base"": ""wood/solid"", ""body"": ""wood/shell""}",0,1
+7328b4c001a249ca39d3717288022c20,val,cabinet,free_standing,"{""body"": 1, ""door"": 1, ""drawer"": 1}","{""body"": ""wood/shell"", ""door"": ""wood/solid"", ""drawer"": ""wood/solid""}",1,1
+8f4e1c212f6631baa72c94415b7f58,val,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+8cfa9f11baad72e2ebb98dd2e3409b7c,val,car,free_standing,"{""body"": 1, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+98ac0106ad244505e04fc3fcc1c852e0,val,chair,free_standing,"{""frame"": 1, ""leg"": 4, ""pole"": 2, ""seat"": 1}","{""frame"": ""wood/solid"", ""leg"": ""wood/solid"", ""pole"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+791c488a167bd73f91663a74ccd2338,val,chair,free_standing,"{""arm"": 2, ""back"": 1, ""leg"": 4, ""seat"": 2, ""wheel"": 4}","{""arm"": ""plastic/solid"", ""back"": ""plastic/shell"", ""leg"": ""metal/tube"", ""seat"": ""plastic/shell"", ""wheel"": ""rubber/solid""}",0,1
+95df08344f4737e078785e24320d5ee9,val,display,free_standing,"{""base"": 1}","{""base"": ""metal/solid""}",0,1
+a6fe1a137c076e51d404da78b2c36d5d,val,display,free_standing,"{""back"": 1, ""base"": 1, ""pole"": 2, ""screen"": 1}","{""back"": ""plastic/shell"", ""base"": ""plastic/solid"", ""pole"": ""metal/tube"", ""screen"": ""plastic/shell""}",0,1
+77883e18cc08859ddb1afe6c464e7652,val,lamp,wall_mounted,"{""frame"": 1}","{""frame"": ""metal/tube""}",0,1
+6d14f1e95641dbb329a42a0444436860,val,lamp,wall_mounted,"{""arm"": 6, ""pole"": 1, ""shade"": 6}","{""arm"": ""plastic/solid"", ""pole"": ""metal/tube"", ""shade"": ""fabric/shell""}",0,1
+4fbadccbdd689b18b8708912bd92e115,val,sofa,free_standing,"{""back"": 2, ""base"": 2}","{""back"": ""upholstery/solid"", ""base"": ""upholstery/solid""}",0,1
+a1a4f5670251b8314b35a7d7cea7130,val,sofa,free_standing,"{""armrest"": 2, ""back"": 3, ""base"": 1, ""leg"": 4}","{""armrest"": ""leather/solid"", ""back"": ""metal/tube"", ""base"": ""leather/solid"", ""leg"": ""metal/tube""}",0,1
+161b5260bcc6f8fc9befe610bb4b9f25,val,table,free_standing,"{""base"": 6, ""leg"": 1, ""top"": 1}","{""base"": ""metal/solid"", ""leg"": ""metal/solid"", ""top"": ""stone/solid""}",0,1
+240ddf8b63318ef534506cc3910614fe,val,table,free_standing,"{""back"": 1, ""frame"": 3, ""leg"": 4, ""top"": 1}","{""back"": ""metal/tube"", ""frame"": ""metal/tube"", ""leg"": ""metal/tube"", ""top"": ""wood/solid""}",0,1
+8eeb2bec8499fc6ba60ce6f0a0028c13,val,watercraft,airborne_or_afloat,"{""body"": 1, ""hull"": 3, ""top"": 1}","{""body"": ""plastic/shell"", ""hull"": ""plastic/shell"", ""top"": ""plastic/shell""}",0,1
+60c58f42072396986d4334e260ec617d,val,watercraft,airborne_or_afloat,"{""hull"": 2, ""mast"": 1, ""wing"": 2}","{""hull"": ""plastic/shell"", ""mast"": ""metal/tube"", ""wing"": ""plastic/solid""}",0,1
+c8802eaffc7e595b2dc11eeca04f912e,test,bench,free_standing,,,0,1
+c8a2ce0e65da4b817b11ae648ea92233,test,bench,free_standing,,,0,1
+c930760585e923cbdeee898eeed8aea9,test,bench,free_standing,,,0,1
+c97683ce5dcea25ad1d789f3b2120d0,test,bench,free_standing,,,0,1
+ca0a5a3a4c5e255b20768660cf080d12,test,bench,free_standing,,,0,1
+b0709afab8a3d9ce7e65d4ecde1c77ce,test,cabinet,free_standing,,,0,1
+b12fd3c4e5912a7dd8b510632cc84b8c,test,cabinet,free_standing,,,0,1
+b154cb1a8dedb14345ef69cff7e6d57d,test,cabinet,free_standing,,,0,1
+b1e2647ec67a6402d616724413b4089e,test,cabinet,free_standing,,,0,1
+b1f23b772bfe59c2f766c600156dc40b,test,cabinet,free_standing,,,1,1
+cbe2dc469c47bb80425b2c354eccabaf,test,car,free_standing,,,0,1
+cbeb8998de880db684479d4c559a58d2,test,car,free_standing,,,0,1
+cc7f51159a1a12fea7fd25564c2e888e,test,car,free_standing,,,0,1
+ccc11d9428b8a61d2abd704290638859,test,car,free_standing,,,0,1
+ccc6b5ace9f5164d26068f53fe0ecf07,test,car,free_standing,,,0,1
+cbc47018135fc1b1462977c6d3c24550,test,chair,free_standing,,,0,1
+cbc76d55a04d5b2e1d9a8cea064f5297,test,chair,free_standing,,,0,1
+cbdfedbf2dbeed3a91f6e3ed62ffa5d1,test,chair,free_standing,,,0,1
+cc03a89a98cd2660c423490470c47d79,test,chair,free_standing,,,0,1
+cc5b5e367ad8eaf19fb4103277a6b93,test,chair,free_standing,,,0,1
+d83dcf0d435bbb87b6d41c42f7ade8c8,test,display,wall_mounted,,,1,1
+d854bf9f589e5a6e69a98c3ec2f88e7d,test,display,free_standing,,,0,1
+d9960f7455676e94a0a7b8ecc42036d5,test,display,free_standing,,,0,1
+d9bac9c418667d2ba62bc668cb34e698,test,display,wall_mounted,,,0,1
+d9c951f1008183e69755c35f0639c9f5,test,display,free_standing,,,0,1
+d1aed86c38d9ea6761462fc0fa9b0bb4,test,lamp,wall_mounted,,,0,1
+d1b15263933da857784a45ea6efa1d77,test,lamp,free_standing,,,0,1
+d1ec5f73a0d3d6e4f3ff0017952fe4bc,test,lamp,wall_mounted,,,1,1
+d284b73d5983b60f51f77a6d7299806,test,lamp,free_standing,,,0,1
+d2a4c36321c50c06d28b52ade6c7e48,test,lamp,free_standing,,,0,1
+ccb08f869edde5e6d8adf1ca87495d41,test,sofa,free_standing,,,0,1
+cd249bd432c4bc75b82cf928f6ed5338,test,sofa,free_standing,,,0,1
+cd74a153b605c6a3cabc196a7f35f1aa,test,sofa,free_standing,,,1,1
+cd9ef0c92376e604963cdf8b01c64c16,test,sofa,free_standing,,,1,1
+ce049a259cc2e624d5446ca68a7e06a3,test,sofa,free_standing,,,0,1
+cd4e8748514e028642d23b95defe1ce5,test,table,free_standing,,,0,1
+cd762ebd8c8ab61361a38c5058945a3a,test,table,free_standing,,,0,1
+cd91028b64fbfac2733464f54a85f798,test,table,free_standing,,,1,1
+cd94233033b1d958ef2438b4b778b7f8,test,table,free_standing,,,0,1
+cdb0bd21fd5d075bbd1f60c111786ed,test,table,free_standing,,,0,1
+cdaff2fe98efb90058a8952c93ff9829,test,watercraft,airborne_or_afloat,,,0,1
+cdb70178e2562e7a80ac63732535bbcc,test,watercraft,airborne_or_afloat,,,0,1
+cdfe819679f7c2e2916576b265053633,test,watercraft,airborne_or_afloat,,,0,1
+ce15225b24bb4ed2742fb0ba5ae222f2,test,watercraft,airborne_or_afloat,,,1,1
+cfd92436ff0d0779b011f864ecc25526,test,watercraft,airborne_or_afloat,,,1,1
+468e504d8c28d8c9b8b8dbe00be04f1d,train,airplane,airborne_or_afloat,"{""fuselage"": 1, ""tail"": 3, ""wing"": 2}","{""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+b3066d613364710797020a1f4453e3a4,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 3, ""wing"": 1}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+a73be4c48272735df64801ad2940cdd5,train,airplane,airborne_or_afloat,"{""fuselage"": 1, ""tail"": 2, ""wing"": 2}","{""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+2b8bcb6e208a69b16a3383b58c4a9330,train,airplane,airborne_or_afloat,"{""engine"": 1, ""fuselage"": 1, ""tail"": 2, ""wing"": 1}","{""engine"": ""metal/solid"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+b4de0e888e562f40873ec74c119307b9,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 4, ""wing"": 2}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+237b5aa80b3d3461d1d47c38683a697d,train,airplane,airborne_or_afloat,"{""engine"": 1, ""fuselage"": 1, ""wing"": 2}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+79784107e5be61a562347b4731688b0f,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 2, ""wing"": 2}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+b5589ad89ceab860123d1d349cb8cfb9,train,airplane,airborne_or_afloat,"{""engine"": 4, ""hull"": 2, ""pole"": 1}","{""engine"": ""metal/solid"", ""hull"": ""metal/shell"", ""pole"": ""metal/solid""}",0,1
+1ea7a36e4f353416fe1f6e05091d5d9,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 2, ""wing"": 2}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+8af730a8f082af9167b9bb226efd81df,train,airplane,airborne_or_afloat,"{""fuselage"": 1, ""tail"": 4, ""wing"": 2}","{""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+64f01ada275ba83df1218670339368db,train,airplane,airborne_or_afloat,"{""fuselage"": 1, ""tail"": 3, ""wing"": 2}","{""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,2
+aa0802b8b940b7222296d88107d065f6,train,airplane,airborne_or_afloat,"{""fuselage"": 1, ""hull"": 2, ""wing"": 2}","{""fuselage"": ""metal/shell"", ""hull"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+926749549b15941e6455d739a5cbd8d7,train,airplane,airborne_or_afloat,"{""engine"": 4, ""fuselage"": 2, ""tail"": 5, ""wing"": 3}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+b2ae4acd6774f410833bb0b457d51a52,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 2, ""wing"": 2}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+b702e35f4a59e81f64801ad2940cdd5,train,airplane,airborne_or_afloat,"{""fuselage"": 1, ""wing"": 2}","{""fuselage"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+2c64c521c114df40e51f766854841067,train,airplane,airborne_or_afloat,"{""fuselage"": 1, ""tail"": 1, ""wing"": 2}","{""fuselage"": ""metal/shell"", ""tail"": ""metal/solid"", ""wing"": ""metal/solid""}",0,1
+15442b53631b7e88232438a710acf1da,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 2, ""wing"": 2}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+4385e4300e72e49e90b1d6deb98feec6,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 3, ""wing"": 2}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+a9a7f21271b3efbaf446f92b52bbd82a,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 3, ""wing"": 4}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+47e48c70040beb9c8db97d9bc169245,train,airplane,airborne_or_afloat,"{""engine"": 2, ""fuselage"": 1, ""tail"": 3, ""wing"": 2}","{""engine"": ""metal/shell"", ""fuselage"": ""metal/shell"", ""tail"": ""metal/shell"", ""wing"": ""metal/shell""}",0,1
+613e9e33ebb303b0e9e2744369bf17a3,train,bench,free_standing,"{""armrest"": 2, ""back"": 1, ""frame"": 3, ""leg"": 4, ""seat"": 4}","{""armrest"": ""wood/solid"", ""back"": ""wood/solid"", ""frame"": ""wood/solid"", ""leg"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+94bd6118c10de515d201085e80edb26a,train,bench,free_standing,"{""arm"": 4, ""back"": 1, ""leg"": 2, ""seat"": 2}","{""arm"": ""metal/tube"", ""back"": ""metal/shell"", ""leg"": ""metal/tube"", ""seat"": ""metal/shell""}",0,1
+874577f61fe70621a1370c1659f8eb45,train,bench,free_standing,"{""leg"": 3, ""seat"": 1}","{""leg"": ""metal/tube"", ""seat"": ""wood/solid""}",0,1
+7de0323af143c38bd4d8765e3910f617,train,bench,free_standing,"{""back"": 1, ""frame"": 3}","{""back"": ""metal/tube"", ""frame"": ""metal/tube""}",0,1
+92f1fa8d3b5da497ad5067eac75a07f7,train,bench,free_standing,"{""seat"": 1}","{""seat"": ""wood/solid""}",0,1
+a03c239b05374a837c8303a5f3977966,train,bench,free_standing,"{""base"": 2, ""pole"": 2, ""seat"": 1}","{""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""seat"": ""wood/solid""}",0,1
+7536b671103f96e5b12a55dfcc392e26,train,bench,free_standing,"{""armrest"": 2, ""back"": 1, ""leg"": 6, ""seat"": 1}","{""armrest"": ""metal/tube"", ""back"": ""metal/tube"", ""leg"": ""metal/tube"", ""seat"": ""metal/tube""}",0,1
+16592a1467b7751fbb9faba74eec2c74,train,bench,free_standing,"{""armrest"": 4, ""back"": 1, ""leg"": 2, ""seat"": 1}","{""armrest"": ""metal/tube"", ""back"": ""metal/shell"", ""leg"": ""metal/solid"", ""seat"": ""metal/shell""}",0,1
+30ad23a8f6a3a4479725f8348364f5a8,train,cabinet,free_standing,"{""body"": 1, ""drawer"": 4}","{""body"": ""wood/shell"", ""drawer"": ""wood/solid""}",0,1
+1ded292e60cf7f11178e7d331e641179,train,cabinet,free_standing,"{""body"": 1}","{""body"": ""metal/shell""}",0,1
+696c0051a5d5db993bd5bed2701d5593,train,cabinet,free_standing,"{""back"": 2, ""body"": 1, ""wheel"": 2}","{""back"": ""rubber/solid"", ""body"": ""metal/shell"", ""wheel"": ""rubber/solid""}",0,1
+74c692a9018b66592246f58eda789fa1,train,cabinet,free_standing,"{""back"": 1, ""base"": 1, ""shelf"": 6, ""top"": 1}","{""back"": ""wood/solid"", ""base"": ""wood/solid"", ""shelf"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+46bb63196198ffa2fc98aa4b97627df6,train,cabinet,free_standing,"{""body"": 1, ""leg"": 4, ""top"": 1}","{""body"": ""wood/shell"", ""leg"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+721c788bb55b083ae8a9bc001231a118,train,cabinet,free_standing,"{""base"": 2, ""drawer"": 1, ""leg"": 4}","{""base"": ""wood/shell"", ""drawer"": ""wood/shell"", ""leg"": ""wood/solid""}",0,1
+4e89985989c6a1936aedbd2a02b96953,train,cabinet,wall_mounted,"{""body"": 1, ""door"": 1, ""screen"": 1}","{""body"": ""metal/shell"", ""door"": ""metal/shell"", ""screen"": ""glass/solid""}",0,1
+367044e655cdce1f109be8beeb87a681,train,cabinet,free_standing,"{""back"": 1, ""drawer"": 1, ""pole"": 4, ""shelf"": 2}","{""back"": ""wood/solid"", ""drawer"": ""wood/shell"", ""pole"": ""wood/solid"", ""shelf"": ""wood/solid""}",0,1
+72502c40fc59b62f4fb68b983a4df738,train,car,free_standing,"{""body"": 2, ""wheel"": 6}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+911029433b8ff0f1afe1d4530f4c6e24,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+51db4b49c5fc04a1d2350421a9405ba,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+662cd6478fa3dd482d7d789814cae761,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+2ccc8183090b97cb21a66e8dfcce514a,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+1aeee7288b89ec1cc805dfe4ca9f2fdb,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+1b23106e1c447efc36c8c5d8a85eb4f9,train,car,free_standing,"{""body"": 2, ""wheel"": 4}","{""body"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+265559742ce70231fc6d5ebddbbbc39f,train,car,free_standing,"{""body"": 2, ""hull"": 1, ""wheel"": 4}","{""body"": ""metal/shell"", ""hull"": ""metal/shell"", ""wheel"": ""rubber/shell""}",0,1
+41bd68dd23107cc4b0aa56928723eca5,train,car,free_standing,"{""body"": 1, ""engine"": 1, ""wheel"": 4, ""wing"": 2}","{""body"": ""metal/shell"", ""engine"": ""metal/shell"", ""wheel"": ""rubber/shell"", ""wing"": ""metal/solid""}",0,1
+379f0efc898d7a7e9fe74a48bbc553d7,train,chair,free_standing,"{""back"": 2, ""leg"": 4, ""seat"": 1}","{""back"": ""wood/solid"", ""leg"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+a85e81c62bed11ea7f4e21263a28c500,train,chair,free_standing,"{""back"": 1, ""base"": 1, ""pole"": 1}","{""back"": ""plastic/shell"", ""base"": ""metal/solid"", ""pole"": ""metal/solid""}",0,1
+3a9de2db9d78546892979c651b40698c,train,chair,wall_mounted,"{""arm"": 2, ""back"": 1, ""base"": 1, ""seat"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""seat"": ""upholstery/solid""}",0,1
+4499729e53c858ae71a782a4379556c7,train,chair,free_standing,"{""back"": 1, ""leg"": 4, ""pole"": 2, ""seat"": 1}","{""back"": ""metal/tube"", ""leg"": ""metal/tube"", ""pole"": ""metal/tube"", ""seat"": ""wood/solid""}",0,1
+1022fe7dd03f6a4d4d5ad9f13ac9f4e7,train,chair,free_standing,"{""armrest"": 2, ""back"": 1, ""leg"": 5, ""pole"": 1, ""seat"": 2, ""wheel"": 5}","{""armrest"": ""plastic/solid"", ""back"": ""leather/solid"", ""leg"": ""plastic/solid"", ""pole"": ""metal/tube"", ""seat"": ""leather/solid"", ""wheel"": ""plastic/solid""}",0,1
+9b359e42a5bc98572085b87de8f7581b,train,chair,free_standing,"{""frame"": 1, ""leg"": 2, ""pole"": 2, ""seat"": 1}","{""frame"": ""metal/tube"", ""leg"": ""metal/tube"", ""pole"": ""metal/tube"", ""seat"": ""metal/shell""}",0,1
+3b5eb8c85130476a38dc42f802aebe31,train,chair,free_standing,"{""arm"": 2, ""back"": 2, ""leg"": 2, ""seat"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""leg"": ""metal/solid"", ""seat"": ""upholstery/solid""}",0,1
+50b4851d6e067f9bdfcd57c2094a665f,train,chair,free_standing,"{""frame"": 1, ""leg"": 4, ""seat"": 1}","{""frame"": ""wood/solid"", ""leg"": ""wood/solid"", ""seat"": ""wood/solid""}",0,1
+72b55fd0ec85d68164ac9dbe3ce7e6be,train,display,wall_mounted,"{""arm"": 2, ""screen"": 1}","{""arm"": ""metal/tube"", ""screen"": ""plastic/shell""}",0,1
+2d828dc0e75a47ab760433abc0037bf6,train,display,wall_mounted,"{""back"": 1, ""frame"": 1}","{""back"": ""plastic/solid"", ""frame"": ""metal/tube""}",0,1
+ab69e803c34c6b8536871b478a4420ba,train,display,free_standing,"{""base"": 1, ""pole"": 1, ""screen"": 1}","{""base"": ""metal/shell"", ""pole"": ""plastic/solid"", ""screen"": ""plastic/shell""}",0,1
+9a24880343d943f7ec059109909662d2,train,display,free_standing,"{""base"": 2, ""pole"": 2, ""screen"": 2}","{""base"": ""metal/solid"", ""pole"": ""plastic/solid"", ""screen"": ""plastic/shell""}",0,2
+3057eaec13a196fd5b244f7c2ed32e73,train,display,free_standing,"{""base"": 1, ""body"": 1, ""pole"": 1, ""screen"": 1}","{""base"": ""plastic/solid"", ""body"": ""plastic/shell"", ""pole"": ""plastic/solid"", ""screen"": ""plastic/shell""}",0,1
+830b29f6fe5d9e51542a2cfb40957ec8,train,display,free_standing,"{""back"": 1, ""base"": 1, ""pole"": 1, ""screen"": 1}","{""back"": ""plastic/shell"", ""base"": ""plastic/solid"", ""pole"": ""plastic/shell"", ""screen"": ""plastic/shell""}",0,1
+2361d8f169a7f3479ed83bc63b2fb8ab,train,display,free_standing,"{""base"": 1, ""body"": 1, ""pole"": 1, ""screen"": 1}","{""base"": ""plastic/solid"", ""body"": ""plastic/shell"", ""pole"": ""plastic/solid"", ""screen"": ""plastic/shell""}",0,1
+40c53f54e7fb0e3ff4c409c17e0a5165,train,display,wall_mounted,"{""body"": 1}","{""body"": ""plastic/shell""}",0,1
+23c99db82c910931e2c8e43c97ec5a85,train,display,wall_mounted,{},{},0,1
+9cfefdc1e63a3c2535836c728d324152,train,lamp,wall_mounted,"{""arm"": 10, ""pole"": 1}","{""arm"": ""metal/tube"", ""pole"": ""metal/tube""}",0,1
+52783aa89adf06f3250c527721570ba0,train,lamp,wall_mounted,"{""base"": 1, ""pole"": 1, ""shade"": 2}","{""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""shade"": ""plastic/solid""}",0,1
+1a3127ade9d7eca4fde8830b9596d8b9,train,lamp,free_standing,"{""arm"": 1, ""base"": 1, ""pole"": 1, ""shade"": 1}","{""arm"": ""metal/tube"", ""base"": ""metal/solid"", ""pole"": ""metal/shell"", ""shade"": ""metal/shell""}",0,1
+13c127aad3fc8e6af51fa0238791f5dc,train,lamp,wall_mounted,"{""shade"": 1}","{""shade"": ""metal/shell""}",0,1
+9d1e04bd3df11256bef045a510a22fbb,train,lamp,free_standing,"{""base"": 2, ""pole"": 1}","{""base"": ""stone/solid"", ""pole"": ""stone/solid""}",0,1
+4b3bc509cc074ea5ccfcde790fc2f661,train,lamp,free_standing,"{""arm"": 1, ""base"": 1, ""pole"": 1, ""shade"": 1}","{""arm"": ""metal/tube"", ""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""shade"": ""metal/shell""}",0,1
+a5b8eda3cc13acfbbc8967b0321bd9d2,train,lamp,wall_mounted,"{""arm"": 1, ""pole"": 2, ""shade"": 1}","{""arm"": ""metal/tube"", ""pole"": ""metal/tube"", ""shade"": ""glass/shell""}",0,1
+3a5a0f4c78e17b284f0c4075db76b7c,train,lamp,free_standing,"{""arm"": 1, ""base"": 2, ""pole"": 1}","{""arm"": ""metal/tube"", ""base"": ""metal/solid"", ""pole"": ""metal/tube""}",0,1
+91ae8db92f3dd88b55a8aec4bacc60b8,train,loudspeaker,free_standing,"{""back"": 1, ""driver"": 1, ""leg"": 4, ""top"": 1}","{""back"": ""wood/solid"", ""driver"": ""metal/shell"", ""leg"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+548f94cd0c5fba501148996e35417db6,train,loudspeaker,wall_mounted,"{""back"": 1, ""body"": 1}","{""back"": ""plastic/shell"", ""body"": ""plastic/shell""}",0,1
+aff81ceb0788c2c2d77f9c6ccbaf6fcc,train,loudspeaker,free_standing,{},{},0,1
+84d2d9ad08b4c39029cd33b1c7847c1d,train,loudspeaker,wall_mounted,{},{},0,1
+702c2f9c3e8770b534943af333340cd2,train,loudspeaker,free_standing,"{""back"": 1, ""driver"": 1}","{""back"": ""plastic/solid"", ""driver"": ""plastic/shell""}",0,1
+292353a763d0870432af7736a533c197,train,loudspeaker,free_standing,{},{},0,1
+6d070eaa65ffa57193fef5a7dc080ac7,train,loudspeaker,wall_mounted,{},{},0,1
+96ff36cb731b29a61ad88f716ea80910,train,loudspeaker,free_standing,"{""back"": 1, ""base"": 1, ""driver"": 4}","{""back"": ""plastic/shell"", ""base"": ""metal/solid"", ""driver"": ""plastic/solid""}",0,1
+4d033564f0dcb412afac285245c66df0,train,loudspeaker,free_standing,"{""base"": 1, ""pole"": 1, ""screen"": 1, ""speaker"": 2}","{""base"": ""metal/solid"", ""pole"": ""metal/solid"", ""screen"": ""plastic/shell"", ""speaker"": ""wood/shell""}",0,1
+161de75c52763afade3a1fb6044fe536,train,loudspeaker,wall_mounted,{},{},0,1
+4014de6b20178cb92633ff66beb9cf31,train,loudspeaker,free_standing,"{""base"": 1}","{""base"": ""metal/solid""}",0,1
+8c18ef2a9170a8144884161c20b458b0,train,loudspeaker,wall_mounted,"{""body"": 1}","{""body"": ""plastic/shell""}",0,1
+3e16cce54c6f0b0f8c21317f25d028ee,train,loudspeaker,free_standing,"{""base"": 1, ""pole"": 2, ""tail"": 1}","{""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""tail"": ""plastic/solid""}",0,1
+78d16c052215997b925c6624a25951b5,train,loudspeaker,free_standing,"{""body"": 1, ""door"": 1}","{""body"": ""wood/shell"", ""door"": ""wood/solid""}",0,1
+3aa8876d86cf481d3fd2d4d929afab9,train,loudspeaker,free_standing,"{""body"": 2, ""door"": 1}","{""body"": ""wood/shell"", ""door"": ""wood/solid""}",0,1
+3fc0513ac3bf11c873d25f4e2e3775f1,train,loudspeaker,free_standing,"{""driver"": 1, ""leg"": 4}","{""driver"": ""plastic/solid"", ""leg"": ""metal/solid""}",0,1
+481705a12fb7d10a20363e2561dd589a,train,loudspeaker,wall_mounted,"{""driver"": 2}","{""driver"": ""plastic/solid""}",0,1
+6bf052e16794f2a73e1b2d018c0512,train,loudspeaker,free_standing,"{""driver"": 2}","{""driver"": ""plastic/shell""}",0,1
+9cd16abcc7fa224ce029fab54b6cfbd,train,loudspeaker,free_standing,"{""driver"": 2, ""frame"": 1}","{""driver"": ""plastic/solid"", ""frame"": ""plastic/solid""}",0,1
+37325d57c8ea891ad77ea5e1afa5bfe6,train,loudspeaker,free_standing,{},{},0,1
+3728ea8fca746a8d52499cf3d29e4e95,train,rifle,handheld,"{""barrel"": 1, ""magazine"": 1, ""scope"": 2, ""stock"": 1}","{""barrel"": ""metal/solid"", ""magazine"": ""metal/shell"", ""scope"": ""metal/solid"", ""stock"": ""plastic/shell""}",0,1
+299416940399c3729d05095e3aff5e6c,train,rifle,handheld,"{""barrel"": 1, ""stock"": 1}","{""barrel"": ""metal/tube"", ""stock"": ""wood/solid""}",0,1
+710148ab44c6e48441c4ee8eaf0d3f6e,train,rifle,handheld,"{""barrel"": 2, ""scope"": 2, ""stock"": 1}","{""barrel"": ""metal/tube"", ""scope"": ""metal/tube"", ""stock"": ""metal/tube""}",0,1
+7231363d3ec4da1c9a6e43b878d5b335,train,rifle,handheld,"{""barrel"": 1, ""magazine"": 1, ""pole"": 1}","{""barrel"": ""metal/tube"", ""magazine"": ""metal/shell"", ""pole"": ""plastic/solid""}",0,1
+561430988b5af11bd04b05b0f20a897b,train,rifle,,"{""barrel"": 1, ""magazine"": 1, ""scope"": 2, ""stock"": 2}","{""barrel"": ""metal/tube"", ""magazine"": ""plastic/solid"", ""scope"": ""metal/solid"", ""stock"": ""metal/tube""}",0,1
+a5f8af7423a45b293568a24dac4b6dc2,train,rifle,handheld,"{""barrel"": 1, ""body"": 1, ""frame"": 1, ""magazine"": 1, ""scope"": 1}","{""barrel"": ""metal/tube"", ""body"": ""metal/shell"", ""frame"": ""metal/solid"", ""magazine"": ""metal/solid"", ""scope"": ""metal/solid""}",0,1
+8a95676f5965c580276c3d558130f8b4,train,rifle,handheld,"{""barrel"": 1, ""magazine"": 1, ""stock"": 2}","{""barrel"": ""metal/solid"", ""magazine"": ""metal/shell"", ""stock"": ""metal/tube""}",0,1
+179764bc36fa4246fbf44f447f38c175,train,rifle,handheld,"{""arm"": 1, ""barrel"": 1, ""magazine"": 1, ""scope"": 3, ""stock"": 1}","{""arm"": ""plastic/solid"", ""barrel"": ""metal/tube"", ""magazine"": ""metal/shell"", ""scope"": ""metal/solid"", ""stock"": ""plastic/solid""}",0,1
+3d6ea8a01c3330ea8b22dc3851acefdd,train,rifle,handheld,"{""barrel"": 1, ""stock"": 1}","{""barrel"": ""metal/tube"", ""stock"": ""plastic/solid""}",0,1
+5febb85000f9df46c2e0257dfc41d300,train,rifle,handheld,"{""scope"": 2, ""stock"": 2}","{""scope"": ""metal/solid"", ""stock"": ""wood/solid""}",0,1
+8181c6ea706bff129f433921788191f3,train,rifle,handheld,"{""barrel"": 1, ""magazine"": 1, ""scope"": 1, ""stock"": 2}","{""barrel"": ""metal/solid"", ""magazine"": ""plastic/solid"", ""scope"": ""metal/solid"", ""stock"": ""metal/tube""}",0,1
+4e42faa1861597c9f2c612775ea2be4f,train,rifle,handheld,"{""barrel"": 1, ""magazine"": 1, ""scope"": 1, ""stock"": 2}","{""barrel"": ""metal/tube"", ""magazine"": ""plastic/shell"", ""scope"": ""metal/tube"", ""stock"": ""metal/tube""}",0,1
+9dd3d881c473a5323666119626b2af32,train,rifle,handheld,"{""barrel"": 1, ""magazine"": 1, ""scope"": 2, ""stock"": 1}","{""barrel"": ""metal/tube"", ""magazine"": ""metal/shell"", ""scope"": ""metal/solid"", ""stock"": ""wood/solid""}",0,1
+18a1fb21c8c1c18f4dbc4096bca262f3,train,rifle,handheld,"{""barrel"": 1, ""magazine"": 1, ""pole"": 1, ""scope"": 1}","{""barrel"": ""metal/tube"", ""magazine"": ""metal/shell"", ""pole"": ""metal/tube"", ""scope"": ""metal/solid""}",0,1
+2ab086ef262c8688d6a71f46c1c1c5da,train,rifle,handheld,"{""barrel"": 1, ""magazine"": 1, ""stock"": 1}","{""barrel"": ""metal/solid"", ""magazine"": ""metal/solid"", ""stock"": ""metal/shell""}",0,1
+97a75366f7c6ef24b8d6e958e0707d71,train,rifle,handheld,"{""barrel"": 1, ""leg"": 2, ""magazine"": 1, ""pole"": 1, ""scope"": 1, ""stock"": 2}","{""barrel"": ""metal/tube"", ""leg"": ""plastic/solid"", ""magazine"": ""metal/solid"", ""pole"": ""plastic/solid"", ""scope"": ""metal/tube"", ""stock"": ""metal/solid""}",0,1
+27b6d2084f80ef3a7b7f00333604764a,train,rifle,handheld,"{""barrel"": 2, ""scope"": 3, ""stock"": 1}","{""barrel"": ""metal/tube"", ""scope"": ""metal/solid"", ""stock"": ""wood/solid""}",0,1
+94bc0758fb14e8de104a9760d2a92bd3,train,rifle,handheld,"{""barrel"": 2, ""leg"": 2, ""magazine"": 1, ""scope"": 1, ""stock"": 1}","{""barrel"": ""metal/tube"", ""leg"": ""metal/tube"", ""magazine"": ""metal/solid"", ""scope"": ""metal/tube"", ""stock"": ""metal/solid""}",0,1
+39219da571e93e9825c70fb1df3f879b,train,rifle,handheld,"{""barrel"": 1, ""scope"": 1, ""stock"": 1}","{""barrel"": ""metal/tube"", ""scope"": ""metal/tube"", ""stock"": ""wood/solid""}",0,1
+8894650164a2222b1a857c47fd0ecdc3,train,rifle,handheld,"{""barrel"": 3, ""frame"": 1, ""magazine"": 2, ""scope"": 1, ""stock"": 1}","{""barrel"": ""metal/tube"", ""frame"": ""plastic/solid"", ""magazine"": ""metal/shell"", ""scope"": ""metal/solid"", ""stock"": ""metal/tube""}",0,1
+20f82d98b188f16cad885ade4bf3150c,train,sofa,free_standing,"{""arm"": 2, ""back"": 3, ""base"": 1, ""leg"": 4, ""seat"": 2}","{""arm"": ""metal/tube"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""leg"": ""metal/tube"", ""seat"": ""upholstery/solid""}",0,1
+8701046c07327e3063f9008a349ae40b,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""seat"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""seat"": ""upholstery/solid""}",0,1
+5d2ff1a62e9d58baeaf288f952624966,train,sofa,free_standing,"{""arm"": 1, ""back"": 1, ""base"": 1, ""leg"": 4}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""leg"": ""wood/solid""}",0,1
+4ae401feb8499f5c9f2349486c570dd4,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 1, ""seat"": 2}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""seat"": ""upholstery/solid""}",0,1
+a3604a6631bdd53b593ebeeedbff73b,train,sofa,free_standing,"{""armrest"": 1, ""back"": 5, ""base"": 2, ""leg"": 6, ""seat"": 2}","{""armrest"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""leg"": ""metal/tube"", ""seat"": ""upholstery/solid""}",0,1
+accb504861a4091b894b04fea82e6039,train,sofa,free_standing,"{""arm"": 2, ""back"": 3, ""base"": 1, ""leg"": 4, ""seat"": 2}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid"", ""leg"": ""wood/solid"", ""seat"": ""upholstery/solid""}",0,1
+79a9aa1e8b3b108cc48383e281a276ec,train,sofa,free_standing,"{""arm"": 2, ""back"": 1, ""base"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid""}",0,1
+aa8b70ecfdd237bbf91663a74ccd2338,train,sofa,free_standing,"{""arm"": 1, ""back"": 1, ""base"": 1}","{""arm"": ""upholstery/solid"", ""back"": ""upholstery/solid"", ""base"": ""upholstery/solid""}",0,1
+50336797d9a86e9625d9442054ff1a51,train,table,free_standing,"{""base"": 2, ""pole"": 1, ""top"": 1}","{""base"": ""wood/solid"", ""pole"": ""wood/solid"", ""top"": ""glass/solid""}",0,1
+6726c2d72f835554781ba0fdb47276df,train,table,free_standing,"{""frame"": 1, ""leg"": 2, ""seat"": 1}","{""frame"": ""stone/solid"", ""leg"": ""stone/solid"", ""seat"": ""wood/solid""}",0,1
+279c8601278e827dab610b0c94236463,train,table,free_standing,"{""base"": 1, ""pole"": 1, ""top"": 1}","{""base"": ""metal/solid"", ""pole"": ""metal/tube"", ""top"": ""wood/solid""}",0,1
+6ec67ee0e57282c01e6058fbce2703bb,train,table,free_standing,"{""back"": 1, ""body"": 1, ""drawer"": 2, ""frame"": 3, ""leg"": 4, ""top"": 1}","{""back"": ""wood/solid"", ""body"": ""wood/shell"", ""drawer"": ""wood/solid"", ""frame"": ""wood/solid"", ""leg"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+919b2b8877c90f6885718c281d7fdf61,train,table,free_standing,"{""base"": 1, ""shelf"": 1, ""top"": 1}","{""base"": ""wood/solid"", ""shelf"": ""glass/solid"", ""top"": ""glass/solid""}",0,1
+45c2a08625ade6e5e50eebdd2d05baeb,train,table,free_standing,"{""leg"": 4, ""shelf"": 1, ""top"": 1}","{""leg"": ""metal/tube"", ""shelf"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+631028ddb76eed4dbb0085d0daabdaea,train,table,free_standing,"{""back"": 4, ""base"": 1, ""frame"": 4, ""leg"": 4}","{""back"": ""metal/tube"", ""base"": ""metal/shell"", ""frame"": ""metal/tube"", ""leg"": ""metal/tube""}",0,1
+5dbdb35766fd2d4c9f4b4145f6688869,train,table,free_standing,"{""leg"": 4, ""top"": 1}","{""leg"": ""wood/solid"", ""top"": ""wood/solid""}",0,1
+295d6f0caa702a1a2f58405e4baaa2ed,train,telephone,lies_flat,"{""body"": 1}","{""body"": ""plastic/solid""}",0,1
+5dcb666efc36d9a68480fb9b9f30e540,train,telephone,wall_mounted,{},{},0,1
+3aa2fd5054465056e25336bb76be9963,train,telephone,wall_mounted,"{""body"": 1, ""keypad"": 1, ""screen"": 1}","{""body"": ""plastic/shell"", ""keypad"": ""plastic/solid"", ""screen"": ""glass/solid""}",0,1
+74dd744f5c5b9d132fb56cff2a0f826,train,telephone,lies_flat,"{""frame"": 1, ""screen"": 2}","{""frame"": ""metal/shell"", ""screen"": ""glass/solid""}",0,1
+1ac1e6fc09611ff049c647f92ae11714,train,telephone,wall_mounted,"{""body"": 1, ""screen"": 1}","{""body"": ""plastic/shell"", ""screen"": ""glass/solid""}",0,1
+83dedc1afeb57e199edca1fee171b669,train,telephone,lies_flat,"{""body"": 1}","{""body"": ""metal/shell""}",0,1
+b18f0d53dd3db1999410a04d09c14d1a,train,telephone,handheld,"{""body"": 1, ""keypad"": 1, ""top"": 1}","{""body"": ""plastic/shell"", ""keypad"": ""plastic/solid"", ""top"": ""plastic/shell""}",0,1
+57daa58dd0715c58beafa80aadbc3232,train,telephone,wall_mounted,"{""back"": 1, ""keypad"": 1, ""screen"": 1}","{""back"": ""plastic/shell"", ""keypad"": ""plastic/solid"", ""screen"": ""plastic/shell""}",0,1
+4458a5056f633fa13abacfd1353cca42,train,telephone,wall_mounted,"{""back"": 1, ""frame"": 4}","{""back"": ""wood/solid"", ""frame"": ""wood/solid""}",0,1
+a0a41f9444733969c3d30d5f04be159e,train,telephone,lies_flat,"{""body"": 1, ""screen"": 1}","{""body"": ""plastic/shell"", ""screen"": ""glass/solid""}",0,1
+97e214d6b93e012f6337fbfda5096043,train,telephone,wall_mounted,"{""top"": 2}","{""top"": ""stone/solid""}",0,1
+678ec09bbde5f116716c29316ac4d0a0,train,telephone,lies_flat,"{""body"": 1, ""screen"": 1}","{""body"": ""metal/shell"", ""screen"": ""glass/solid""}",0,1
+5413423e80c9f264abe7f17e61fac246,train,telephone,wall_mounted,"{""keypad"": 1, ""top"": 1}","{""keypad"": ""plastic/solid"", ""top"": ""plastic/shell""}",0,1
+74aab120cfb4d88257de0221db0b9d32,train,telephone,handheld,"{""body"": 1, ""keypad"": 1, ""screen"": 1}","{""body"": ""plastic/shell"", ""keypad"": ""plastic/solid"", ""screen"": ""glass/solid""}",0,1
+8b174c67bfa00f03df269b2c62a1bd4a,train,telephone,wall_mounted,"{""body"": 1, ""screen"": 1}","{""body"": ""metal/shell"", ""screen"": ""glass/solid""}",0,1
+6ff995a8e9faa6e83e43be0b542efff8,train,telephone,lies_flat,"{""body"": 1, ""screen"": 1}","{""body"": ""plastic/shell"", ""screen"": ""glass/solid""}",0,1
+937b3450c8976f3393078ad6013586e7,train,telephone,lies_flat,"{""body"": 1, ""screen"": 1}","{""body"": ""plastic/shell"", ""screen"": ""glass/solid""}",0,1
+5deb3e8911dbef1adce6ba04fb42df,train,telephone,wall_mounted,"{""body"": 1}","{""body"": ""plastic/shell""}",0,1
+8ede5d8c00e10a2ff35554ebed2bf2,train,telephone,lies_flat,"{""back"": 1, ""body"": 1}","{""back"": ""plastic/solid"", ""body"": ""metal/shell""}",0,1
+b159743a482e73baa56eeaf8467b96e,train,telephone,lies_flat,"{""body"": 1}","{""body"": ""plastic/shell""}",0,1
+8b0d1cd6731593974543d90faa1260e8,train,watercraft,airborne_or_afloat,"{""hull"": 2, ""pole"": 1}","{""hull"": ""plastic/shell"", ""pole"": ""metal/solid""}",0,1
+3625522559a753b78dd2cbb9124e6d20,train,watercraft,airborne_or_afloat,"{""body"": 2, ""hull"": 2, ""mast"": 1}","{""body"": ""plastic/shell"", ""hull"": ""plastic/shell"", ""mast"": ""metal/tube""}",0,1
+5b6044746e12fb6733b68f5ec4e8a690,train,watercraft,wall_mounted,"{""body"": 1, ""hull"": 2, ""mast"": 1, ""pole"": 2}","{""body"": ""plastic/shell"", ""hull"": ""plastic/shell"", ""mast"": ""metal/tube"", ""pole"": ""metal/tube""}",0,1
+43bc1dd4f4d7f07a84f7e91f7eafd792,train,watercraft,airborne_or_afloat,"{""body"": 1, ""hull"": 1}","{""body"": ""plastic/shell"", ""hull"": ""plastic/shell""}",0,1
+5a3924c1fb78bb908dea00b146cfa3de,train,watercraft,airborne_or_afloat,"{""hull"": 2, ""pole"": 1}","{""hull"": ""wood/shell"", ""pole"": ""wood/solid""}",0,1
+3970dff155f0a8731aa129fffe673b3e,train,watercraft,airborne_or_afloat,"{""hull"": 2, ""mast"": 1}","{""hull"": ""metal/shell"", ""mast"": ""metal/tube""}",0,1
+6e739e28803bbf257446ad526c7486ad,train,watercraft,airborne_or_afloat,"{""hull"": 2}","{""hull"": ""plastic/shell""}",0,1
+3f3912cf68cd28eed7259ae7450dc47b,train,watercraft,wall_mounted,"{""body"": 1, ""frame"": 1, ""hull"": 2}","{""body"": ""metal/shell"", ""frame"": ""wood/solid"", ""hull"": ""metal/shell""}",0,1
+bb38d29611ba34572af1006be0f51835,val,airplane,airborne_or_afloat,,,0,1
+bdfbf1c555dacd9d325212819caa597d,val,airplane,airborne_or_afloat,,,0,1
+b65f1141e4eb2529100a6411eafa7455,val,bench,free_standing,,,0,1
+b2b856a8e25eb566ad5067eac75a07f7,val,bench,free_standing,,,0,1
+a53a96efb6b9f29a490ad276cd2af3a4,val,cabinet,free_standing,,,0,1
+a679e4fb660b3751f51f77a6d7299806,val,cabinet,free_standing,,,0,1
+bbaef5a610b0b4d5368f3995546e59c8,val,car,free_standing,,,0,1
+ca44101f11f4346a34e8e5a47ae999,val,car,free_standing,,,0,1
+c447f8e63d691e6f44d8225a445f54eb,val,chair,free_standing,,,0,1
+bd4fb5e30bd993727eaeab1f0c9120b7,val,chair,free_standing,,,0,1
+c7185c6e5dd741e139b7c00cb61e68ec,val,display,free_standing,,,0,1
+d32688a505930c96e2c8e43c97ec5a85,val,display,wall_mounted,,,0,1
+c1532683707c38b51cce8c25b11ccdd9,val,lamp,free_standing,,,0,1
+c5946f7781bf5167aa6c5592e5d8022c,val,lamp,free_standing,,,0,1
+b4bc7d540893226c507038fac66e20d6,val,loudspeaker,wall_mounted,,,0,1
+c6c88ee9ea728a3220815abab29462c3,val,loudspeaker,free_standing,,,0,1
+be70ada7701ea798a8d379aabc8e63ca,val,rifle,handheld,,,0,1
+b8970e3d0eaa2880dd0a2071dde26395,val,rifle,handheld,,,0,1
+c81d3992ddcf2fb41b17743c18fb63dc,val,sofa,free_standing,,,0,1
+b6384ee46eec7bd5df8d3317f6046bb8,val,sofa,free_standing,,,0,1
+c97fe8ab1bb4e195af983a27c524ad0,val,table,free_standing,,,0,1
+bd27680b9f09262bbdb2cbbdf53d8900,val,table,free_standing,,,0,1
+bf7daa3ade10ee75bad093be69512dcd,val,telephone,lies_flat,,,0,1
+c33bc3be82441ea66934b554e5b8d4a4,val,telephone,handheld,,,0,1
+b4ea73d8daa2789699c1d6f5c0b53b84,val,watercraft,airborne_or_afloat,,,0,1
+b3baa99a603abe4415aeee24c2916cad,val,watercraft,airborne_or_afloat,,,0,1
